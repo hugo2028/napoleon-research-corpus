@@ -1,0 +1,9 @@
+openai>=1.0.0
+python-dotenv>=1.0.0
+numpy>=1.26.0
+beautifulsoup4>=4.12.0
+httpx>=0.27.0
+tqdm>=4.66.0
+# Expérience de fine-tuning seulement (finetune/requirements.txt pour l'entraînement) :
+datasets>=2.19.0
+mistralai>=1.0.0

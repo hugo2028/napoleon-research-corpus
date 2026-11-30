@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+.DS_Store
+.env
+.env.*
+!.env.example
+
+# Données lourdes : téléchargées depuis la Release (python scripts/download_data.py)
+data/
+napoleon-corpus/processed/
+napoleon-corpus/cleaned/
+napoleon-corpus/datasets/
+napoleon-corpus/metadata/manifest.jsonl

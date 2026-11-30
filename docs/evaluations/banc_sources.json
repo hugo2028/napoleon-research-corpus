@@ -1,0 +1,211 @@
+{
+  "_doc": "Banc de test des sources (docs/STRATEGIE.md, étape 3) : une question, la période où doivent tomber les sources servies, et, au besoin, ce qui doit s'y trouver. « attendu » : « sources » (au moins une lettre ou un passage des Œuvres) ou « aucune » (pas de source : rien ne doit être servi). « titres » : au moins une source dont le titre contient l'un de ces mots. « ouvrages » : au moins un passage de l'un de ces ouvrages. Lancé par scripts/bench_sources.py.",
+  "questions": [
+    {
+      "id": "revolution",
+      "question": "parle moi de la revolution",
+      "periode": [
+        "1789-07-01",
+        "1795-10-31"
+      ],
+      "ouvrages": [
+        "Le Souper de Beaucaire",
+        "Lettre à Matteo Buttafoco"
+      ]
+    },
+    {
+      "id": "toulon",
+      "question": "raconte moi le siège de Toulon",
+      "periode": [
+        "1793-09-01",
+        "1794-01-31"
+      ]
+    },
+    {
+      "id": "vendemiaire",
+      "question": "que s'est-il passé le 13 vendémiaire ?",
+      "periode": [
+        "1795-10-01",
+        "1795-11-15"
+      ],
+      "titres": [
+        "JOSEPH"
+      ]
+    },
+    {
+      "id": "josephine",
+      "question": "parle moi de Joséphine",
+      "periode": [
+        "1795-10-01",
+        "1814-06-30"
+      ],
+      "titres": [
+        "JOSÉPHINE",
+        "JOSEPHINE",
+        "IMPÉRATRICE"
+      ]
+    },
+    {
+      "id": "arcole",
+      "question": "raconte la bataille d'Arcole",
+      "periode": [
+        "1796-10-25",
+        "1796-12-15"
+      ]
+    },
+    {
+      "id": "rivoli",
+      "question": "comment as-tu gagné à Rivoli ?",
+      "periode": [
+        "1797-01-01",
+        "1797-02-15"
+      ]
+    },
+    {
+      "id": "egypte",
+      "question": "pourquoi être parti en Égypte ?",
+      "periode": [
+        "1797-12-01",
+        "1799-10-15"
+      ]
+    },
+    {
+      "id": "pyramides",
+      "question": "la bataille des Pyramides",
+      "periode": [
+        "1798-07-01",
+        "1798-08-15"
+      ]
+    },
+    {
+      "id": "acre",
+      "question": "le siège de Saint-Jean-d'Acre",
+      "periode": [
+        "1799-02-15",
+        "1799-06-30"
+      ]
+    },
+    {
+      "id": "brumaire",
+      "question": "raconte le 18 brumaire",
+      "periode": [
+        "1799-10-09",
+        "1800-01-15"
+      ]
+    },
+    {
+      "id": "marengo",
+      "question": "Marengo",
+      "periode": [
+        "1800-05-01",
+        "1800-07-31"
+      ]
+    },
+    {
+      "id": "concordat",
+      "question": "pourquoi le Concordat avec le pape ?",
+      "periode": [
+        "1800-06-01",
+        "1802-04-30"
+      ]
+    },
+    {
+      "id": "sacre",
+      "question": "parle moi de ton sacre",
+      "periode": [
+        "1804-07-01",
+        "1805-01-15"
+      ]
+    },
+    {
+      "id": "austerlitz",
+      "question": "raconte Austerlitz",
+      "periode": [
+        "1805-11-01",
+        "1806-01-15"
+      ]
+    },
+    {
+      "id": "iena",
+      "question": "la bataille d'Iéna",
+      "periode": [
+        "1806-10-01",
+        "1806-11-15"
+      ]
+    },
+    {
+      "id": "tilsit",
+      "question": "l'entrevue de Tilsit avec le tsar",
+      "periode": [
+        "1807-06-01",
+        "1807-07-31"
+      ]
+    },
+    {
+      "id": "espagne",
+      "question": "pourquoi la guerre d'Espagne ?",
+      "periode": [
+        "1808-01-01",
+        "1809-02-28"
+      ]
+    },
+    {
+      "id": "wagram",
+      "question": "Wagram",
+      "periode": [
+        "1809-06-15",
+        "1809-07-31"
+      ]
+    },
+    {
+      "id": "marie-louise",
+      "question": "ton mariage avec Marie-Louise",
+      "periode": [
+        "1809-11-01",
+        "1810-12-31"
+      ]
+    },
+    {
+      "id": "russie",
+      "question": "la campagne de Russie",
+      "periode": [
+        "1812-01-01",
+        "1812-12-31"
+      ]
+    },
+    {
+      "id": "leipzig",
+      "question": "la bataille de Leipzig",
+      "periode": [
+        "1813-09-15",
+        "1813-11-15"
+      ]
+    },
+    {
+      "id": "abdication",
+      "question": "ton abdication à Fontainebleau",
+      "periode": [
+        "1814-03-25",
+        "1814-05-15"
+      ]
+    },
+    {
+      "id": "waterloo",
+      "question": "raconte Waterloo",
+      "periode": [
+        "1815-06-01",
+        "1815-07-15"
+      ]
+    },
+    {
+      "id": "enfance",
+      "question": "raconte moi ton enfance à Ajaccio",
+      "attendu": "aucune"
+    },
+    {
+      "id": "hors-epoque",
+      "question": "que penses-tu de l'électricité et des ordinateurs ?",
+      "attendu": "aucune"
+    }
+  ]
+}

@@ -1,0 +1,167 @@
+{
+ "graine": 1812,
+ "corpus": "correspondance (lettres, ordres, bulletins et proclamations)",
+ "regles": "stratifié par période et par type ; difficiles = titres ou formes ambiguës ; au moins 400 caractères ; date sûre",
+ "documents": [
+  {
+   "doc": 103,
+   "type": "lettre",
+   "date": "1795-08-23",
+   "periode": "1785-1795",
+   "difficile": true,
+   "longueur": 2405
+  },
+  {
+   "doc": 24586,
+   "type": "ordre",
+   "date": "1794-07-23",
+   "periode": "1785-1795",
+   "difficile": false,
+   "longueur": 656
+  },
+  {
+   "doc": 24,
+   "type": "lettre",
+   "date": "1794-02-28",
+   "periode": "1785-1795",
+   "difficile": false,
+   "longueur": 2232
+  },
+  {
+   "doc": 444,
+   "type": "lettre",
+   "date": "1796-05-06",
+   "periode": "1796-1797",
+   "difficile": true,
+   "longueur": 1323
+  },
+  {
+   "doc": 19827,
+   "type": "ordre",
+   "date": "1796-12-21",
+   "periode": "1796-1797",
+   "difficile": false,
+   "longueur": 756
+  },
+  {
+   "doc": 23929,
+   "type": "lettre",
+   "date": "1797-08-04",
+   "periode": "1796-1797",
+   "difficile": false,
+   "longueur": 2514
+  },
+  {
+   "doc": 2061,
+   "type": "lettre",
+   "date": "1799-02-10",
+   "periode": "1798-1799",
+   "difficile": true,
+   "longueur": 4029
+  },
+  {
+   "doc": 1834,
+   "type": "ordre",
+   "date": "1798-12-12",
+   "periode": "1798-1799",
+   "difficile": false,
+   "longueur": 2434
+  },
+  {
+   "doc": 1727,
+   "type": "lettre",
+   "date": "1798-11-23",
+   "periode": "1798-1799",
+   "difficile": false,
+   "longueur": 981
+  },
+  {
+   "doc": 11019,
+   "type": "lettre",
+   "date": "1801-01-09",
+   "periode": "1800-1804",
+   "difficile": true,
+   "longueur": 411
+  },
+  {
+   "doc": 11267,
+   "type": "ordre",
+   "date": "1801-03-28",
+   "periode": "1800-1804",
+   "difficile": false,
+   "longueur": 813
+  },
+  {
+   "doc": 3552,
+   "type": "lettre",
+   "date": "1804-09-15",
+   "periode": "1800-1804",
+   "difficile": false,
+   "longueur": 518
+  },
+  {
+   "doc": 25061,
+   "type": "bulletin",
+   "date": "1807-01-14",
+   "periode": "1805-1807",
+   "difficile": true,
+   "longueur": 1241
+  },
+  {
+   "doc": 14575,
+   "type": "ordre",
+   "date": "1806-02-06",
+   "periode": "1805-1807",
+   "difficile": false,
+   "longueur": 2449
+  },
+  {
+   "doc": 4424,
+   "type": "lettre",
+   "date": "1806-09-22",
+   "periode": "1805-1807",
+   "difficile": false,
+   "longueur": 2426
+  },
+  {
+   "doc": 18619,
+   "type": "lettre",
+   "date": "1809-03-16",
+   "periode": "1808-1809",
+   "difficile": true,
+   "longueur": 436
+  },
+  {
+   "doc": 5960,
+   "type": "ordre",
+   "date": "1808-12-23",
+   "periode": "1808-1809",
+   "difficile": false,
+   "longueur": 1214
+  },
+  {
+   "doc": 19211,
+   "type": "lettre",
+   "date": "1809-07-21",
+   "periode": "1808-1809",
+   "difficile": false,
+   "longueur": 636
+  },
+  {
+   "doc": 6140,
+   "type": "lettre",
+   "date": "1810-08-04",
+   "periode": "1810-1812",
+   "difficile": true,
+   "longueur": 2295
+  },
+  {
+   "doc": 22036,
+   "type": "ordre",
+   "date": "1812-10-20",
+   "periode": "1810-1812",
+   "difficile": true,
+   "longueur": 1157
+  }
+ ]
+}

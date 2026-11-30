@@ -1,0 +1,47 @@
+{
+  "cpt": {
+    "description": "Corpus texte large pour continued pretraining local. Inclut toutes les sources textuelles disponibles, y compris misc et livres secondaires.",
+    "include_source_types": [],
+    "exclude_source_types": [],
+    "require_date": false,
+    "min_words": 20
+  },
+  "sft_generation": {
+    "description": "Sources servant à générer des interviews / questions-réponses de style Napoléon.",
+    "include_source_types": [
+      "correspondance",
+      "lettres-amour-imperiales",
+      "memoires-proches",
+      "sainte-helene"
+    ],
+    "exclude_source_types": [
+      "biographies",
+      "code-civil"
+    ],
+    "require_date": false,
+    "min_words": 60
+  },
+  "rag": {
+    "description": "Sources de retrieval factuel. On exige une date normalisée pour ancrer les réponses historiquement.",
+    "include_source_types": [
+      "correspondance",
+      "lettres-amour-imperiales",
+      "bulletins",
+      "proclamations",
+      "memoires-proches",
+      "sainte-helene"
+    ],
+    "exclude_source_types": [
+      "biographies"
+    ],
+    "require_date": true,
+    "min_words": 40
+  },
+  "dpo": {
+    "description": "Réservé aux paires chosen/rejected issues d'évaluations ou corrections humaines.",
+    "include_source_types": [],
+    "exclude_source_types": [],
+    "require_date": false,
+    "min_words": 0
+  }
+}

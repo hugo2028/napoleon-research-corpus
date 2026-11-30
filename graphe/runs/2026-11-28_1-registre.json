@@ -1,0 +1,18 @@
+{
+ "etape": "1-registre",
+ "protocole": "1.1",
+ "date": "2026-11-28T08:03:05",
+ "source": "Wikidata (API wbsearch / wbgetentities)",
+ "parametres": {
+  "min": 3,
+  "limite": 2500
+ },
+ "entites_candidates": 1449,
+ "rattachees": 1036,
+ "sans_correspondance": 164,
+ "titres_a_resoudre": 127,
+ "requetes": 832,
+ "duree_s": 38529,
+ "cout": 0,
+ "sortie_sha256": "9ef61df40190f81ca4b658d5b5c6b256b6772b10cf9fbee720dcdd36079357f1"
+}

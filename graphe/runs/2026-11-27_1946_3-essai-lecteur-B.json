@@ -1,0 +1,21 @@
+{
+ "etape": "3-essai-lecteur-B",
+ "protocole": "1.1",
+ "date": "2026-11-27T19:46:10",
+ "modele": "gpt-4.1-mini",
+ "consigne_sha256": "c9e5d329e5b79caab512be8ee5f8250e9c23765dc9fdfebf76e223a5712099be",
+ "registre_sha256": "cc2c031925f46953608642a571fad25b9ad40a77a44628876c3ca0d4664c0423",
+ "documents": [
+  4101,
+  6314,
+  18564,
+  5634,
+  4074,
+  6015,
+  6289,
+  4132
+ ],
+ "lus": 8,
+ "cout": 0.0584,
+ "duree_s": 188
+}

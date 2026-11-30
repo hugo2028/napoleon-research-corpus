@@ -1,0 +1,54 @@
+[
+ {
+  "id": "revolution",
+  "question": "parle moi de la revolution",
+  "decision": "tour",
+  "episode": "La Révolution française : le coup d'État du 18 brumaire 1799",
+  "sources": [
+   {
+    "type": "lettre",
+    "id": 2610,
+    "date": "1799-11-09",
+    "titre": "4387. A L'ARMÉE."
+   },
+   {
+    "type": "lettre",
+    "id": 2614,
+    "date": "1799-11-10",
+    "titre": "4389. PROCLAMATION."
+   }
+  ],
+  "secondes": 26.3,
+  "sources_ok": true,
+  "periode_ok": false,
+  "hors_periode": [
+   {
+    "type": "lettre",
+    "id": 2610,
+    "date": "1799-11-09",
+    "titre": "4387. A L'ARMÉE."
+   },
+   {
+    "type": "lettre",
+    "id": 2614,
+    "date": "1799-11-10",
+    "titre": "4389. PROCLAMATION."
+   }
+  ],
+  "sujet_ok": false,
+  "ok": false
+ },
+ {
+  "id": "vendemiaire",
+  "question": "que s'est-il passé le 13 vendémiaire ?",
+  "decision": "libre",
+  "episode": "Le 13 vendémiaire an IV (5 octobre 1795) : l'insurrection royaliste à Paris",
+  "sources": [],
+  "secondes": 20.4,
+  "sources_ok": false,
+  "periode_ok": false,
+  "hors_periode": [],
+  "sujet_ok": false,
+  "ok": false
+ }
+]

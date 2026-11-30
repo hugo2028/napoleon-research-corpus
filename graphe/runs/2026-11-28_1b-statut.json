@@ -1,0 +1,22 @@
+{
+ "etape": "1b-statut",
+ "protocole": "1.4",
+ "date": "2026-11-28T14:03:11",
+ "source": "registre.json existant + Wikidata (types P31/P279, sitelinks)",
+ "regles": [
+  "événements exclus des lieux (P31 et une sous-classe)",
+  "lieu à plus de 4 000 km : rejeté sous 100 Wikipédias",
+  "nom de souverain (prénom + numéro) : contexte",
+  "homonymes plausibles : contexte",
+  "forme sans ressemblance avec le nom retenu : contexte",
+  "lieu à plus de 700 km (médiane) des lieux cités avec lui, ou à plus de 250 km s'il a moins de 40 Wikipédias : contexte"
+ ],
+ "candidats_ecartes": 30,
+ "surs": 585,
+ "contexte": 438,
+ "sans_correspondance": 177,
+ "requetes": 30,
+ "duree_s": 93,
+ "cout": 0,
+ "sortie_sha256": "60ce6f5f93d53b66f702d7c4ec961ce7d2327efe327f3cf8f2245ed0017b9455"
+}

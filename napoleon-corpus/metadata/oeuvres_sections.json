@@ -1,0 +1,158 @@
+{
+  "_doc": "Sections des Œuvres de Napoléon (data/rag/napoleon_memoirs.sqlite, colonne title) : titre lisible et période couverte, pour que l'archiviste situe chaque passage dans le temps. « editeur » : texte d'un éditeur ou biographe, pas de Napoléon. « episode » : ouvrage rattaché en entier à un épisode (episodes.json) ; « redaction » : date d'écriture ; « nature » : contemporain (écrit sur le moment) ou retrospectif (après coup).",
+  "MDCCCXXI.": {
+    "titre": "Notice de l'éditeur (1821)",
+    "debut": "1821",
+    "fin": "1821",
+    "editeur": true
+  },
+  "A M. MATTEO BUTTAFOCO,": {
+    "titre": "Lettre à Matteo Buttafoco",
+    "debut": "1791-01",
+    "fin": "1791-01",
+    "episode": "revolution-corse",
+    "redaction": "1791-01",
+    "nature": "contemporain"
+  },
+  "DE BEAUCAIRE": {
+    "titre": "Le Souper de Beaucaire",
+    "debut": "1793-07",
+    "fin": "1793-07",
+    "episode": "beaucaire",
+    "redaction": "1793-07",
+    "nature": "contemporain"
+  },
+  "BONAPARTE.": {
+    "titre": "Notice sur la noblesse des Bonaparte (éditeur)",
+    "debut": "1752",
+    "fin": "1785",
+    "editeur": true
+  },
+  "1793": {
+    "titre": "Chronologie de l'éditeur, 1793",
+    "debut": "1793",
+    "fin": "1793",
+    "editeur": true
+  },
+  "1794": {
+    "titre": "Chronologie de l'éditeur, 1794",
+    "debut": "1794",
+    "fin": "1794",
+    "editeur": true
+  },
+  "1795(an III.)": {
+    "titre": "Chronologie de l'éditeur, 1795",
+    "debut": "1795",
+    "fin": "1795",
+    "editeur": true
+  },
+  "1797": {
+    "titre": "Chronologie de l'éditeur, 1797",
+    "debut": "1797",
+    "fin": "1797",
+    "editeur": true
+  },
+  "1799": {
+    "titre": "Chronologie de l'éditeur, 1799",
+    "debut": "1799",
+    "fin": "1799",
+    "editeur": true
+  },
+  "1800": {
+    "titre": "Chronologie de l'éditeur, 1800",
+    "debut": "1800",
+    "fin": "1800",
+    "editeur": true
+  },
+  "1801": {
+    "titre": "Chronologie de l'éditeur, 1801",
+    "debut": "1801",
+    "fin": "1801",
+    "editeur": true
+  },
+  "1803": {
+    "titre": "Chronologie de l'éditeur, 1803",
+    "debut": "1803",
+    "fin": "1803",
+    "editeur": true
+  },
+  "1804": {
+    "titre": "Chronologie de l'éditeur, 1804",
+    "debut": "1804",
+    "fin": "1804",
+    "editeur": true
+  },
+  "1805": {
+    "titre": "Chronologie de l'éditeur, 1805",
+    "debut": "1805",
+    "fin": "1805",
+    "editeur": true
+  },
+  "1806.6": {
+    "titre": "Chronologie de l'éditeur, 1806",
+    "debut": "1806",
+    "fin": "1806",
+    "editeur": true
+  },
+  "PREMIÈRE CAMPAGNE D'ITALIE.": {
+    "titre": "Première campagne d'Italie",
+    "debut": "1796-03",
+    "fin": "1797-12"
+  },
+  "LIVRE DEUXIÈME.": {
+    "titre": "Campagne d'Égypte",
+    "debut": "1798-05",
+    "fin": "1799-10"
+  },
+  "CONSULAT.": {
+    "titre": "Le Consulat",
+    "debut": "1799-11",
+    "fin": "1804-05"
+  },
+  "EMPIRE.": {
+    "titre": "L'Empire",
+    "debut": "1804-05",
+    "fin": "1806"
+  },
+  "EMPIRE. 1806.": {
+    "titre": "L'Empire, 1806-1808",
+    "debut": "1806",
+    "fin": "1808"
+  },
+  "GUERRE D'AUTRICHE": {
+    "titre": "Guerre d'Autriche",
+    "debut": "1809-04",
+    "fin": "1810"
+  },
+  "LIVRE SEPTIÈME.": {
+    "titre": "Campagne de Russie",
+    "debut": "1812-06",
+    "fin": "1812-12"
+  },
+  "LIVRE HUITIÈME.": {
+    "titre": "Campagne de 1813",
+    "debut": "1813",
+    "fin": "1813-12"
+  },
+  "LIVRE NEUVIÈME.": {
+    "titre": "Campagne de France et abdication",
+    "debut": "1814-01",
+    "fin": "1814-05"
+  },
+  "LIVRE DIXIÈME.": {
+    "titre": "Les Cent-Jours",
+    "debut": "1815-03",
+    "fin": "1815-07"
+  },
+  "DIVERSES PIÈCES COMMUNIQUÉES APRÈS L'IMPRESSION.": {
+    "titre": "Pièces diverses",
+    "debut": "",
+    "fin": ""
+  },
+  "(FAISANT SUITE AUX OEUVRES DE NAPOLÉON.)": {
+    "titre": "Suite des Œuvres (éditeur)",
+    "debut": "",
+    "fin": "",
+    "editeur": true
+  }
+}
