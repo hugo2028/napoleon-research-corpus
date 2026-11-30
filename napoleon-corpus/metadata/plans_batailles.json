@@ -1,0 +1,330 @@
+{
+ "batailles": {
+  "arcole": [
+   {
+    "titre": "Lake Garda and Vicinity, 1796 – Mobile Defense, 1-12 November",
+    "url": "https://wpvip.westpoint.edu/dhc/wp-content/uploads/sites/6/2025/01/Nap07-01.jpg",
+    "licence": "œuvre du gouvernement américain, réputée domaine public ; non vérifié : le site de West Point ne donne pas de licence et demande de le contacter pour toute réimpression",
+    "source": "West Point, Department of History, atlas des guerres napoléoniennes",
+    "fichier_local": "arcole_01.jpg"
+   },
+   {
+    "titre": "Lake Garda and Vicinity, 1796 – Bonaparte Forces the Decision, 14-17 November",
+    "url": "https://dhc.westpoint.edu/wp-content/uploads/sites/6/2025/06/Nap08-01_9f4a6e.jpg",
+    "licence": "œuvre du gouvernement américain, réputée domaine public ; non vérifié : le site de West Point ne donne pas de licence et demande de le contacter pour toute réimpression",
+    "source": "West Point, Department of History, atlas des guerres napoléoniennes",
+    "fichier_local": "arcole_02.jpg"
+   }
+  ],
+  "rivoli": [
+   {
+    "titre": "Lake Garda and Vicinity, 1797 – Rivoli Model of Interior Lines, 7-14 January",
+    "url": "https://wpvip.westpoint.edu/dhc/wp-content/uploads/sites/6/2025/01/Nap09-01.jpg",
+    "licence": "œuvre du gouvernement américain, réputée domaine public ; non vérifié : le site de West Point ne donne pas de licence et demande de le contacter pour toute réimpression",
+    "source": "West Point, Department of History, atlas des guerres napoléoniennes",
+    "fichier_local": "rivoli_01.jpg"
+   }
+  ],
+  "pyramides": [
+   {
+    "titre": "Europe, 1798 – The Egyptian Campaigns, Strategic Overview, 1798-99",
+    "url": "https://wpvip.westpoint.edu/dhc/wp-content/uploads/sites/6/2025/01/Nap10-01.jpg",
+    "licence": "œuvre du gouvernement américain, réputée domaine public ; non vérifié : le site de West Point ne donne pas de licence et demande de le contacter pour toute réimpression",
+    "source": "West Point, Department of History, atlas des guerres napoléoniennes",
+    "fichier_local": "pyramides_01.jpg"
+   }
+  ],
+  "marengo": [
+   {
+    "titre": "Northern Italy, 1800 – The Marengo Campaign, Strategic Envelopment and Battle of Marengo",
+    "url": "https://wpvip.westpoint.edu/dhc/wp-content/uploads/sites/6/2025/01/Nap11-01.jpg",
+    "licence": "œuvre du gouvernement américain, réputée domaine public ; non vérifié : le site de West Point ne donne pas de licence et demande de le contacter pour toute réimpression",
+    "source": "West Point, Department of History, atlas des guerres napoléoniennes",
+    "fichier_local": "marengo_01.jpg"
+   },
+   {
+    "titre": "Marengo Campaign, 1800 – Situation 12 June",
+    "url": "https://wpvip.westpoint.edu/dhc/wp-content/uploads/sites/6/2025/01/Nap39Marengo.jpg",
+    "licence": "œuvre du gouvernement américain, réputée domaine public ; non vérifié : le site de West Point ne donne pas de licence et demande de le contacter pour toute réimpression",
+    "source": "West Point, Department of History, atlas des guerres napoléoniennes",
+    "fichier_local": "marengo_02.jpg"
+   },
+   {
+    "titre": "Marengo Campaign, 1800 – Situation Late 13 June and Initial Movements, 14 June",
+    "url": "https://wpvip.westpoint.edu/dhc/wp-content/uploads/sites/6/2025/01/Nap40Marengo.jpg",
+    "licence": "œuvre du gouvernement américain, réputée domaine public ; non vérifié : le site de West Point ne donne pas de licence et demande de le contacter pour toute réimpression",
+    "source": "West Point, Department of History, atlas des guerres napoléoniennes",
+    "fichier_local": "marengo_03.jpg"
+   },
+   {
+    "titre": "Marengo Campaign, 1800 – Situation About 1000, 14 June",
+    "url": "https://wpvip.westpoint.edu/dhc/wp-content/uploads/sites/6/2025/01/Nap41Marengo.jpg",
+    "licence": "œuvre du gouvernement américain, réputée domaine public ; non vérifié : le site de West Point ne donne pas de licence et demande de le contacter pour toute réimpression",
+    "source": "West Point, Department of History, atlas des guerres napoléoniennes",
+    "fichier_local": "marengo_04.jpg"
+   },
+   {
+    "titre": "Marengo Campaign, 1800 – Situation Shortly Before 1400, 14 June, and Movements up to 1500",
+    "url": "https://wpvip.westpoint.edu/dhc/wp-content/uploads/sites/6/2025/01/Nap42Marengo.jpg",
+    "licence": "œuvre du gouvernement américain, réputée domaine public ; non vérifié : le site de West Point ne donne pas de licence et demande de le contacter pour toute réimpression",
+    "source": "West Point, Department of History, atlas des guerres napoléoniennes",
+    "fichier_local": "marengo_05.jpg"
+   },
+   {
+    "titre": "Marengo Campaign, 1800 – Situation About 1700, 14 June, and the Counterattack",
+    "url": "https://wpvip.westpoint.edu/dhc/wp-content/uploads/sites/6/2025/01/Nap43Marengo.jpg",
+    "licence": "œuvre du gouvernement américain, réputée domaine public ; non vérifié : le site de West Point ne donne pas de licence et demande de le contacter pour toute réimpression",
+    "source": "West Point, Department of History, atlas des guerres napoléoniennes",
+    "fichier_local": "marengo_06.jpg"
+   }
+  ],
+  "austerlitz": [
+   {
+    "titre": "Central Europe, 1805 – General Situation, 25 November",
+    "url": "https://wpvip.westpoint.edu/dhc/wp-content/uploads/sites/6/2025/01/Nap20_21Combined-01.jpg",
+    "licence": "œuvre du gouvernement américain, réputée domaine public ; non vérifié : le site de West Point ne donne pas de licence et demande de le contacter pour toute réimpression",
+    "source": "West Point, Department of History, atlas des guerres napoléoniennes",
+    "fichier_local": "austerlitz_01.jpg"
+   },
+   {
+    "titre": "Battle of Austerlitz, 1805 – Situation, 1800 hours, 1 December",
+    "url": "https://wpvip.westpoint.edu/dhc/wp-content/uploads/sites/6/2025/01/Nap22-01.jpg",
+    "licence": "œuvre du gouvernement américain, réputée domaine public ; non vérifié : le site de West Point ne donne pas de licence et demande de le contacter pour toute réimpression",
+    "source": "West Point, Department of History, atlas des guerres napoléoniennes",
+    "fichier_local": "austerlitz_02.jpg"
+   },
+   {
+    "titre": "Battle of Austerlitz, 1805 – Situation, 0900 hours, 2 December",
+    "url": "https://wpvip.westpoint.edu/dhc/wp-content/uploads/sites/6/2025/01/Nap23-01.jpg",
+    "licence": "œuvre du gouvernement américain, réputée domaine public ; non vérifié : le site de West Point ne donne pas de licence et demande de le contacter pour toute réimpression",
+    "source": "West Point, Department of History, atlas des guerres napoléoniennes",
+    "fichier_local": "austerlitz_03.jpg"
+   },
+   {
+    "titre": "Battle of Austerlitz, 1805 – Situation, 1400 hours, 2 December",
+    "url": "https://wpvip.westpoint.edu/dhc/wp-content/uploads/sites/6/2025/01/Nap24-01.jpg",
+    "licence": "œuvre du gouvernement américain, réputée domaine public ; non vérifié : le site de West Point ne donne pas de licence et demande de le contacter pour toute réimpression",
+    "source": "West Point, Department of History, atlas des guerres napoléoniennes",
+    "fichier_local": "austerlitz_04.jpg"
+   },
+   {
+    "titre": "Atlas de l'Histoire de l'Europe d'Alison (1850), plan d'Austerlitz",
+    "commons": "Alison's history of Europe atlas 1850 (92102511).jpg",
+    "licence": "Public domain",
+    "source": "Wikimedia Commons, plan du XIXᵉ siècle"
+   }
+  ],
+  "iena": [
+   {
+    "titre": "Central Europe, 1806 – Situation, 1800 12 October and Movements Since 10 October",
+    "url": "https://wpvip.westpoint.edu/dhc/wp-content/uploads/sites/6/2025/01/Nap28-01.jpg",
+    "licence": "œuvre du gouvernement américain, réputée domaine public ; non vérifié : le site de West Point ne donne pas de licence et demande de le contacter pour toute réimpression",
+    "source": "West Point, Department of History, atlas des guerres napoléoniennes",
+    "fichier_local": "iena_01.jpg"
+   },
+   {
+    "titre": "Jena and Vicinity, 1806 – Battles of Jena and Auerstadt, Situation at Midnight, 13 October",
+    "url": "https://wpvip.westpoint.edu/dhc/wp-content/uploads/sites/6/2025/01/Nap29-01.jpg",
+    "licence": "œuvre du gouvernement américain, réputée domaine public ; non vérifié : le site de West Point ne donne pas de licence et demande de le contacter pour toute réimpression",
+    "source": "West Point, Department of History, atlas des guerres napoléoniennes",
+    "fichier_local": "iena_02.jpg"
+   },
+   {
+    "titre": "Jena and Vicinity, 1806 – Battles of Jena and Auerstadt, 1000 hours, 14 October",
+    "url": "https://wpvip.westpoint.edu/dhc/wp-content/uploads/sites/6/2025/01/Nap30-01.jpg",
+    "licence": "œuvre du gouvernement américain, réputée domaine public ; non vérifié : le site de West Point ne donne pas de licence et demande de le contacter pour toute réimpression",
+    "source": "West Point, Department of History, atlas des guerres napoléoniennes",
+    "fichier_local": "iena_03.jpg"
+   },
+   {
+    "titre": "Jena and Vicinity, 1806 – Battles of Jena and Auerstadt, 1400 hours, 14 October",
+    "url": "https://wpvip.westpoint.edu/dhc/wp-content/uploads/sites/6/2025/01/Nap31-01.jpg",
+    "licence": "œuvre du gouvernement américain, réputée domaine public ; non vérifié : le site de West Point ne donne pas de licence et demande de le contacter pour toute réimpression",
+    "source": "West Point, Department of History, atlas des guerres napoléoniennes",
+    "fichier_local": "iena_04.jpg"
+   }
+  ],
+  "eylau": [
+   {
+    "titre": "Battle of Eylau, 1807 – Situation Early, 8 February",
+    "url": "https://wpvip.westpoint.edu/dhc/wp-content/uploads/sites/6/2025/01/NapWars73.jpg",
+    "licence": "œuvre du gouvernement américain, réputée domaine public ; non vérifié : le site de West Point ne donne pas de licence et demande de le contacter pour toute réimpression",
+    "source": "West Point, Department of History, atlas des guerres napoléoniennes",
+    "fichier_local": "eylau_01.jpg"
+   },
+   {
+    "titre": "Battle of Eylau, 1807 – Situation About 1600, 8 February",
+    "url": "https://wpvip.westpoint.edu/dhc/wp-content/uploads/sites/6/2025/01/NapWars74.jpg",
+    "licence": "œuvre du gouvernement américain, réputée domaine public ; non vérifié : le site de West Point ne donne pas de licence et demande de le contacter pour toute réimpression",
+    "source": "West Point, Department of History, atlas des guerres napoléoniennes",
+    "fichier_local": "eylau_02.jpg"
+   }
+  ],
+  "friedland": [
+   {
+    "titre": "Battle of Friedland, 1807 – Situation Shortly After 1700, 14 June",
+    "url": "https://wpvip.westpoint.edu/dhc/wp-content/uploads/sites/6/2025/01/NapWars80.jpg",
+    "licence": "œuvre du gouvernement américain, réputée domaine public ; non vérifié : le site de West Point ne donne pas de licence et demande de le contacter pour toute réimpression",
+    "source": "West Point, Department of History, atlas des guerres napoléoniennes",
+    "fichier_local": "friedland_01.jpg"
+   },
+   {
+    "titre": "Battle of Friedland, 1807 – Situation About 1800, 14 June",
+    "url": "https://wpvip.westpoint.edu/dhc/wp-content/uploads/sites/6/2025/01/NapWars81.jpg",
+    "licence": "œuvre du gouvernement américain, réputée domaine public ; non vérifié : le site de West Point ne donne pas de licence et demande de le contacter pour toute réimpression",
+    "source": "West Point, Department of History, atlas des guerres napoléoniennes",
+    "fichier_local": "friedland_02.jpg"
+   },
+   {
+    "titre": "Battle of Friedland, 1807 – Situation About 1900, 14 June",
+    "url": "https://wpvip.westpoint.edu/dhc/wp-content/uploads/sites/6/2025/01/NapWars82.jpg",
+    "licence": "œuvre du gouvernement américain, réputée domaine public ; non vérifié : le site de West Point ne donne pas de licence et demande de le contacter pour toute réimpression",
+    "source": "West Point, Department of History, atlas des guerres napoléoniennes",
+    "fichier_local": "friedland_03.jpg"
+   }
+  ],
+  "wagram": [
+   {
+    "titre": "Wagram, 1809 – Situation Late 4 July",
+    "url": "https://dhc.westpoint.edu/wp-content/uploads/sites/6/2025/04/Nap103Espo.jpg",
+    "licence": "œuvre du gouvernement américain, réputée domaine public ; non vérifié : le site de West Point ne donne pas de licence et demande de le contacter pour toute réimpression",
+    "source": "West Point, Department of History, atlas des guerres napoléoniennes",
+    "fichier_local": "wagram_01.jpg"
+   },
+   {
+    "titre": "Battle of Wagram (1st Day), 1809 – Situation About 1400, 5 July. Crossing of the Danube",
+    "url": "https://dhc.westpoint.edu/wp-content/uploads/sites/6/2025/04/Nap104Espo.jpg",
+    "licence": "œuvre du gouvernement américain, réputée domaine public ; non vérifié : le site de West Point ne donne pas de licence et demande de le contacter pour toute réimpression",
+    "source": "West Point, Department of History, atlas des guerres napoléoniennes",
+    "fichier_local": "wagram_02.jpg"
+   },
+   {
+    "titre": "Battle of Wagram (2nd Day), 1809 – Situation About 1030, 6 July",
+    "url": "https://wpvip.westpoint.edu/dhc/wp-content/uploads/sites/6/2025/01/NapWars105.jpg",
+    "licence": "œuvre du gouvernement américain, réputée domaine public ; non vérifié : le site de West Point ne donne pas de licence et demande de le contacter pour toute réimpression",
+    "source": "West Point, Department of History, atlas des guerres napoléoniennes",
+    "fichier_local": "wagram_03.jpg"
+   },
+   {
+    "titre": "Battle of Wagram (2nd Day), 1809 – Situation About 1300, 6 July",
+    "url": "https://wpvip.westpoint.edu/dhc/wp-content/uploads/sites/6/2025/01/NapWars106.jpg",
+    "licence": "œuvre du gouvernement américain, réputée domaine public ; non vérifié : le site de West Point ne donne pas de licence et demande de le contacter pour toute réimpression",
+    "source": "West Point, Department of History, atlas des guerres napoléoniennes",
+    "fichier_local": "wagram_04.jpg"
+   }
+  ],
+  "moskova": [
+   {
+    "titre": "Eastern Europe, 1812 – Situation, 27 August 1812",
+    "url": "https://wpvip.westpoint.edu/dhc/wp-content/uploads/sites/6/2025/01/Nap49-01.jpg",
+    "licence": "œuvre du gouvernement américain, réputée domaine public ; non vérifié : le site de West Point ne donne pas de licence et demande de le contacter pour toute réimpression",
+    "source": "West Point, Department of History, atlas des guerres napoléoniennes",
+    "fichier_local": "moskova_01.jpg"
+   },
+   {
+    "titre": "Battle of Borodino, 1812 – Situation 0630, 7 September",
+    "url": "https://dhc.westpoint.edu/wp-content/uploads/sites/6/2025/04/NapWars116-01.jpg",
+    "licence": "œuvre du gouvernement américain, réputée domaine public ; non vérifié : le site de West Point ne donne pas de licence et demande de le contacter pour toute réimpression",
+    "source": "West Point, Department of History, atlas des guerres napoléoniennes",
+    "fichier_local": "moskova_02.jpg"
+   },
+   {
+    "titre": "Battle of Borodino, 1812 – Situation 0930, 7 September",
+    "url": "https://dhc.westpoint.edu/wp-content/uploads/sites/6/2025/04/NapWars117-01.jpg",
+    "licence": "œuvre du gouvernement américain, réputée domaine public ; non vérifié : le site de West Point ne donne pas de licence et demande de le contacter pour toute réimpression",
+    "source": "West Point, Department of History, atlas des guerres napoléoniennes",
+    "fichier_local": "moskova_03.jpg"
+   },
+   {
+    "titre": "Battle of Borodino, 1812 – Situation 1600, 7 September",
+    "url": "https://dhc.westpoint.edu/wp-content/uploads/sites/6/2025/04/NapWars118-01.jpg",
+    "licence": "œuvre du gouvernement américain, réputée domaine public ; non vérifié : le site de West Point ne donne pas de licence et demande de le contacter pour toute réimpression",
+    "source": "West Point, Department of History, atlas des guerres napoléoniennes",
+    "fichier_local": "moskova_04.jpg"
+   }
+  ],
+  "leipzig": [
+   {
+    "titre": "Germany, 1813 – Situation, 13 October and Movements Since 9 October",
+    "url": "https://wpvip.westpoint.edu/dhc/wp-content/uploads/sites/6/2025/01/Nap60-01.jpg",
+    "licence": "œuvre du gouvernement américain, réputée domaine public ; non vérifié : le site de West Point ne donne pas de licence et demande de le contacter pour toute réimpression",
+    "source": "West Point, Department of History, atlas des guerres napoléoniennes",
+    "fichier_local": "leipzig_01.jpg"
+   },
+   {
+    "titre": "Batailles de Leipzig, livrées les 16, 18, 19 octobre 1813 (vers 1840), planche 1",
+    "commons": "Batailles de Leipzig, Livrées le 16, 18, 19 Octobre 1813 01.jpg",
+    "licence": "CC0",
+    "source": "Wikimedia Commons, plan du XIXᵉ siècle"
+   },
+   {
+    "titre": "Batailles de Leipzig, livrées les 16, 18, 19 octobre 1813 (vers 1840), planche 2",
+    "commons": "Batailles de Leipzig, Livrées le 16, 18, 19 Octobre 1813 02.jpg",
+    "licence": "CC0",
+    "source": "Wikimedia Commons, plan du XIXᵉ siècle"
+   },
+   {
+    "titre": "Atlas de l'Histoire de l'Europe d'Alison (1850), plan de Leipzig",
+    "commons": "Alison's history of Europe atlas 1850 (92104696).jpg",
+    "licence": "Public domain",
+    "source": "Wikimedia Commons, plan du XIXᵉ siècle"
+   },
+   {
+    "titre": "Atlas der Schlachten, Treffen und Belagerungen (1857), Leipzig",
+    "commons": "Atlas der Schlachten, Treffen und Belagerungen 1857 (92445142).jpg",
+    "licence": "Public domain",
+    "source": "Wikimedia Commons, plan du XIXᵉ siècle"
+   }
+  ],
+  "waterloo": [
+   {
+    "titre": "Quatre-Bras and Ligny, 1815 – The Battles of Ligny and Quatre-Bras, Situation at Noon 16 June",
+    "url": "https://wpvip.westpoint.edu/dhc/wp-content/uploads/sites/6/2025/01/NapSel119.gif",
+    "licence": "œuvre du gouvernement américain, réputée domaine public ; non vérifié : le site de West Point ne donne pas de licence et demande de le contacter pour toute réimpression",
+    "source": "West Point, Department of History, atlas des guerres napoléoniennes",
+    "fichier_local": "waterloo_01.gif"
+   },
+   {
+    "titre": "Quatre-Bras and Ligny, 1815 – Situation at 2000 on 16 June",
+    "url": "https://wpvip.westpoint.edu/dhc/wp-content/uploads/sites/6/2025/01/Nap64-01.jpg",
+    "licence": "œuvre du gouvernement américain, réputée domaine public ; non vérifié : le site de West Point ne donne pas de licence et demande de le contacter pour toute réimpression",
+    "source": "West Point, Department of History, atlas des guerres napoléoniennes",
+    "fichier_local": "waterloo_02.jpg"
+   },
+   {
+    "titre": "Brussels and Vicinity, 1815 – Situation, Midnight 17-18 June and Movements Since 16 June",
+    "url": "https://wpvip.westpoint.edu/dhc/wp-content/uploads/sites/6/2025/01/Nap65-01.jpg",
+    "licence": "œuvre du gouvernement américain, réputée domaine public ; non vérifié : le site de West Point ne donne pas de licence et demande de le contacter pour toute réimpression",
+    "source": "West Point, Department of History, atlas des guerres napoléoniennes",
+    "fichier_local": "waterloo_03.jpg"
+   },
+   {
+    "titre": "Waterloo and Vicinity, 1815 – The Battle of Waterloo, Situation 1000 Hours, 18 June",
+    "url": "https://wpvip.westpoint.edu/dhc/wp-content/uploads/sites/6/2025/01/Nap66-01.jpg",
+    "licence": "œuvre du gouvernement américain, réputée domaine public ; non vérifié : le site de West Point ne donne pas de licence et demande de le contacter pour toute réimpression",
+    "source": "West Point, Department of History, atlas des guerres napoléoniennes",
+    "fichier_local": "waterloo_04.jpg"
+   },
+   {
+    "titre": "Waterloo Battlefield, 1815 – Situation, 1600 hours 18 June",
+    "url": "https://wpvip.westpoint.edu/dhc/wp-content/uploads/sites/6/2025/01/Nap68-01.jpg",
+    "licence": "œuvre du gouvernement américain, réputée domaine public ; non vérifié : le site de West Point ne donne pas de licence et demande de le contacter pour toute réimpression",
+    "source": "West Point, Department of History, atlas des guerres napoléoniennes",
+    "fichier_local": "waterloo_05.jpg"
+   },
+   {
+    "titre": "Waterloo Battlefield, 1815 – Situation, 1930 hours 18 June",
+    "url": "https://wpvip.westpoint.edu/dhc/wp-content/uploads/sites/6/2025/01/Nap69-01.jpg",
+    "licence": "œuvre du gouvernement américain, réputée domaine public ; non vérifié : le site de West Point ne donne pas de licence et demande de le contacter pour toute réimpression",
+    "source": "West Point, Department of History, atlas des guerres napoléoniennes",
+    "fichier_local": "waterloo_06.jpg"
+   },
+   {
+    "titre": "Atlas der Schlachten, Treffen und Belagerungen (1857), Waterloo",
+    "commons": "Atlas der Schlachten, Treffen und Belagerungen 1857 (92445195).jpg",
+    "licence": "Public domain",
+    "source": "Wikimedia Commons, plan du XIXᵉ siècle"
+   }
+  ]
+ }
+}

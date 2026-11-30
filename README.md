@@ -63,6 +63,11 @@ dans la Release `corpus-v1` :
 python scripts/download_data.py
 ```
 
+## Ce qu'apporte chaque étape
+
+Du modèle seul au projet complet, étape par étape, sur les mêmes 37 questions : ce qui distingue ce travail
+d'un modèle branché sur une base de lettres. Voir [docs/ETAPES.md](docs/ETAPES.md).
+
 ## Le graphe de connaissances (en cours)
 
 Relier chaque lettre aux personnes, lieux et unités qu'elle cite, avec des identités vérifiées : un registre

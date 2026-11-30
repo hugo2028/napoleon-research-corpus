@@ -53,6 +53,11 @@ Details, sources and choices: [docs/CORPUS.en.md](docs/CORPUS.en.md). The texts 
 Heavy data (extracted passages, cleaned texts, datasets, manifest: ≈ 530 MB) is published in the `corpus-v1`
 release: `python scripts/download_data.py`.
 
+## What each step brings
+
+From the model alone to the full project, step by step, on the same 37 questions: what sets this work apart
+from a model plugged into a database of letters. See [docs/ETAPES.en.md](docs/ETAPES.en.md).
+
 ## Licences
 
 Code: MIT. Data produced by the project: CC BY 4.0. Source texts: public domain; Gallica content is free for
