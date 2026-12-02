@@ -154,6 +154,20 @@ def appliquer(ps: list[str], dec: dict) -> dict:
             "journal": journal}
 
 
+def pieces_sujet(debut: str, fin: str) -> list[dict]:
+    """Pièces de la Correspondance v2 datées entre debut et fin, au format de l'échantillon (sans étalon)."""
+    out = []
+    for l in open(ROOT / "data" / "v2" / "documents_struct.jsonl", encoding="utf-8"):
+        o = json.loads(l)
+        if debut <= (o.get("date") or "")[:10] <= fin:
+            orig = {k: o[k] for k in ("destinataire", "ligne_date", "corps", "signature", "provenance", "notes")
+                    if o.get(k)}
+            out.append({"id": o["id"], "source": "corr", "tome": o.get("tome"), "numero": o.get("numero"),
+                        "titre": o.get("titre"), "original": orig,
+                        "attendu": {"date": o.get("date"), "date_source_v2": o.get("date_source")}})
+    return out
+
+
 def lire_json(t):
     import re
     try:
@@ -172,14 +186,17 @@ def main() -> None:
     ap.add_argument("--plafond", type=float, default=5.5)
     ap.add_argument("--version", default="2", help="suffixe des fichiers d'essai (consigne/découpage)")
     ap.add_argument("--tranche", type=int, default=350, help="mots par appel ; 0 = pièce entière")
+    ap.add_argument("--v2", nargs=2, metavar=("DEBUT", "FIN"),
+                    help="corriger les pièces de la v2 datées entre ces deux dates (pas d'étalon : pas de notation)")
+    ap.add_argument("--nom", help="nom du jeu, avec --v2 (fichiers sujet_<nom>_<modèle>…)")
     a = ap.parse_args()
-    ech = json.loads((ECH / "echantillon.json").read_text(encoding="utf-8"))
+    ech = pieces_sujet(*a.v2) if a.v2 else json.loads((ECH / "echantillon.json").read_text(encoding="utf-8"))
     global TRANCHE
     TRANCHE = a.tranche or 10 ** 9
     vois = voisines()
     consigne = CONSIGNE.read_text(encoding="utf-8")
     entrees = {k: e for o in ech for k, e in entrees_de(o, vois).items()}
-    nom = f"corr{a.version}_{a.modele}{'_' + a.effort if a.effort else ''}"
+    nom = (f"sujet_{a.nom}_" if a.v2 else f"corr{a.version}_") + f"{a.modele}{'_' + a.effort if a.effort else ''}"
     brut, applique = ESSAIS / f"{nom}.json", ESSAIS / f"{nom}_applique.json"
     if a.etape == "estimer":
         t_in = sum((len(consigne) + len(json.dumps(e, ensure_ascii=False))) / 3.6 for e in entrees.values())
@@ -251,7 +268,8 @@ def main() -> None:
     applique.write_text(json.dumps(sorties, ensure_ascii=False, indent=1), encoding="utf-8")
     print(f"corrections appliquées {journal['appliquees']}, non appliquées (introuvables ou ambiguës) "
           f"{journal['non_appliquees']}, JSON invalides {journal['json_invalide']}")
-    subprocess.run([sys.executable, str(ROOT / "scripts" / "v2_evaluer_nettoyage.py"), "--sortie", str(applique)])
+    if not a.v2:                                         # notation contre l'étalon (échantillon seulement)
+        subprocess.run([sys.executable, str(ROOT / "scripts" / "v2_evaluer_nettoyage.py"), "--sortie", str(applique)])
 
 
 if __name__ == "__main__":

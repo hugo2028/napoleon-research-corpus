@@ -47,8 +47,32 @@ def fiche(base: Base, k: str) -> dict:
     return f
 
 
-def entree(base: Base, doc) -> tuple[dict, str]:
-    d = base.document(doc)
+V2 = GRAPHE_DIR.parent / "data" / "v2" / "documents_struct.jsonl"
+
+
+def pieces_v2(debut: str, fin: str, corrige: str | None = None) -> dict:
+    """Pièces entières de la v2 (Correspondance) datées entre debut et fin : texte brut de l'OCR, ou, avec corrige,
+    le texte corrigé (data/v2/essais/<corrige>_applique.json : destinataire, texte, signature ; les notes de
+    l'éditeur et la provenance, mises à part par la correction, ne sont pas lues)."""
+    cor = json.loads((GRAPHE_DIR.parent / "data" / "v2" / "essais" / f"{corrige}_applique.json")
+                     .read_text(encoding="utf-8")) if corrige else {}
+    out = {}
+    for l in V2.open(encoding="utf-8"):
+        o = json.loads(l)
+        if debut <= (o.get("date") or "")[:10] <= fin:
+            texte = "\n".join(x for x in (o.get("destinataire"), o.get("ligne_date"), o.get("corps"), o.get("signature"))
+                              if isinstance(x, str) and x.strip())
+            if corrige and o["id"] in cor:
+                c = cor[o["id"]]
+                texte = "\n".join(x for x in ((c.get("en_tete") or {}).get("destinataire"), c.get("texte"),
+                                              c.get("signature")) if isinstance(x, str) and x.strip())
+            out[o["id"]] = {"doc": o["id"], "titre": (o.get("titre") or o["id"]).strip(), "date": o.get("date") or "",
+                            "texte": texte}
+    return out
+
+
+def entree(base: Base, doc, d: dict | None = None) -> tuple[dict, str]:
+    d = d or base.document(doc)
     cands, vus = [], set()
     for c in base.candidats(d["texte"], d["date"]):
         k = c["id"]
@@ -69,7 +93,7 @@ def entree(base: Base, doc) -> tuple[dict, str]:
                 f["ambigu"] = True
             cands.append(f)
     texte = (f"Document {doc} — {d['titre']}\nDate : {d['date']}\n\nCandidats du registre :\n"
-             f"{json.dumps(cands, ensure_ascii=False)}\n\nTexte :\n{d['texte'][:9000]}")
+             f"{json.dumps(cands, ensure_ascii=False)}\n\nTexte :\n{d['texte'][:40000]}")
     return d, texte
 
 
@@ -81,8 +105,25 @@ def controler(base: Base, d: dict, rep: dict) -> dict:
                                          appels=[{"outil": "chercher_wikidata", "args": {"nom": " ".join(
                                              m.get("forme", "") + " " + (m.get("nom_nil") or "") for m in mentions)}}])
     difficile = bool(rep.get("difficile")) or bool(erreurs)
+    rattacher_wikidata(base, d, mentions)
     return {"mentions": mentions, "liens": liens_ok, "liens_rejetes": rejets, "erreurs": erreurs,
             "difficile": difficile, "raisons": (rep.get("raisons") or []) + erreurs}
+
+
+def rattacher_wikidata(base: Base, d: dict, mentions: list) -> None:
+    """Entités « à chercher » : recherche Wikidata par script (gratuite, réponses gardées en cache). Rattachée
+    seulement si UN SEUL résultat porte exactement le nom proposé par le modèle (ou la forme de la lettre), comme
+    nom ou alias ; sinon elle reste à chercher (lecteur outillé)."""
+    for m in mentions:
+        if m.get("entite") != "A_CHERCHER" or m.get("type") not in ("personne", "lieu", "evenement", "institution"):
+            continue
+        noms = {plier(x) for x in (m.get("nom_nil"), m.get("forme")) if x}
+        res = base.chercher_wikidata(m.get("nom_nil") or m.get("forme"), m["type"], d.get("date", ""))["resultats"]
+        exacts = [r for r in res if noms & {plier(r.get("nom") or "")}
+                  | (noms & {plier(a) for a in (base.ent.get(r["id"], {}).get("alias") or [])})]
+        if len(exacts) == 1:
+            m.update(entite=exacts[0]["id"], certitude="probable",
+                     indice=(m.get("indice") or "") + f" [Wikidata par script : nom exact « {exacts[0].get('nom')} »]")
 
 
 ARTICLES = re.compile(r"^(?:le |la |les |l'|l’|du |des |de |d'|au |aux |general |citoyen |m\. |monsieur |sa majeste )+")
@@ -137,8 +178,13 @@ def main() -> None:
     ap.add_argument("--effort", help="réflexion (modèles gpt-5 / gpt-6), ex. low")
     ap.add_argument("--oui", action="store_true")
     ap.add_argument("--comparer", help="lecture de niveau B des mêmes documents (graphe/donnees/…)")
+    ap.add_argument("--v2", nargs=2, metavar=("DEBUT", "FIN"), help="pièces de la v2 datées entre ces deux dates")
+    ap.add_argument("--nom", help="nom du jeu (sortie), avec --v2")
+    ap.add_argument("--corrige", help="texte corrigé à lire, avec --v2 (ex. sujet_austerlitz_gpt-6.1-terra_low)")
     a = ap.parse_args()
-    sortie = GRAPHE_DIR / "donnees" / f"lectures_simple_{a.echantillon}_{a.modele}{'_' + a.effort if a.effort else ''}.jsonl"
+    jeu = a.nom or a.echantillon
+    sortie = GRAPHE_DIR / "donnees" / f"lectures_simple_{jeu}_{a.modele}{'_' + a.effort if a.effort else ''}.jsonl"
+    brut = sortie.with_suffix(".brut.jsonl")
     if a.comparer and sortie.exists() and not a.oui:
         return comparer(sortie, GRAPHE_DIR / "donnees" / a.comparer)
     if not a.oui:
@@ -148,14 +194,15 @@ def main() -> None:
     load_dotenv(GRAPHE_DIR.parent / ".env")
     client = OpenAI(api_key=os.getenv("LLM_API_KEY") or os.getenv("OPENAI_API_KEY") or os.getenv("OPEN_AI_KEY"))
     base = Base()
-    docs = [d["doc"] for d in json.loads((GRAPHE_DIR / "evaluations" / f"{a.echantillon}.json")
-                                         .read_text(encoding="utf-8"))["documents"]]
+    v2 = pieces_v2(*a.v2, corrige=a.corrige) if a.v2 else {}
+    docs = list(v2) if a.v2 else [d["doc"] for d in json.loads((GRAPHE_DIR / "evaluations" / f"{a.echantillon}.json")
+                                                         .read_text(encoding="utf-8"))["documents"]]
     consigne = CONSIGNE.read_text(encoding="utf-8")
     pi, po = PRIX[a.modele]
     cout, verrou, lignes = [0.0], Lock(), {}
     debut = time.time()
 
-    entrees = {doc: entree(base, doc) for doc in docs}     # la base SQLite reste dans ce fil
+    entrees = {doc: entree(base, doc, v2.get(doc)) for doc in docs}     # la base SQLite reste dans ce fil
 
     def un(doc):
         with verrou:
@@ -172,6 +219,8 @@ def main() -> None:
         except json.JSONDecodeError:
             rep = {"difficile": True, "raisons": ["JSON invalide"]}
         l = {"doc": doc, "titre": d["titre"], "date": d["date"], "niveau": "A", "modele": a.modele,
+             **({"texte": d["texte"], "source": f"v2 corrigée ({a.corrige})" if a.corrige else "v2 (OCR brut)"}
+               if a.v2 else {}),
              "_rep": rep, "tokens": [r.usage.prompt_tokens, r.usage.completion_tokens],
              "cout": round(c, 5)}
         with verrou:
@@ -182,6 +231,9 @@ def main() -> None:
 
     with ThreadPoolExecutor(max_workers=6) as ex:
         list(ex.map(un, docs))
+    # Réponses du modèle gardées avant les contrôles et la recherche Wikidata (lente, freinée par Wikidata) : une
+    # interruption ne perd rien de ce qui est payé ; --reprendre repart de ce fichier sans rappeler le modèle
+    brut.write_text("\n".join(json.dumps(l, ensure_ascii=False) for l in lignes.values()), encoding="utf-8")
     for doc, l in lignes.items():                        # contrôles dans ce fil (base SQLite)
         l.update(controler(base, entrees[doc][0], l.pop("_rep")))
     with sortie.open("w", encoding="utf-8") as f:
@@ -189,7 +241,7 @@ def main() -> None:
             if doc in lignes:
                 f.write(json.dumps(lignes[doc], ensure_ascii=False) + "\n")
     n = len(lignes)
-    manifeste = {"etape": "3-essai-lecture-A", "protocole": "1.7", "echantillon": a.echantillon,
+    manifeste = {"etape": "3-essai-lecture-A", "protocole": "1.7", "echantillon": jeu,
                  "sortie": sortie.name, "date": dt.datetime.now().isoformat(timespec="seconds"), "modele": a.modele,
                  "consigne_sha256": hashlib.sha256(consigne.encode("utf-8")).hexdigest(),
                  "registre_sha256": hashlib.sha256(REGISTRE.read_bytes()).hexdigest(), "documents": docs,

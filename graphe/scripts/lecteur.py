@@ -84,6 +84,7 @@ class Base:
         self.g = sqlite3.connect(GRAPHE)
         _, self.passages = build_letter_index(self.lc)
         self.lectures = []
+        self.v2 = {}                                      # pièces de la v2 lues (--v2), sinon la base actuelle
         if SORTIE.exists():
             self.lectures = [json.loads(l) for l in SORTIE.read_text(encoding="utf-8").splitlines() if l.strip()]
         # Formes de chaque entité : nom, alias, formes vues dans le corpus (graphe provisoire)
@@ -293,6 +294,14 @@ class Base:
         return {"rattachements": out[-8:]} if out else {"rattachements": [], "note": "forme jamais rattachée"}
 
     def lettres_voisines(self, doc):
+        if self.v2:                                      # pièces de la v2 : voisines dans l'ordre de l'édition
+            ids = list(self.v2)
+            k = ids.index(doc) if doc in ids else -1
+            if k < 0:
+                return {"voisines": [], "note": "document inconnu"}
+            return {"voisines": [{"id": i, "titre": self.v2[i]["titre"][:70], "date": self.v2[i]["date"],
+                                  "debut": self.v2[i]["texte"][:220].replace("\n", " ")}
+                                 for i in ids[max(0, k - 4):k + 5] if i != doc]}
         rows = self.lc.execute("SELECT id, title, date_iso, substr(text, 1, 220) FROM chunks WHERE id BETWEEN ? AND ? "
                                "AND id != ? ORDER BY id", (doc - 4, doc + 4, doc)).fetchall()
         return {"voisines": [{"id": r[0], "titre": (r[1] or "")[:70], "date": r[2], "debut": (r[3] or "").replace("\n", " ")}
@@ -458,7 +467,7 @@ def verifier(base, docu, args, appels=()):
 
 
 def lire(client, base, doc, consigne, modele):
-    d = base.document(doc)
+    d = base.v2.get(doc) or base.document(doc)
     cands = base.candidats(d["texte"], d["date"])
     messages = [{"role": "system", "content": consigne},
                 {"role": "user", "content": f"Document {doc} — {d['titre']}\nDate : {d['date']}\n\n"
@@ -497,8 +506,8 @@ def lire(client, base, doc, consigne, modele):
                 fn = getattr(base, c.function.name, None)
                 try:
                     res = fn(**a) if fn else {"_erreur": "outil inconnu"}
-                except TypeError as e:
-                    res = {"_erreur": str(e)}
+                except Exception as e:                   # noqa: BLE001 — l'erreur est rendue au modèle
+                    res = {"_erreur": f"{type(e).__name__}: {e}"[:300]}
             messages.append({"role": "tool", "tool_call_id": c.id, "content": json.dumps(res, ensure_ascii=False)[:6000]})
         if fini:
             pin, pout = PRIX.get(modele, (0, 0))
@@ -533,9 +542,19 @@ def main():
     ap.add_argument("--sortie", help="fichier de sortie (jsonl) dans graphe/donnees/")
     ap.add_argument("--essai-difficiles", type=int, default=0)
     ap.add_argument("--model", default=MODELE)
+    ap.add_argument("--v2", nargs=2, metavar=("DEBUT", "FIN"), help="pièces de la v2 datées entre ces deux dates")
+    ap.add_argument("--nom", help="nom du jeu (sortie lectures_outille_<nom>_<modèle>.jsonl), avec --v2")
+    ap.add_argument("--plafond", type=float, default=1.0, help="dépense maximale de ce lancement ($)")
+    ap.add_argument("--corrige", help="texte corrigé à lire, avec --v2 (ex. sujet_austerlitz_gpt-6.1-terra_low)")
     args = ap.parse_args()
     base = Base()
-    if args.echantillon:
+    if args.v2:
+        from lecture_simple import pieces_v2      # noqa: E402
+        base.v2 = pieces_v2(*args.v2, corrige=args.corrige)
+        args.sortie = args.sortie or f"lectures_outille_{args.nom}_{args.model}.jsonl"
+    if args.v2:
+        docs = list(base.v2)
+    elif args.echantillon:
         docs = [d["doc"] for d in json.loads((GRAPHE_DIR / "evaluations" / f"{args.echantillon}.json")
                                              .read_text(encoding="utf-8"))["documents"]]
     else:
@@ -546,7 +565,13 @@ def main():
     debut, cout, n = time.time(), 0.0, 0
     with sortie.open("a", encoding="utf-8") as f:
         for doc in docs:
+            if cout >= args.plafond:
+                print(f"Plafond atteint ({cout:.4f} $) : arrêt avant {doc}")
+                break
             l = lire(client, base, doc, consigne, args.model)
+            if base.v2:
+                l.update(texte=base.v2[doc]["texte"], source=f"v2 corrigée ({args.corrige})" if args.corrige
+                         else "v2 (OCR brut)")
             base.lectures.append(l)
             f.write(json.dumps(l, ensure_ascii=False) + "\n")
             f.flush()
@@ -556,7 +581,7 @@ def main():
                   f"{len(l.get('liens', []))} liens ({len(l.get('liens_rejetes', []))} rejetés), "
                   f"{len(l['appels'])} appels, {l.get('cout', 0):.4f} $", flush=True)
     manifeste = {"etape": "3-essai-lecteur-B", "protocole": "1.5",
-                 "echantillon": args.echantillon, "sortie": sortie.name, "date": dt.datetime.now().isoformat(timespec="seconds"),
+                 "echantillon": args.nom or args.echantillon, "sortie": sortie.name, "date": dt.datetime.now().isoformat(timespec="seconds"),
                  "modele": args.model, "consigne_sha256": hashlib.sha256(consigne.encode("utf-8")).hexdigest(),
                  "registre_sha256": hashlib.sha256(REGISTRE.read_bytes()).hexdigest(), "documents": docs,
                  "lus": n, "cout": round(cout, 4), "duree_s": round(time.time() - debut)}
