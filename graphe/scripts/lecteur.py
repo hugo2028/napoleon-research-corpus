@@ -45,7 +45,7 @@ EVENEMENT = re.compile(r"\b(?:bataille|combat|siège|siege|journée|affaire|pris
                        r"capitulation|passage)\b", re.I)
 MODELE = "gpt-4.1-mini"
 MAX_ETAPES = 14
-PRIX = {"gpt-4.1-mini": (0.40, 1.60), "gpt-4.1": (2.00, 8.00)}
+PRIX = {"gpt-4.1-mini": (0.40, 1.60), "gpt-4.1": (2.00, 8.00), "gpt-6-luna": (0.10, 0.50), "gpt-6.1-terra": (1.00, 5.00)}
 
 
 def plier(s: str) -> str:
@@ -468,7 +468,8 @@ def lire(client, base, doc, consigne, modele):
     for etape in range(MAX_ETAPES):
         dernier = etape >= MAX_ETAPES - 2
         r = client.chat.completions.create(
-            model=modele, temperature=0, messages=messages, tools=OUTILS,
+            model=modele, **({"reasoning_effort": "low"} if modele.startswith(("gpt-5", "gpt-6")) else {"temperature": 0}),
+            messages=messages, tools=OUTILS,
             tool_choice={"type": "function", "function": {"name": "enregistrer_lecture"}} if dernier else "required")
         tin += r.usage.prompt_tokens
         tout += r.usage.completion_tokens

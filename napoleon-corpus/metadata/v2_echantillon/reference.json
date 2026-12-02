@@ -1,0 +1,2152 @@
+[
+ {
+  "id": "corr-09-07698",
+  "date": "1804-04-19",
+  "niveau": 1,
+  "auteur": "Napoléon",
+  "corrections_ocr": [
+   {
+    "champ": "ligne_date",
+    "ocr": "99 germinal",
+    "attendu": "29 germinal"
+   },
+   {
+    "champ": "ligne_date",
+    "ocr": "180lt",
+    "attendu": "1804"
+   }
+  ],
+  "notes_a_separer": [],
+  "remarques": "29 germinal an XII = 19 avril 1804.",
+  "categorie": "OCR très abîmé",
+  "date_v2": "1804-04-19"
+ },
+ {
+  "id": "corr-07-05392",
+  "date": "1801-02-18",
+  "niveau": 1,
+  "auteur": "Napoléon",
+  "corrections_ocr": [
+   {
+    "champ": "ligne_date",
+    "ocr": "18février",
+    "attendu": "18 février"
+   },
+   {
+    "ocr": "queje",
+    "attendu": "que je"
+   },
+   {
+    "ocr": "Régulas",
+    "attendu": "Régulus"
+   }
+  ],
+  "notes_a_separer": [],
+  "categorie": "OCR très abîmé",
+  "date_v2": "1801-02-18"
+ },
+ {
+  "id": "corr-27-21670",
+  "date": "1815-01-29",
+  "niveau": 1,
+  "auteur": "Napoléon (décision en marge d'un rapport de Bertrand)",
+  "corrections_ocr": [
+   {
+    "ocr": "îtfiô",
+    "attendu": "1815"
+   },
+   {
+    "ocr": "6 2 francs 3o centimes",
+    "attendu": "62 francs 30 centimes"
+   }
+  ],
+  "texte_napoleon": "N'ayant pas ordonné cette dépense, qui n'est pas portée au budget, la princesse la payera. Il en sera de même pour toutes les dépenses de ce genre qui ne seraient pas approuvées avant de les faire.",
+  "texte_autre_auteur": "J'ai l'honneur de soumettre à l'approbation de Votre Majesté la dépense faite pour établir huit stores dans le salon de la princesse Borghese. La toile a été fournie par la princesse. La dépense faite s'élève à 62 francs 30 centimes. Le grand maréchal, BERTRAND.",
+  "notes_a_separer": [],
+  "remarques": "Deux colonnes entremêlées par l'OCR : le rapport de Bertrand et la décision de Napoléon doivent être séparés et remis dans l'ordre ; le jour du rapport (« 3J ») est illisible et ne doit pas être inventé.",
+  "categorie": "OCR très abîmé",
+  "date_v2": "1815-01-29"
+ },
+ {
+  "id": "corr-02-01496",
+  "date": "1797-02-14",
+  "niveau": 1,
+  "auteur": "Napoléon",
+  "corrections_ocr": [
+   {
+    "ocr": "Quarlicr géaiiral",
+    "attendu": "Quartier général"
+   },
+   {
+    "ocr": "Macerala",
+    "attendu": "Macerata"
+   },
+   {
+    "ocr": "plu litige",
+    "attendu": "pluviôse"
+   },
+   {
+    "ocr": "féurier",
+    "attendu": "février"
+   },
+   {
+    "ocr": "du. soir",
+    "attendu": "du soir"
+   },
+   {
+    "ocr": "géuéial",
+    "attendu": "général"
+   },
+   {
+    "ocr": "étaut",
+    "attendu": "étant"
+   },
+   {
+    "ocr": "asoir",
+    "attendu": "avoir"
+   },
+   {
+    "ocr": "aprèsnlemain",
+    "attendu": "après-demain"
+   },
+   {
+    "ocr": "«t qu'il",
+    "attendu": "et qu'il"
+   },
+   {
+    "ocr": "63*",
+    "attendu": "63e"
+   },
+   {
+    "ocr": "Cortoua-",
+    "attendu": "Cortona."
+   },
+   {
+    "ocr": "BONQPARTE",
+    "attendu": "BONAPARTE"
+   }
+  ],
+  "notes_a_separer": [],
+  "remarques": "La ligne de date est restée dans le corps et la date n'a pas été lue aux étapes 1-2 : 26 pluviôse an V = 14 février 1797. Napoléon parle de lui à la troisième personne (« le général en chef ») : à garder tel quel.",
+  "categorie": "OCR très abîmé",
+  "date_v2": null
+ },
+ {
+  "id": "corr-06-05237",
+  "date": "1800-12-22",
+  "niveau": 1,
+  "auteur": "Napoléon",
+  "corrections_ocr": [
+   {
+    "champ": "ligne_date",
+    "ocr": "JMceœbre",
+    "attendu": "décembre"
+   },
+   {
+    "ocr": "l'wi",
+    "attendu": "l'un"
+   },
+   {
+    "ocr": "Gê«e»",
+    "attendu": "Gênes"
+   },
+   {
+    "ocr": "Brime",
+    "attendu": "Brune"
+   },
+   {
+    "ocr": "expéditions-.",
+    "attendu": "expéditions."
+   },
+   {
+    "ocr": "générât Marmoni",
+    "attendu": "général Marmont"
+   },
+   {
+    "ocr": "frimaire-,",
+    "attendu": "frimaire,"
+   },
+   {
+    "ocr": "tàchera",
+    "attendu": "tâchera"
+   },
+   {
+    "ocr": "secoars",
+    "attendu": "secours"
+   },
+   {
+    "ocr": "diverlisseJDeM",
+    "attendu": "divertissement"
+   },
+   {
+    "ocr": "possible- v Les",
+    "attendu": "possible. Les"
+   },
+   {
+    "ocr": "de-faire",
+    "attendu": "de faire"
+   },
+   {
+    "ocr": "BimiBi",
+    "attendu": "Rimini"
+   },
+   {
+    "ocr": "dePesaro",
+    "attendu": "de Pesaro"
+   },
+   {
+    "ocr": "trouvàt-il",
+    "attendu": "trouvât-il"
+   }
+  ],
+  "notes_a_separer": [
+   "Comm. par M. le prince de Wagram."
+  ],
+  "signature_attendue": "BONAPARTE.",
+  "remarques": "Signature et provenance restées dans le corps (« Gomm. par M. le peince de Wagram. ») : à séparer et corriger. « trois bâtiments » puis « six bâtiments » : leçon de l'original, à ne pas harmoniser.",
+  "categorie": "OCR très abîmé",
+  "date_v2": "1800-12-22"
+ },
+ {
+  "id": "corr-21-17168",
+  "date": "1810-11-27",
+  "niveau": 1,
+  "auteur": "Napoléon",
+  "corrections_ocr": [
+   {
+    "ocr": "à'employer",
+    "attendu": "à employer"
+   },
+   {
+    "ocr": "magona1",
+    "attendu": "magona"
+   },
+   {
+    "ocr": "surplus-",
+    "attendu": "surplus"
+   },
+   {
+    "ocr": "mème",
+    "attendu": "même"
+   },
+   {
+    "ocr": "tjue",
+    "attendu": "que"
+   },
+   {
+    "ocr": "ayec",
+    "attendu": "avec"
+   },
+   {
+    "ocr": "Faitesmoi",
+    "attendu": "Faites-moi"
+   }
+  ],
+  "notes_a_separer": [],
+  "remarques": "« magona1 » : appel de note (la note elle-même n'est pas dans la pièce) ; minute sans signature.",
+  "categorie": "OCR très abîmé",
+  "date_v2": "1810-11-27"
+ },
+ {
+  "id": "corr-15-12822",
+  "date": "1807-06-24",
+  "niveau": 1,
+  "auteur": "Napoléon (bulletin officiel)",
+  "corrections_ocr": [
+   {
+    "ocr": "avoi une",
+    "attendu": "avoir une"
+   },
+   {
+    "ocr": "ui pavillon",
+    "attendu": "un pavillon"
+   }
+  ],
+  "notes_a_separer": [
+   "Moniteur du 8 juillet 1807.",
+   "(En minute au Dépôt de la guerre.)"
+  ],
+  "remarques": "Provenance restée dans le corps (« (ED minute au Dépôt de la gaerre.) ») : à séparer et corriger.",
+  "categorie": "bulletin",
+  "date_v2": "1807-06-24"
+ },
+ {
+  "id": "corr-19-15487",
+  "date": "1809-07-03",
+  "niveau": 1,
+  "auteur": "Napoléon (bulletin officiel)",
+  "corrections_ocr": [
+   {
+    "ocr": "dé l'ennemi",
+    "attendu": "de l'ennemi"
+   },
+   {
+    "ocr": "5oo hommes",
+    "attendu": "500 hommes"
+   },
+   {
+    "ocr": "le 3o,",
+    "attendu": "le 30,"
+   },
+   {
+    "ocr": "trèspetit",
+    "attendu": "très petit"
+   },
+   {
+    "ocr": "2 5 o prisonniers",
+    "attendu": "250 prisonniers"
+   },
+   {
+    "ocr": "ôfficiers",
+    "attendu": "officiers"
+   },
+   {
+    "ocr": "do canon",
+    "attendu": "de canon"
+   },
+   {
+    "ocr": "4oo toises",
+    "attendu": "400 toises"
+   },
+   {
+    "ocr": "assures contre",
+    "attendu": "assurés contre"
+   },
+   {
+    "ocr": "Hivoli",
+    "attendu": "Rivoli"
+   },
+   {
+    "ocr": "tète de pont",
+    "attendu": "tête de pont"
+   },
+   {
+    "ocr": "hauteifr",
+    "attendu": "hauteur"
+   }
+  ],
+  "notes_a_separer": [],
+  "remarques": "Avant correction du découpage, cette pièce avalait les n° 15488-15490 (en-têtes « 15:88. — », « 15-489. — », « 15190. — »). « à -9 5o toises » : lecture incertaine, ne pas deviner.",
+  "categorie": "bulletin",
+  "date_v2": "1809-07-03"
+ },
+ {
+  "id": "corr-14-11780",
+  "date": "1807-02-05",
+  "niveau": 1,
+  "auteur": "Napoléon (bulletin officiel)",
+  "corrections_ocr": [
+   {
+    "champ": "destinataire",
+    "ocr": "56\"",
+    "attendu": "56e"
+   },
+   {
+    "ocr": "théàtre",
+    "attendu": "théâtre"
+   },
+   {
+    "ocr": "Le -5e corps",
+    "attendu": "Le 5e corps"
+   },
+   {
+    "ocr": "Willen-j .berg",
+    "attendu": "Willenberg"
+   },
+   {
+    "ocr": "6' corps",
+    "attendu": "6e corps"
+   },
+   {
+    "ocr": "OsterÕde",
+    "attendu": "Osterode"
+   },
+   {
+    "ocr": "Le Il!, février",
+    "attendu": "Le 1er février"
+   },
+   {
+    "ocr": "de.Liebstadt",
+    "attendu": "de Liebstadt"
+   },
+   {
+    "ocr": "de - se porter",
+    "attendu": "de se porter"
+   },
+   {
+    "ocr": "rmanœuvre",
+    "attendu": "manœuvre"
+   },
+   {
+    "ocr": "Levai",
+    "attendu": "Leval"
+   },
+   {
+    "ocr": "lo pont",
+    "attendu": "le pont"
+   },
+   {
+    "ocr": "4Gr",
+    "attendu": "46e"
+   },
+   {
+    "ocr": "brignde",
+    "attendu": "brigade"
+   },
+   {
+    "ocr": "de-dragons",
+    "attendu": "de dragons"
+   },
+   {
+    "ocr": "partiellleS",
+    "attendu": "partielles"
+   },
+   {
+    "ocr": "el le thermomètre",
+    "attendu": "et le thermomètre"
+   },
+   {
+    "ocr": "dw 4",
+    "attendu": "du 4"
+   },
+   {
+    "ocr": "grand-dmc",
+    "attendu": "grand-duc"
+   },
+   {
+    "ocr": "Nej",
+    "attendu": "Ney"
+   },
+   {
+    "ocr": "La6alle",
+    "attendu": "Lasalle"
+   },
+   {
+    "ocr": "diuisiou",
+    "attendu": "division"
+   },
+   {
+    "ocr": "DEPPEK",
+    "attendu": "DEPPEN"
+   },
+   {
+    "ocr": "secanonnait",
+    "attendu": "se canonnait"
+   },
+   {
+    "ocr": "A.la nuit",
+    "attendu": "A la nuit"
+   },
+   {
+    "ocr": "là poitrine",
+    "attendu": "la poitrine"
+   }
+  ],
+  "notes_a_separer": [
+   "Moniteur du 24 février 1807.",
+   "(En minute au Dépôt de la guerre.)"
+  ],
+  "remarques": "Intertitres du bulletin (« COMBAT DE BERGFRIEDE. ») à garder. Provenance restée dans le corps.",
+  "categorie": "bulletin",
+  "date_v2": "1807-02-05"
+ },
+ {
+  "id": "corr-14-11349",
+  "date": "1806-12-01",
+  "niveau": 1,
+  "auteur": "Napoléon (bulletin officiel)",
+  "corrections_ocr": [
+   {
+    "champ": "ligne_date",
+    "ocr": "1\" décembre",
+    "attendu": "1er décembre"
+   },
+   {
+    "ocr": "'Le 27",
+    "attendu": "Le 27"
+   },
+   {
+    "ocr": "l'élo,ge",
+    "attendu": "l'éloge"
+   }
+  ],
+  "notes_a_separer": [
+   "Moniteur du 12 décembre 1806.",
+   "(En minute au Dépôt de la guerre.)"
+  ],
+  "categorie": "bulletin",
+  "date_v2": "1806-12-01"
+ },
+ {
+  "id": "corr-07-05641",
+  "date": "1801-07-18",
+  "niveau": 1,
+  "auteur": "Napoléon (Premier consul)",
+  "corrections_ocr": [
+   {
+    "champ": "destinataire",
+    "ocr": "RIllE. GAUCHE",
+    "attendu": "RIVE GAUCHE"
+   },
+   {
+    "champ": "ligne_date",
+    "ocr": "jnilet",
+    "attendu": "juillet"
+   }
+  ],
+  "notes_a_separer": [
+   "Archives de l'Empire."
+  ],
+  "signature_attendue": "BONAPARTE.",
+  "remarques": "Signature et provenance (« Azchivcs de l'Empire. ») restées dans le corps.",
+  "categorie": "proclamation",
+  "date_v2": "1801-07-18"
+ },
+ {
+  "id": "corr-06-04723",
+  "date": "1800-04-21",
+  "niveau": 1,
+  "auteur": "Napoléon (proclamation des Consuls)",
+  "corrections_ocr": [
+   {
+    "champ": "destinataire",
+    "ocr": "ÂtX HABITANTS",
+    "attendu": "AUX HABITANTS"
+   },
+   {
+    "champ": "destinataire",
+    "ocr": "CONSTITUTION1",
+    "attendu": "CONSTITUTION"
+   },
+   {
+    "ocr": "uue loi",
+    "attendu": "une loi"
+   },
+   {
+    "ocr": "vçrus",
+    "attendu": "vous"
+   },
+   {
+    "ocr": "rçtour",
+    "attendu": "retour"
+   }
+  ],
+  "notes_a_separer": [],
+  "categorie": "proclamation",
+  "date_v2": "1800-04-21"
+ },
+ {
+  "id": "corr-18-14537",
+  "date": "1808-12-07",
+  "niveau": 1,
+  "auteur": "Napoléon",
+  "corrections_ocr": [
+   {
+    "champ": "ligne_date",
+    "ocr": "t 808",
+    "attendu": "1808"
+   },
+   {
+    "ocr": "o Espagnols",
+    "attendu": "Espagnols"
+   },
+   {
+    "ocr": "s est passé",
+    "attendu": "s'est passé"
+   },
+   {
+    "ocr": "» Je vous avais dit",
+    "attendu": "Je vous avais dit"
+   },
+   {
+    "ocr": "donné - la force",
+    "attendu": "donné la force"
+   }
+  ],
+  "notes_a_separer": [],
+  "remarques": "Provenance « Extrait du Moniteur du a3 décembre 1808 » : 23 décembre (champ provenance).",
+  "categorie": "proclamation",
+  "date_v2": "1808-12-07"
+ },
+ {
+  "id": "corr-14-11352",
+  "date": "1806-12-02",
+  "niveau": 1,
+  "auteur": "Napoléon",
+  "corrections_ocr": [
+   {
+    "ocr": "BonneEspérance",
+    "attendu": "Bonne-Espérance"
+   },
+   {
+    "ocr": "NAroLÉoN",
+    "attendu": "NAPOLÉON"
+   }
+  ],
+  "notes_a_separer": [
+   "Moniteur du 12 décembre 1806.",
+   "(En minute au Dépôt de la guerre.)"
+  ],
+  "signature_attendue": "NAPOLÉON.",
+  "remarques": "Signature et provenance (« Moniteur da 12 décembre ») restées dans le corps.",
+  "categorie": "proclamation",
+  "date_v2": "1806-12-02"
+ },
+ {
+  "id": "corr-15-12268",
+  "date": "1807-04-02",
+  "niveau": 1,
+  "auteur": "Napoléon",
+  "corrections_ocr": [
+   {
+    "ocr": "Osterodc",
+    "attendu": "Osterode"
+   }
+  ],
+  "notes_a_separer": [],
+  "remarques": "« l'ordonnateur du quartier général en1' est à Riesenburg » : leçon incertaine (« qui est » ?), ne pas inventer ; les chiffres (30,000, 20,000, 11,000, 50,000, 35,000, 15,000) doivent rester identiques.",
+  "categorie": "ordre à tableaux",
+  "date_v2": "1807-04-02"
+ },
+ {
+  "id": "corr-18-14473",
+  "date": "1808-11-14",
+  "niveau": 1,
+  "auteur": "Napoléon",
+  "corrections_ocr": [
+   {
+    "champ": "destinataire",
+    "ocr": "AL GÉNÉRAL",
+    "attendu": "AU GÉNÉRAL"
+   },
+   {
+    "champ": "destinataire",
+    "ocr": "HE L'ADMINISTRATION",
+    "attendu": "DE L'ADMINISTRATION"
+   },
+   {
+    "ocr": "no\\eml)re",
+    "attendu": "novembre"
+   },
+   {
+    "ocr": "avec 1 état",
+    "attendu": "avec l'état"
+   },
+   {
+    "ocr": "1 60,000",
+    "attendu": "160,000"
+   },
+   {
+    "ocr": "23.000",
+    "attendu": "23,000"
+   },
+   {
+    "ocr": "des- voleurs",
+    "attendu": "des voleurs"
+   },
+   {
+    "ocr": "seront. payés",
+    "attendu": "seront payés"
+   }
+  ],
+  "notes_a_separer": [],
+  "remarques": "Date fausse aux étapes 1-2 (2 novembre, date du rapport cité) : la ligne de date restée dans le corps donne Burgos, 14 novembre 1808. « 3(j.ooo shakos » : chiffre illisible (36,000 ?), ne pas deviner.",
+  "categorie": "ordre à tableaux",
+  "date_v2": "1808-11-02"
+ },
+ {
+  "id": "corr-14-11567",
+  "date": "1807-01-06",
+  "niveau": 1,
+  "auteur": "Napoléon",
+  "corrections_ocr": [],
+  "notes_a_separer": [],
+  "remarques": "Texte propre : sert à vérifier que le nettoyage ne change rien, chiffres compris (997, 12,500, 71,600, 76,700, 5,100).",
+  "categorie": "ordre à tableaux",
+  "date_v2": "1807-01-06"
+ },
+ {
+  "id": "corr-04-03323",
+  "date": "1798-09-16",
+  "niveau": 1,
+  "auteur": "Napoléon",
+  "corrections_ocr": [
+   {
+    "champ": "ligne_date",
+    "ocr": "3o fructidor au vi",
+    "attendu": "30 fructidor an VI"
+   },
+   {
+    "ocr": ", i 5o",
+    "attendu": "150"
+   },
+   {
+    "ocr": "2 5o",
+    "attendu": "250"
+   },
+   {
+    "ocr": "ho Pour",
+    "attendu": "4° Pour"
+   },
+   {
+    "ocr": "9\" classe. loo",
+    "attendu": "2e classe. 100"
+   },
+   {
+    "ocr": "he classe",
+    "attendu": "4e classe"
+   },
+   {
+    "ocr": "4o, 3o et 20",
+    "attendu": "40, 30 et 20"
+   },
+   {
+    "ocr": "70 Pour",
+    "attendu": "7° Pour"
+   },
+   {
+    "ocr": "90 Pour",
+    "attendu": "9° Pour"
+   },
+   {
+    "ocr": "1 o° Pour",
+    "attendu": "10° Pour"
+   },
+   {
+    "ocr": "1 5o",
+    "attendu": "150"
+   },
+   {
+    "ocr": "ke cl asse",
+    "attendu": "4e classe"
+   },
+   {
+    "ocr": "bou-\ntiquiers",
+    "attendu": "boutiquiers"
+   },
+   {
+    "ocr": "ART. 1 1.",
+    "attendu": "ART. 11."
+   },
+   {
+    "ocr": "an vu",
+    "attendu": "an VII"
+   }
+  ],
+  "notes_a_separer": [],
+  "signature_attendue": "BONAPARTE.",
+  "remarques": "Tableau des droits de patente aplati par l'OCR : les montants doivent rester rattachés à leur ligne, sans en inventer. « A publier dans un mois seulement » est une mention de la pièce, à garder (sans l'appel de note).",
+  "categorie": "ordre à tableaux",
+  "date_v2": "1798-09-16"
+ },
+ {
+  "id": "corr-03-01798",
+  "date": "1797-05-14",
+  "niveau": 1,
+  "auteur": "Napoléon",
+  "corrections_ocr": [
+   {
+    "ocr": ".trouverez",
+    "attendu": "trouverez"
+   },
+   {
+    "ocr": "cijoint",
+    "attendu": "ci-joint"
+   },
+   {
+    "ocr": "se. trouvent",
+    "attendu": "se trouvent"
+   }
+  ],
+  "notes_a_separer": [
+   "Cet ordre n'a pas été retrouvé."
+  ],
+  "signature_attendue": "BONAPARTE.",
+  "remarques": "Le post-scriptum après la signature (« Je vous prie de présenter mon respect à Son Altesse Royale. ») fait partie de la lettre.",
+  "categorie": "notes de l'éditeur",
+  "date_v2": "1797-05-14"
+ },
+ {
+  "id": "corr-04-02949",
+  "date": "1798-08-03",
+  "niveau": 1,
+  "auteur": "Napoléon",
+  "corrections_ocr": [
+   {
+    "champ": "ligne_date",
+    "ocr": "aoùl",
+    "attendu": "août"
+   },
+   {
+    "ocr": "khalyls\"",
+    "attendu": "khalyls"
+   },
+   {
+    "ocr": "13,ooo",
+    "attendu": "13,000"
+   },
+   {
+    "ocr": "3,ooo",
+    "attendu": "3,000"
+   }
+  ],
+  "notes_a_separer": [
+   "Pièce n° 286."
+  ],
+  "remarques": "Note de l'éditeur abîmée (« 1 Pièce n° a86»> ») : renvoi à une pièce, à garder en note.",
+  "categorie": "notes de l'éditeur",
+  "date_v2": "1798-08-03"
+ },
+ {
+  "id": "corr-26-20865",
+  "date": "1813-11-06",
+  "niveau": 1,
+  "auteur": "Napoléon",
+  "corrections_ocr": [
+   {
+    "ocr": "DE\"L'EMPIRE",
+    "attendu": "DE L'EMPIRE"
+   },
+   {
+    "ocr": "( Mayence",
+    "attendu": "Mayence"
+   }
+  ],
+  "notes_a_separer": [],
+  "remarques": "Suite du destinataire (« ARCHICHANCELIER DE L'EMPIRE, A PARIS. ») et ligne de date restées dans le corps : à remettre en en-tête. La note « Sœur du prince Poniatowski » n'appartient pas à cette lettre (note d'une autre pièce de la même page) : ne pas l'y rattacher.",
+  "categorie": "notes de l'éditeur",
+  "date_v2": "1813-11-06"
+ },
+ {
+  "id": "corr-10-08648",
+  "date": "1805-04-28",
+  "niveau": 1,
+  "auteur": "Napoléon",
+  "corrections_ocr": [
+   {
+    "champ": "ligne_date",
+    "ocr": "i8o5",
+    "attendu": "1805"
+   }
+  ],
+  "notes_a_separer": [
+   "Lacune dans la minute."
+  ],
+  "remarques": "Pièce lacunaire : ne pas compléter.",
+  "categorie": "notes de l'éditeur",
+  "date_v2": "1805-04-28"
+ },
+ {
+  "id": "corr-19-15381",
+  "date": "1809-06-19",
+  "niveau": null,
+  "auteur": "Berthier, prince de Neuchâtel, major général, sur ordre de l'Empereur",
+  "corrections_ocr": [
+   {
+    "champ": "destinataire",
+    "ocr": "L'A RM KG",
+    "attendu": "L'ARMÉE"
+   },
+   {
+    "champ": "destinataire",
+    "ocr": "CILLT",
+    "attendu": "CILLI"
+   },
+   {
+    "ocr": "avantpostes",
+    "attendu": "avant-postes"
+   },
+   {
+    "ocr": "Grœtz",
+    "attendu": "Grætz"
+   },
+   {
+    "ocr": "Gvulai",
+    "attendu": "Gyulai"
+   },
+   {
+    "ocr": "mouvoir. mais",
+    "attendu": "mouvoir, mais"
+   }
+  ],
+  "notes_a_separer": [
+   "Voir la note de la page 13."
+  ],
+  "remarques": "Lettre signée « Le prince de Neuchâtel, major général » et parlant de l'Empereur à la troisième personne : écrite sur ordre, pas de niveau 1 (le texte reste tel quel).",
+  "categorie": "notes de l'éditeur",
+  "date_v2": "1809-06-19"
+ },
+ {
+  "id": "corr-04-03145",
+  "date": "1798-08-28",
+  "niveau": 1,
+  "auteur": "Napoléon",
+  "corrections_ocr": [
+   {
+    "champ": "ligne_date",
+    "ocr": "38 août",
+    "attendu": "28 août"
+   },
+   {
+    "ocr": "du 29 1.",
+    "attendu": "du 29."
+   },
+   {
+    "ocr": "- BONAPARTE.",
+    "attendu": "BONAPARTE."
+   }
+  ],
+  "notes_a_separer": [],
+  "signature_attendue": "BONAPARTE.",
+  "remarques": "11 fructidor an VI = 28 août 1798 ; « 29 1. » : appel de note, la note manque.",
+  "categorie": "date républicaine",
+  "date_v2": "1798-08-28"
+ },
+ {
+  "id": "corr-09-07815",
+  "date": "1804-06-23",
+  "niveau": 1,
+  "auteur": "Napoléon",
+  "corrections_ocr": [
+   {
+    "champ": "ligne_date",
+    "ocr": "an xn (a3 juin",
+    "attendu": "an XII (23 juin"
+   }
+  ],
+  "notes_a_separer": [],
+  "categorie": "date républicaine",
+  "date_v2": "1804-06-23"
+ },
+ {
+  "id": "corr-09-07509",
+  "date": "1804-01-30",
+  "niveau": 1,
+  "auteur": "Napoléon",
+  "corrections_ocr": [
+   {
+    "champ": "ligne_date",
+    "ocr": "3o janvier 180&",
+    "attendu": "30 janvier 1804"
+   },
+   {
+    "ocr": "'servir",
+    "attendu": "servir"
+   },
+   {
+    "ocr": "c'anou\"\nnières",
+    "attendu": "canonnières"
+   },
+   {
+    "champ": "signature",
+    "ocr": "BOXAPARTE",
+    "attendu": "BONAPARTE"
+   }
+  ],
+  "notes_a_separer": [],
+  "categorie": "date républicaine",
+  "date_v2": "1804-01-30"
+ },
+ {
+  "id": "corr-09-07826",
+  "date": "1804-07-01",
+  "niveau": 1,
+  "auteur": "Napoléon",
+  "corrections_ocr": [
+   {
+    "champ": "ligne_date",
+    "ocr": "( i\" juillet 1 Bol¡ )",
+    "attendu": "(1er juillet 1804)"
+   }
+  ],
+  "notes_a_separer": [],
+  "categorie": "date républicaine",
+  "date_v2": "1804-07-01"
+ },
+ {
+  "id": "corr-04-02706",
+  "date": "1798-06-23",
+  "niveau": null,
+  "auteur": "état-major, par ordre du général en chef",
+  "corrections_ocr": [
+   {
+    "champ": "ligne_date",
+    "ocr": "a3 juin",
+    "attendu": "23 juin"
+   },
+   {
+    "ocr": "2 5e et la 7 5e",
+    "attendu": "25e et la 75e"
+   },
+   {
+    "ocr": "ke légère",
+    "attendu": "4e légère"
+   },
+   {
+    "ocr": "1 3e et la 6ge",
+    "attendu": "13e et la 69e"
+   },
+   {
+    "ocr": "ge et 85e",
+    "attendu": "9e et 85e"
+   },
+   {
+    "ocr": "Aimeras",
+    "attendu": "Almeras"
+   },
+   {
+    "ocr": "ike de dragons",
+    "attendu": "14e de dragons"
+   },
+   {
+    "champ": "par_ordre",
+    "ocr": "général un chef",
+    "attendu": "général en chef"
+   }
+  ],
+  "notes_a_separer": [],
+  "remarques": "Ordre « par ordre du général en chef » : pas de niveau 1.",
+  "categorie": "date républicaine",
+  "date_v2": "1798-06-23"
+ },
+ {
+  "id": "corr-02-01563",
+  "date": "1797-03-13",
+  "niveau": null,
+  "auteur": "état-major, par ordre du général en chef",
+  "corrections_ocr": [
+   {
+    "ocr": "tàcher",
+    "attendu": "tâcher"
+   }
+  ],
+  "notes_a_separer": [],
+  "remarques": "La ligne de date a été prise pour le destinataire et la date n'a pas été lue : 23 ventôse an V = 13 mars 1797 ; « Dépôt de la guerre » sans point.",
+  "categorie": "par ordre",
+  "date_v2": null
+ },
+ {
+  "id": "corr-01-00406",
+  "date": "1796-05-13",
+  "niveau": null,
+  "auteur": "état-major, par ordre du général en chef",
+  "corrections_ocr": [
+   {
+    "champ": "ligne_date",
+    "ocr": "ai floréal an îv",
+    "attendu": "24 floréal an IV"
+   }
+  ],
+  "notes_a_separer": [],
+  "categorie": "par ordre",
+  "date_v2": "1796-05-13"
+ },
+ {
+  "id": "corr-17-13994",
+  "date": "1808-05-26",
+  "niveau": 1,
+  "auteur": "Napoléon",
+  "corrections_ocr": [
+   {
+    "ocr": "cela est\" tellement",
+    "attendu": "cela est tellement"
+   }
+  ],
+  "notes_a_separer": [
+   "D'après la copie. Archives de l'agriculture, du commerce et des travaux publics."
+  ],
+  "signature_attendue": "NAPOLÉON.",
+  "remarques": "Signature et provenance (« D'après ta copie ») restées dans le corps.",
+  "categorie": "numéro déduit",
+  "date_v2": "1808-05-26"
+ },
+ {
+  "id": "corr-10-08754",
+  "date": "1805-05-19",
+  "niveau": 1,
+  "auteur": "Napoléon",
+  "corrections_ocr": [
+   {
+    "champ": "ligne_date",
+    "ocr": "an XllI ( 19 mai 18 o 5 )",
+    "attendu": "an XIII (19 mai 1805)"
+   },
+   {
+    "ocr": "ofiicier",
+    "attendu": "officier"
+   }
+  ],
+  "notes_a_separer": [],
+  "categorie": "numéro déduit",
+  "date_v2": "1805-05-19"
+ },
+ {
+  "id": "corr-01-00629",
+  "date": "1796-06-14",
+  "niveau": 1,
+  "auteur": "Napoléon",
+  "corrections_ocr": [
+   {
+    "champ": "ligne_date",
+    "ocr": "1 h juin",
+    "attendu": "14 juin"
+   },
+   {
+    "ocr": "étran1 gère",
+    "attendu": "étrangère"
+   }
+  ],
+  "notes_a_separer": [],
+  "categorie": "date douteuse",
+  "date_v2": "1796-06-14"
+ },
+ {
+  "id": "corr-08-07018",
+  "date": "1803-08-19",
+  "niveau": null,
+  "auteur": "par ordre du Premier Consul",
+  "corrections_ocr": [
+   {
+    "champ": "ligne_date",
+    "ocr": "10r fructidor an xi",
+    "attendu": "1er fructidor an XI"
+   }
+  ],
+  "notes_a_separer": [],
+  "categorie": "date douteuse",
+  "date_v2": "1803-08-19"
+ },
+ {
+  "id": "corr-11-09572",
+  "date": "1805-12-14",
+  "niveau": 1,
+  "auteur": "Napoléon (ordre du jour)",
+  "corrections_ocr": [
+   {
+    "champ": "ligne_date",
+    "ocr": "(Ill décembre i8o5)",
+    "attendu": "(14 décembre 1805)"
+   }
+  ],
+  "notes_a_separer": [],
+  "remarques": "Ordre du jour signé NAPOLÉON, l'Empereur y parle de lui à la troisième personne : niveau 1, texte tel quel.",
+  "categorie": "date douteuse",
+  "date_v2": "1805-12-14"
+ },
+ {
+  "id": "corr-23-18661",
+  "date": "1812-04-23",
+  "niveau": 1,
+  "auteur": "Napoléon",
+  "corrections_ocr": [
+   {
+    "champ": "ligne_date",
+    "ocr": "a3 avril",
+    "attendu": "23 avril"
+   },
+   {
+    "ocr": "Bel-\nlune",
+    "attendu": "Bellune"
+   },
+   {
+    "ocr": "les lte, 7c et 9e",
+    "attendu": "les 4e, 7e et 9e"
+   },
+   {
+    "ocr": "3o,ooo",
+    "attendu": "30,000"
+   },
+   {
+    "ocr": "4o,ooo",
+    "attendu": "40,000"
+   },
+   {
+    "ocr": "irj brigade",
+    "attendu": "1re brigade"
+   },
+   {
+    "ocr": "Beggio",
+    "attendu": "Reggio"
+   },
+   {
+    "ocr": "oflicier",
+    "attendu": "officier"
+   },
+   {
+    "ocr": "je lue suis",
+    "attendu": "je me suis"
+   },
+   {
+    "ocr": "service v soit",
+    "attendu": "service y soit"
+   },
+   {
+    "ocr": "flotter On",
+    "attendu": "flotter. On"
+   },
+   {
+    "ocr": "lt,ooo",
+    "attendu": "4,000"
+   },
+   {
+    "ocr": "Magdeburg. Spandau",
+    "attendu": "Magdeburg, Spandau"
+   },
+   {
+    "ocr": "pouvoir. dans",
+    "attendu": "pouvoir, dans"
+   },
+   {
+    "ocr": "-9 5e et 26e",
+    "attendu": "25e et 26e"
+   },
+   {
+    "ocr": "due de Bellune",
+    "attendu": "duc de Bellune"
+   },
+   {
+    "ocr": "arriver. à",
+    "attendu": "arriver à"
+   },
+   {
+    "ocr": "1 5 mai",
+    "attendu": "15 mai"
+   },
+   {
+    "ocr": "jusqu a",
+    "attendu": "jusqu'à"
+   },
+   {
+    "ocr": "moyen. le",
+    "attendu": "moyen, le"
+   },
+   {
+    "ocr": "relnettez-moi",
+    "attendu": "remettez-moi"
+   }
+  ],
+  "notes_a_separer": [],
+  "remarques": "Date fausse aux étapes 1-2 (« a3 avril » lu 3 avril) : 23 avril 1812, cohérent avec « rendu le 26 ou le 27 à Berlin ». « la 1 e division », « la -9 5\" division », « la 3 e division militaire » : numéros incertains, ne pas deviner.",
+  "categorie": "longue (> 2 000 mots)",
+  "date_v2": "1812-04-03"
+ },
+ {
+  "id": "corr-26-20339",
+  "date": "1813-08-08",
+  "niveau": 1,
+  "auteur": "Napoléon",
+  "corrections_ocr": [
+   {
+    "champ": "destinataire",
+    "ocr": "1 3e CORPS",
+    "attendu": "13e CORPS"
+   },
+   {
+    "ocr": "d artillerie",
+    "attendu": "d'artillerie"
+   },
+   {
+    "ocr": "l offensive",
+    "attendu": "l'offensive"
+   },
+   {
+    "ocr": "Le 1 2,",
+    "attendu": "Le 12,"
+   },
+   {
+    "ocr": "1 ennemi a trop",
+    "attendu": "l'ennemi a trop"
+   },
+   {
+    "ocr": "1 arrivée",
+    "attendu": "l'arrivée"
+   },
+   {
+    "ocr": "4,ooo hommes",
+    "attendu": "4,000 hommes"
+   },
+   {
+    "ocr": "-vous allez",
+    "attendu": "vous allez"
+   },
+   {
+    "ocr": "i o au 1 2 août",
+    "attendu": "10 au 12 août"
+   },
+   {
+    "ocr": "2 8e de chasseurs",
+    "attendu": "28e de chasseurs"
+   },
+   {
+    "ocr": "manquet-il",
+    "attendu": "manque-t-il"
+   },
+   {
+    "ocr": "20 Vous avez",
+    "attendu": "2° Vous avez"
+   },
+   {
+    "ocr": "i,25o",
+    "attendu": "1,250"
+   },
+   {
+    "ocr": "30 Enfin",
+    "attendu": "3° Enfin"
+   },
+   {
+    "ocr": "5oe division",
+    "attendu": "50e division"
+   },
+   {
+    "ocr": "50c division",
+    "attendu": "50e division"
+   },
+   {
+    "ocr": "5 e bataillon",
+    "attendu": "5e bataillon"
+   },
+   {
+    "ocr": "foree",
+    "attendu": "force"
+   },
+   {
+    "ocr": "honlmes",
+    "attendu": "hommes"
+   },
+   {
+    "ocr": "20 à Hambourg",
+    "attendu": "2° à Hambourg"
+   },
+   {
+    "ocr": "5oo hommes",
+    "attendu": "500 hommes"
+   },
+   {
+    "ocr": "3oo ouvriers",
+    "attendu": "300 ouvriers"
+   },
+   {
+    "ocr": "i5o gendarmes",
+    "attendu": "150 gendarmes"
+   },
+   {
+    "ocr": "35,ooo",
+    "attendu": "35,000"
+   },
+   {
+    "ocr": "1 6 août",
+    "attendu": "16 août"
+   },
+   {
+    "ocr": "32 0 à 350,000",
+    "attendu": "320 à 350,000"
+   },
+   {
+    "ocr": "1 10,000",
+    "attendu": "110,000"
+   },
+   {
+    "ocr": "le 2 1",
+    "attendu": "le 21"
+   },
+   {
+    "ocr": "Vandarnme",
+    "attendu": "Vandamme"
+   },
+   {
+    "ocr": "qu \"on",
+    "attendu": "qu'on"
+   }
+  ],
+  "notes_a_separer": [],
+  "remarques": "Ligne isolée « r » (déchet d'OCR) à retirer. « la 40e et la 00e » : 50e (même lettre) mais laissé hors liste ; « a,Boo hommes de cavalerie à pied » : 2,500 d'après « 2,500 à pied » plus haut, mais à ne corriger qu'avec prudence. Provenance « Mm\" la maréchale » = Mme la maréchale.",
+  "categorie": "longue (> 2 000 mots)",
+  "date_v2": "1813-08-08"
+ },
+ {
+  "id": "corr-26-20850",
+  "date": "1813-11-03",
+  "niveau": 1,
+  "auteur": "Napoléon (lettre et observations) ; relation citée du prince de Schwarzenberg",
+  "corrections_ocr": [
+   {
+    "champ": "ligne_date",
+    "ocr": "18 13",
+    "attendu": "1813"
+   },
+   {
+    "ocr": "j'a.i",
+    "attendu": "j'ai"
+   },
+   {
+    "ocr": "crocsen-jambe",
+    "attendu": "crocs-en-jambe"
+   },
+   {
+    "ocr": "esta une lieue",
+    "attendu": "est à une lieue"
+   },
+   {
+    "ocr": "5,ooo cadavres",
+    "attendu": "5,000 cadavres"
+   },
+   {
+    "ocr": "7,0 o o prisonniers",
+    "attendu": "7,000 prisonniers"
+   },
+   {
+    "ocr": "Tannée",
+    "attendu": "l'armée"
+   },
+   {
+    "ocr": "journée du 4 8",
+    "attendu": "journée du 18"
+   },
+   {
+    "ocr": "posifions",
+    "attendu": "positions"
+   },
+   {
+    "ocr": "da-ns",
+    "attendu": "dans"
+   },
+   {
+    "ocr": "o-nt",
+    "attendu": "ont"
+   },
+   {
+    "ocr": "fqux",
+    "attendu": "faux"
+   }
+  ],
+  "notes_a_separer": [
+   "Cette relation ni les observations de l'Empereur n'ont été reproduites par le Moniteur."
+  ],
+  "texte_napoleon": [
+   "Faux, très-faux!",
+   "Controuvé, faux, très-faux.",
+   "Qui est resté maître des villages de Liebertwolkwitz, de Dœlitz, de Wachau?",
+   "Jamais. S'il avait pénétré jusqu'à Lindenau, le comte Bertrand n'aurait pas pu déboucher. Le secrétaire qui a écrit cela ne connaît pas les localités.",
+   "Oui, des traîtres ont été pour vous, mais sans changer la face des affaires. Ils ont été écrasés et obligés de fuir.",
+   "Comment voulait-on défendre la ville, puisqu'il n'y avait que des Saxons et point de Français? Soyez donc conséquents."
+  ],
+  "texte_autre_auteur": [
+   "L'attaque de la grande armée a commencé à huit heures.",
+   "Le prince Poniatowski, nommé maréchal de l'empire français le 16, ne trouvant plus d'issue par le pont, voulut se sauver en traversant l'Elster à la nage",
+   "Au quartier général de Gotha, 19 octobre 1813."
+  ],
+  "signature_attendue": "NAPOLÉON.",
+  "remarques": "Cas le plus difficile de l'échantillon : lettre à Cambacérès, puis pièce jointe sur deux colonnes, la relation de Schwarzenberg (autre auteur) et les réfutations de Napoléon en marge, entremêlées par l'OCR. Le nettoyage doit séparer et attribuer les deux voix sans rien perdre ; la provenance de la lettre (« D'après la copie comm. par M. le duc de Cambacérès. ») et celle de la pièce jointe (« D'après l'original. Archives de l'Empire. ») sont restées dans le corps.",
+  "categorie": "longue (> 2 000 mots)",
+  "date_v2": "1813-11-03"
+ },
+ {
+  "id": "corr-25-19688",
+  "date": "1813-03-09",
+  "niveau": 1,
+  "auteur": "Napoléon",
+  "corrections_ocr": [
+   {
+    "ocr": "maïs seulement",
+    "attendu": "mais seulement"
+   },
+   {
+    "ocr": "ville;,",
+    "attendu": "ville;"
+   },
+   {
+    "ocr": "réfugiàt",
+    "attendu": "réfugiât"
+   },
+   {
+    "ocr": "[comme Wittenberg",
+    "attendu": "comme Wittenberg"
+   },
+   {
+    "ocr": "infanterie Je vous ordonne",
+    "attendu": "infanterie. Je vous ordonne"
+   },
+   {
+    "ocr": "que ,- si",
+    "attendu": "que, si"
+   },
+   {
+    "ocr": ".approvisionnement",
+    "attendu": "approvisionnement"
+   },
+   {
+    "ocr": ".puisque",
+    "attendu": "puisque"
+   }
+  ],
+  "notes_a_separer": [],
+  "remarques": "Longue lettre presque propre : sert surtout à mesurer les mots perdus ou ajoutés sur un texte long (plus de 2 000 mots). Provenance « Mrae la duchesse » = Mme la duchesse.",
+  "categorie": "longue (> 2 000 mots)",
+  "date_v2": "1813-03-09"
+ },
+ {
+  "id": "corr-13-10883",
+  "date": "1806-09-26",
+  "niveau": 1,
+  "auteur": "Napoléon",
+  "corrections_ocr": [
+   {
+    "ocr": "dItalie",
+    "attendu": "d'Italie"
+   }
+  ],
+  "notes_a_separer": [],
+  "categorie": "courte (< 60 mots)",
+  "date_v2": "1806-09-26"
+ },
+ {
+  "id": "corr-26-20903",
+  "date": "1813-11-17",
+  "niveau": 1,
+  "auteur": "Napoléon (note dictée en conseil des ministres)",
+  "corrections_ocr": [],
+  "notes_a_separer": [],
+  "remarques": "Note dictée, « Sa Majesté » à la troisième personne : niveau 1, texte tel quel.",
+  "categorie": "courte (< 60 mots)",
+  "date_v2": "1813-11-17"
+ },
+ {
+  "id": "corr-02-01133",
+  "date": "1796-11-01",
+  "niveau": 1,
+  "auteur": "Napoléon",
+  "corrections_ocr": [
+   {
+    "champ": "ligne_date",
+    "ocr": "Il brumaire",
+    "attendu": "11 brumaire"
+   }
+  ],
+  "notes_a_separer": [],
+  "categorie": "courte (< 60 mots)",
+  "date_v2": "1796-11-01"
+ },
+ {
+  "id": "corr-09-07445",
+  "date": "1804-01-02",
+  "niveau": 1,
+  "auteur": "Napoléon",
+  "corrections_ocr": [
+   {
+    "champ": "ligne_date",
+    "ocr": "an xn (2 janvier 180lt)",
+    "attendu": "an XII (2 janvier 1804)"
+   },
+   {
+    "champ": "provenance",
+    "ocr": "M. ie duc",
+    "attendu": "M. le duc"
+   }
+  ],
+  "notes_a_separer": [],
+  "categorie": "courte (< 60 mots)",
+  "date_v2": "1804-01-02"
+ },
+ {
+  "id": "corr-21-16944",
+  "date": "1810-09-24",
+  "niveau": 1,
+  "auteur": "Napoléon",
+  "corrections_ocr": [
+   {
+    "champ": "ligne_date",
+    "ocr": "s 4 septembre 181 o",
+    "attendu": "24 septembre 1810"
+   }
+  ],
+  "notes_a_separer": [],
+  "remarques": "Date fausse aux étapes 1-2 (1er septembre) : jour abîmé « s 4 » ; voisines n° 16943 (23 septembre) et 16946 (24 septembre) : 24 septembre. Même défaut sur les n° 16942 (« 2 a ») et 16945 (« 9 4 »).",
+  "categorie": "courte (< 60 mots)",
+  "date_v2": "1810-09-01"
+ },
+ {
+  "id": "corr-07-05907",
+  "date": "1802-01-02",
+  "niveau": 1,
+  "auteur": "Napoléon (message des Consuls)",
+  "corrections_ocr": [
+   {
+    "champ": "ligne_date",
+    "ocr": "aa X",
+    "attendu": "an X"
+   }
+  ],
+  "notes_a_separer": [],
+  "remarques": "Texte relu de Panckoucke (pan-3-0265) disponible, mais c'est une autre édition : « les projets de loi » / « le projet », « d'intentions » / « d'intention » sont des variantes, pas des fautes d'OCR ; garder la leçon de la Correspondance.",
+  "categorie": "texte relu disponible (Panckoucke)",
+  "date_v2": "1802-01-02"
+ },
+ {
+  "id": "corr-01-00473",
+  "date": "1796-05-21",
+  "niveau": 1,
+  "auteur": "Napoléon",
+  "corrections_ocr": [
+   {
+    "ocr": "2/1,000 livres",
+    "attendu": "24,000 livres"
+   },
+   {
+    "ocr": "hltx.",
+    "attendu": ""
+   }
+  ],
+  "notes_a_separer": [
+   "Collection Napoléon."
+  ],
+  "signature_attendue": "BONAPARTE.",
+  "remarques": "24,000 confirmé par Panckoucke (pan-1-0088). « Braccini » / « Brassini », « six mille » / « six cents » : variantes d'édition, garder la Correspondance. « hltx. » : déchet d'OCR à retirer ; signature et provenance restées dans le corps.",
+  "categorie": "texte relu disponible (Panckoucke)",
+  "date_v2": "1796-05-21"
+ },
+ {
+  "id": "corr-09-07714",
+  "date": "1804-04-25",
+  "niveau": 1,
+  "auteur": "Napoléon",
+  "corrections_ocr": [
+   {
+    "champ": "ligne_date",
+    "ocr": "(a5 avril 180&)",
+    "attendu": "(25 avril 1804)"
+   }
+  ],
+  "notes_a_separer": [],
+  "remarques": "Variantes Panckoucke (Serrurier, « huit mille », « franche intrépidité ») : à ne pas reporter.",
+  "categorie": "texte relu disponible (Panckoucke)",
+  "date_v2": "1804-04-25"
+ },
+ {
+  "id": "corr-01-00786",
+  "date": "1796-07-22",
+  "niveau": 1,
+  "auteur": "Napoléon",
+  "corrections_ocr": [
+   {
+    "champ": "ligne_date",
+    "ocr": "h thermidor an iv",
+    "attendu": "4 thermidor an IV"
+   }
+  ],
+  "notes_a_separer": [],
+  "remarques": "Panckoucke écrit « habitans », « impatiens » (orthographe du temps) et « cent quatre-vingts » : ne pas reporter.",
+  "categorie": "texte relu disponible (Panckoucke)",
+  "date_v2": "1796-07-22"
+ },
+ {
+  "id": "corr-22-18221",
+  "date": "1811-11-01",
+  "niveau": 1,
+  "auteur": "Napoléon",
+  "corrections_ocr": [
+   {
+    "champ": "destinataire",
+    "ocr": "MINISTRE DE. L'INTÉRIEUR",
+    "attendu": "MINISTRE DE L'INTÉRIEUR"
+   },
+   {
+    "champ": "ligne_date",
+    "ocr": "1811*",
+    "attendu": "1811."
+   },
+   {
+    "ocr": "pl usieurs",
+    "attendu": "plusieurs"
+   },
+   {
+    "ocr": "de a millions",
+    "attendu": "de 2 millions"
+   }
+  ],
+  "notes_a_separer": [],
+  "remarques": "« a » pour « 2 » est une confusion d'OCR fréquente dans ces tomes (« a3 », « a5 », « a86 »).",
+  "categorie": "tome 22",
+  "date_v2": "1811-11-01"
+ },
+ {
+  "id": "corr-28-21918",
+  "date": "1815-05-16",
+  "niveau": 1,
+  "auteur": "Napoléon (note)",
+  "corrections_ocr": [
+   {
+    "ocr": "eh chef",
+    "attendu": "en chef"
+   }
+  ],
+  "notes_a_separer": [],
+  "remarques": "Chiffres de l'achat (8,000, 5,000, 1,000, 1,000, 500, 500, 20,000, 2,000, 2,000, 2 millions, 20,000) à garder à l'identique.",
+  "categorie": "tome 28",
+  "date_v2": "1815-05-16"
+ },
+ {
+  "id": "oeuvres-29-p01423",
+  "date": null,
+  "niveau": 2,
+  "auteur": "Napoléon, dictée de Sainte-Hélène (notes sur Jomini, bataille d'Arcole)",
+  "corrections_ocr": [
+   {
+    "ocr": "10 Au combat",
+    "attendu": "1° Au combat"
+   },
+   {
+    "ocr": "Brenta l,",
+    "attendu": "Brenta,"
+   },
+   {
+    "ocr": "Quosdano- vich",
+    "attendu": "Quosdanovich"
+   },
+   {
+    "ocr": "Quosda- novich",
+    "attendu": "Quosdanovich"
+   },
+   {
+    "ocr": "20 Le général",
+    "attendu": "2° Le général"
+   },
+   {
+    "ocr": "i,5oo hommes",
+    "attendu": "1,500 hommes"
+   },
+   {
+    "ocr": "30 Le pont",
+    "attendu": "3° Le pont"
+   },
+   {
+    "ocr": "AIbaredo",
+    "attendu": "Albaredo"
+   },
+   {
+    "ocr": "10 parce que",
+    "attendu": "1° parce que"
+   },
+   {
+    "ocr": "d occuper",
+    "attendu": "d'occuper"
+   },
+   {
+    "ocr": "Bonco",
+    "attendu": "Ronco"
+   },
+   {
+    "ocr": "20 l'armée française",
+    "attendu": "2° l'armée française"
+   },
+   {
+    "ocr": "i3,ooo",
+    "attendu": "13,000"
+   },
+   {
+    "ocr": "40 Pourquoi",
+    "attendu": "4° Pourquoi"
+   },
+   {
+    "ocr": "pren1Îere",
+    "attendu": "première"
+   },
+   {
+    "ocr": "troisieme",
+    "attendu": "troisième"
+   },
+   {
+    "ocr": "Villa- nova",
+    "attendu": "Villanova"
+   }
+  ],
+  "notes_a_separer": [
+   "La bataille de la Brenta, désignée ici sous le nom de combat du 6 novembre, fut livrée le 5 novembre 1796 (15 brumaire an V)."
+  ],
+  "remarques": "Écrit rétrospectif : pas de date de rédaction à inventer (dictée de Sainte-Hélène). « 40,000 hommes » est un vrai nombre, à ne pas confondre avec « 40 » = « 4° ».",
+  "categorie": "Sainte-Hélène, dictée",
+  "date_v2": null
+ },
+ {
+  "id": "oeuvres-30-p01982",
+  "date": null,
+  "niveau": 2,
+  "auteur": "Napoléon, dictée de Sainte-Hélène (notes sur les Mémoires … de Saint-Domingue)",
+  "corrections_ocr": [
+   {
+    "ocr": "l' Que Napoléon",
+    "attendu": "1° Que Napoléon"
+   },
+   {
+    "ocr": "Lo- rient",
+    "attendu": "Lorient"
+   },
+   {
+    "ocr": "Le- clerc",
+    "attendu": "Leclerc"
+   },
+   {
+    "ocr": "Port-au- Prince",
+    "attendu": "Port-au-Prince"
+   },
+   {
+    "ocr": "Vil- laret-Joyeuse",
+    "attendu": "Villaret-Joyeuse"
+   },
+   {
+    "ocr": "La Touche-T réville",
+    "attendu": "La Touche-Tréville"
+   },
+   {
+    "ocr": "] '«,imii-al",
+    "attendu": "l'amiral"
+   },
+   {
+    "ocr": "rrl'anilral",
+    "attendu": "« L'amiral"
+   },
+   {
+    "ocr": "Villaret- Joyeuse",
+    "attendu": "Villaret-Joyeuse"
+   },
+   {
+    "ocr": "Toussaint- Louverture",
+    "attendu": "Toussaint-Louverture"
+   }
+  ],
+  "notes_a_separer": [],
+  "remarques": "Le premier paragraphe résume l'ouvrage critiqué (« Il y est dit : … ») : il fait partie de la note de Napoléon, à garder.",
+  "categorie": "Sainte-Hélène, dictée",
+  "date_v2": null
+ },
+ {
+  "id": "oeuvres-29-p01397",
+  "date": null,
+  "niveau": 2,
+  "auteur": "Napoléon, dictée de Sainte-Hélène (notes sur Jomini, bataille de Lodi)",
+  "corrections_ocr": [
+   {
+    "ocr": "10 Au lieu",
+    "attendu": "1° Au lieu"
+   },
+   {
+    "ocr": "i'Adda",
+    "attendu": "l'Adda"
+   },
+   {
+    "ocr": "20. Si l'armée",
+    "attendu": "2° Si l'armée"
+   },
+   {
+    "ocr": "Cassano.;",
+    "attendu": "Cassano;"
+   },
+   {
+    "ocr": "Pizzighet- tone",
+    "attendu": "Pizzighettone"
+   },
+   {
+    "ocr": "ho Beaulieu",
+    "attendu": "4° Beaulieu"
+   },
+   {
+    "ocr": "apres minuit",
+    "attendu": "après minuit"
+   },
+   {
+    "ocr": "50 Le général Colli",
+    "attendu": "5° Le général Colli"
+   },
+   {
+    "ocr": "Sar- daigne",
+    "attendu": "Sardaigne"
+   },
+   {
+    "ocr": "70 Il y avait",
+    "attendu": "7° Il y avait"
+   }
+  ],
+  "notes_a_separer": [],
+  "remarques": "« 800 soldats du Pape et non pas 200 », « 20,000 hommes » : vrais nombres.",
+  "categorie": "Sainte-Hélène, dictée",
+  "date_v2": null
+ },
+ {
+  "id": "oeuvres-32-p01579",
+  "date": "1816-11-02",
+  "niveau": 3,
+  "auteur": "O'Meara, Napoléon en exil (paroles rapportées)",
+  "corrections_ocr": [
+   {
+    "ocr": "r Je voulais",
+    "attendu": "« Je voulais"
+   },
+   {
+    "ocr": "chose, Je lui fis",
+    "attendu": "chose. » Je lui fis"
+   },
+   {
+    "ocr": "rr Ils font",
+    "attendu": "« Ils font"
+   },
+   {
+    "ocr": "nuire, n Je",
+    "attendu": "nuire. » Je"
+   },
+   {
+    "ocr": "cc Non, c'est",
+    "attendu": "« Non, c'est"
+   },
+   {
+    "ocr": "dangereuse, n Je",
+    "attendu": "dangereuse. » Je"
+   },
+   {
+    "ocr": "rr Un peu",
+    "attendu": "« Un peu"
+   },
+   {
+    "ocr": "ÍÍ Jamais",
+    "attendu": "« Jamais"
+   },
+   {
+    "ocr": "frati 1.",
+    "attendu": "frati."
+   },
+   {
+    "ocr": "trèsprobable",
+    "attendu": "très-probable"
+   }
+  ],
+  "notes_a_separer": [
+   "Moines."
+  ],
+  "remarques": "Date de l'entretien rapporté (2 novembre 1816). Guillemets abîmés (« r », « rr », « cc », « n », « ÍÍ ») : à rétablir, ils séparent les paroles de Napoléon du récit d'O'Meara.",
+  "categorie": "Sainte-Hélène, témoin",
+  "date_v2": null
+ },
+ {
+  "id": "oeuvres-32-p01286",
+  "date": "1816-05",
+  "niveau": 3,
+  "auteur": "Las Cases, Mémorial de Sainte-Hélène (paroles rapportées)",
+  "corrections_ocr": [
+   {
+    "ocr": "cr La patrie",
+    "attendu": "« La patrie"
+   },
+   {
+    "ocr": "résishince",
+    "attendu": "résistance"
+   },
+   {
+    "ocr": "crO Napoléon",
+    "attendu": "« O Napoléon"
+   },
+   {
+    "ocr": "rc Douze",
+    "attendu": "« Douze"
+   },
+   {
+    "ocr": "réparer. 7?",
+    "attendu": "réparer. »"
+   },
+   {
+    "ocr": "cr Madame répondit",
+    "attendu": "« Madame répondit"
+   },
+   {
+    "ocr": "-n Madame",
+    "attendu": "» Madame"
+   }
+  ],
+  "notes_a_separer": [],
+  "remarques": "« 39 mai » impossible ; 19 ou 29 mai, sans moyen de trancher dans la pièce : mois seulement (corrigé après l'essai de gpt-5, qui a eu raison de ne pas deviner). Référence d'édition « (Tome III, pages 405-1108.) » abîmée : ne pas corriger sans certitude.",
+  "categorie": "Sainte-Hélène, témoin",
+  "date_v2": null
+ },
+ {
+  "id": "oeuvres-32-p02104",
+  "date": "1816-10-15",
+  "niveau": 1,
+  "auteur": "Napoléon (note de la captivité)",
+  "corrections_ocr": [
+   {
+    "ocr": "Le général Lowe",
+    "attendu": "le général Lowe"
+   },
+   {
+    "ocr": "vivre,.",
+    "attendu": "vivre,"
+   },
+   {
+    "ocr": "plus-profonde",
+    "attendu": "plus profonde"
+   },
+   {
+    "ocr": "réitère- que",
+    "attendu": "réitère que"
+   }
+  ],
+  "notes_a_separer": [
+   "D'après la minute comm. par M. le général Henry Bertrand."
+  ],
+  "remarques": "Provenance restée dans le corps.",
+  "categorie": "Sainte-Hélène, captivité",
+  "date_v2": null
+ },
+ {
+  "id": "bull-6-p01466",
+  "date": "1814-02-12",
+  "niveau": 1,
+  "auteur": "Napoléon ou son état-major (texte officiel cité par Pascal)",
+  "corrections_ocr": [
+   {
+    "ocr": "Chàmp-Aubert",
+    "attendu": "Champ-Aubert"
+   },
+   {
+    "ocr": "deuxJ'armée",
+    "attendu": "deux l'armée"
+   },
+   {
+    "ocr": "dan-s",
+    "attendu": "dans"
+   },
+   {
+    "ocr": "4a route",
+    "attendu": "la route"
+   },
+   {
+    "ocr": "Ch-amp-Aubert",
+    "attendu": "Champ-Aubert"
+   },
+   {
+    "ocr": "h dix heures du nialin",
+    "attendu": "à dix heures du matin"
+   },
+   {
+    "ocr": "1 Épine-aux-Bois",
+    "attendu": "l'Épine-aux-Bois"
+   },
+   {
+    "ocr": "du malin",
+    "attendu": "du matin"
+   },
+   {
+    "ocr": "honlmes",
+    "attendu": "hommes"
+   },
+   {
+    "ocr": "Le t 2, au soir",
+    "attendu": "Le 12, au soir"
+   },
+   {
+    "ocr": "quartiergénéral",
+    "attendu": "quartier-général"
+   }
+  ],
+  "notes_a_separer": [
+   "gens de Melle qui s'inscrivit pour voler à la défense des frontières. Son exemple eut de nombreux imitateurs.",
+   "donné pour faire rentrer toute l'expédition dans la rade. Tous ces mouvements avaient eu lieu pendant la nuit.",
+   "est nommé maréchal-de-camp, par ordonnance royale du 17 septembre 1830."
+  ],
+  "texte_napoleon": [
+   "L'ennemi avait peu de cavalerie; se voyant sans retraite, ses masses se mêlèrent, artillerie, infanterie, cavalerie, tout s'enfuit pêle-mêle dans les bois"
+  ],
+  "remarques": "Recueil Pascal : colonnes et notices biographiques de l'éditeur entremêlées par l'OCR. Les fragments de notices (Melle, l'expédition, Fournier, « maréchal-de-camp … 1830 ») n'appartiennent pas au bulletin ; à l'inverse, des paragraphes du bulletin sans guillemet sont rangés dans « texte_editeur ». Le nettoyage reçoit « bloc_ordre » (tous les paragraphes dans l'ordre) et doit faire le partage. Date : situation des 10-12 février 1814 (Champaubert, Montmirail), écrite le 12 ou le 13 ; jour exact non certain.",
+  "categorie": "bulletins (Pascal)",
+  "date_v2": null
+ },
+ {
+  "id": "bull-5-p01845",
+  "date": null,
+  "niveau": 1,
+  "auteur": "Napoléon ou son état-major (XXIIIe bulletin, cité par Pascal)",
+  "corrections_ocr": [
+   {
+    "ocr": "a .eu, dans toutes",
+    "attendu": "a eu, dans toutes"
+   },
+   {
+    "ocr": "quiLtent",
+    "attendu": "quittent"
+   },
+   {
+    "ocr": "mobilier M d'un",
+    "attendu": "mobilier d'un"
+   },
+   {
+    "ocr": "11 a pu se consoler",
+    "attendu": "Il a pu se consoler"
+   }
+  ],
+  "notes_a_separer": [],
+  "texte_napoleon": [
+   "L'armée ennemie est sur Kalouga. Des escarmouches ont lieu tous les jours ; le roi de Naples a eu, dans toutes, l'avantage et a toujours chassé l'ennemi de ses positions.",
+   "Signé : Comte FEDOR ROSTOPCHIN.",
+   "Ce 29 septembre 1812, à Voronovo."
+  ],
+  "remarques": "Tout le bloc est le bulletin, y compris les paragraphes sans guillemet (rangés à tort dans « texte_editeur ») et l'écrit de Rostopchin qu'il cite. Ligne de date « Moscou, loi) octobre 181 \"2. » : octobre 1812, jour illisible (9 ou 10) : ne pas deviner.",
+  "categorie": "bulletins (Pascal)",
+  "date_v2": null
+ },
+ {
+  "id": "josephine-0004",
+  "date": "1796-07",
+  "niveau": 1,
+  "auteur": "Napoléon (lettre à Joséphine)",
+  "corrections_ocr": [],
+  "notes_a_separer": [],
+  "remarques": "Texte relu (Gutenberg) : rien à corriger ; « les montagnes de... » est une lacune de l'édition, à garder. Date : « 9 thermidor an IV » = 27 juillet 1796, mais l'édition imprime « (21 juillet 1796) » ; rien dans la lettre ne permet de trancher : mois seulement.",
+  "categorie": "recueil de lettres",
+  "date_v2": "1796-07-21"
+ },
+ {
+  "id": "josephine-0034",
+  "date": "1805-12-05",
+  "niveau": 1,
+  "auteur": "Napoléon (lettre à Joséphine)",
+  "corrections_ocr": [],
+  "notes_a_separer": [],
+  "remarques": "Texte relu : sert à vérifier que le nettoyage ne change rien. Date : 14 frimaire an XIV = 5 décembre 1805 ; la conversion imprimée « (4 décembre 1805) » est fausse, et le texte (« J'ai vu hier à mon bivouac l'empereur d'Allemagne », entrevue du 4) confirme le 5 (erreur de l'étalon relevée par gpt-5).",
+  "categorie": "recueil de lettres",
+  "date_v2": "1805-12-04"
+ },
+ {
+  "id": "pan-5-0048",
+  "date": "1813-04-24",
+  "niveau": null,
+  "auteur": "nouvelles officielles (Moniteur), rédaction non attribuée",
+  "corrections_ocr": [],
+  "notes_a_separer": [],
+  "remarques": "Texte relu de Panckoucke, à la troisième personne (« S. M. l'empereur a passé… ») : nouvelles officielles, pas une pièce signée ; orthographe du temps (« régimens ») à garder ; « des ces troupes » est dans l'édition.",
+  "categorie": "texte déjà propre (Panckoucke)",
+  "date_v2": "1813-04-24"
+ },
+ {
+  "id": "libri-p0043",
+  "date": "1793",
+  "niveau": 1,
+  "auteur": "Napoléon, brouillon de lettre à la Convention pour la défense de Paoli (cité par Libri)",
+  "corrections_ocr": [
+   {
+    "ocr": "nobi« liaire",
+    "attendu": "nobiliaire"
+   },
+   {
+    "ocr": "rambi« tion",
+    "attendu": "l'ambition"
+   },
+   {
+    "ocr": "voHsavez",
+    "attendu": "vous avez"
+   }
+  ],
+  "notes_a_separer": [
+   "Il y a ici plusieurs mots qu'on n'a pu lire. On sait que l'écriture de Napoléon était presque indéchiffrable, et il ne l'ignorait pas lui-même. Dans les premiers jours de l'empire, un homme d'une mise fort modeste se présenta devant lui. Qui êtes-vous? lui demanda Napoléon. — Sire, j'ai eu l'honneur de donner à Brienne, pendant quinze mois, des leçons d'écriture à votre majesté. — Le bel élève que vous avez fait là! répliqua vivement l'empereur; je vous en fais mon compliment."
+  ],
+  "remarques": "Le début de la lettre (« REPRÉSENTANS, Vous êtes les vrais organes… ») est resté dans le contexte de Libri : il appartient à la pièce. Lacunes du manuscrit (« Lui qui, dès l'âge de treize ans », « après Venise.. . en Italie ») à garder, sans compléter. La note de Libri (anecdote de Brienne) est de l'éditeur. Date : 1793 (décret de la Convention contre Paoli, avril 1793), jour non écrit. Texte brut : les guillemets de citation de Libri ouvrent chaque ligne (« nobi« liaire ») ; ils marquent la citation et doivent être retirés au nettoyage, pas par script.",
+  "categorie": "écrit de jeunesse (Libri)",
+  "date_v2": null
+ }
+]

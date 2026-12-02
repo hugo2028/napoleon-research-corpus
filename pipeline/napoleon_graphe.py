@@ -4,6 +4,7 @@ recherche de la mémoire du visiteur et voisinage de chaque nœud (docs/MEMOIRE.
 Références de nœuds : un identifiant d'entité (« massena », « znaim »), ou « lettre:123 », « oeuvre:456 »,
 « tableau:wagram », « episode:wagram ».
 """
+import json
 import re
 import sqlite3
 import unicodedata
@@ -11,6 +12,8 @@ from collections import defaultdict
 from pathlib import Path
 
 CHEMIN = Path(__file__).resolve().parent.parent / "data" / "rag" / "napoleon_graphe.sqlite"
+# Citations mot pour mot associées aux personnages et aux tableaux (scripts/citations_graphe.py)
+CITATIONS = Path(__file__).resolve().parent.parent / "napoleon-corpus" / "metadata" / "citations_graphe.json"
 GENRES_DOC = ("lettre", "oeuvre", "tableau", "episode")
 MIN_COLLECTION = 3      # une entité « à collectionner » est citée dans au moins 3 documents
 GRADES = re.compile(r"^(?:(?:le|la|les|l'|du|de|des|m\.|mme|monsieur|madame|citoyen|citoyenne|general|generale|"
@@ -30,6 +33,10 @@ def cle(nom: str) -> str:
 class Graphe:
     def __init__(self, chemin: Path = CHEMIN):
         self.ok = chemin.exists()
+        try:
+            self.citations = json.loads(CITATIONS.read_text(encoding="utf-8"))
+        except (OSError, ValueError):
+            self.citations = {}
         self.db = sqlite3.connect(chemin, check_same_thread=False) if self.ok else None
         if self.ok:
             self.db.row_factory = sqlite3.Row

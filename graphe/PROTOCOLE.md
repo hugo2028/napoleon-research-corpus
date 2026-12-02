@@ -301,7 +301,7 @@ Chaque entité, mention et lien du graphe porte l'identifiant du lancement qui l
 | 1 | Registre Wikidata (§ 5.1), avec contrôle de 100 rattachements « sûrs » | aucune erreur systématique (v1.5) | gratuit |
 | 2 | Jeu de référence : tirage, pré-annotation, validation humaine (§ 6) | 60 documents signés | ≈ 1 $ |
 | 3 | Mise au point des consignes sur l'échantillon séparé, puis mesure des niveaux A et B sur le jeu de référence (§ 5.2–5.4, § 7) | seuils du § 7, comparaison A/B | ≈ 2 à 4 $ |
-| 4 | Lecture du corpus entier par vagues chronologiques : niveau A (API Batch), niveau B pour les documents difficiles, vérification des preuves | rejet ≤ 10 % | ≈ 10 à 14 $ (A), plus 10 à 20 $ (B) |
+| 4 | Lecture du corpus entier par vagues chronologiques : niveau A (API Batch), niveau B pour les documents difficiles, vérification des preuves | rejet ≤ 10 % | ≈ 35 à 45 $ (A, gpt-4.1-mini, API Batch, ≈ 23 000 pièces, estimation à mesurer), plus ≈ 75 à 95 $ (B sur ≈ 15 % de pièces difficiles, révisions comprises ; mesuré : 0,018 $ par pièce en gpt-4.1-mini, 0,10 $ en gpt-4.1) |
 | 5 | NIL et découvertes (§ 5.5), mesure de précision des NIL | ≥ 80 % | ≈ 1 à 3 $ |
 | 6 | Consolidation (§ 5.6) et construction du graphe | — | gratuit |
 | 7 | Profils et groupes (§ 5.7), mesure de fidélité | ≥ 95 % | ≈ 3 à 6 $ |
@@ -312,6 +312,7 @@ Chaque entité, mention et lien du graphe porte l'identifiant du lancement qui l
 | Version | Date | Changement |
 |---|---|---|
 | 1.0 | 2026-11-27 | Première version. |
+| 1.7 | 2026-12-02 | Coûts de l'étape 4 réestimés d'après les essais v5 (§ 11) : le lecteur outillé (B) fait 19 à 27 appels d'outils par pièce et renvoie toute la conversation à chaque appel (≈ 36 000 jetons d'entrée par pièce en gpt-4.1-mini, ≈ 66 000 en gpt-4.1), soit 20 à 40 fois l'estimation initiale, faite avant le lecteur outillé. B tout le corpus : ≈ 500 $ en mini, ≈ 2 500 $ en gpt-4.1 ; d'où A pour l'essentiel, B réservé aux pièces difficiles ou lu au fil des consultations, mise en cache des préfixes à mesurer. |
 | 1.6 | 2026-11-29 | Révision au fil de la lecture (§ 5.6 bis) : identifications provisoires, lecture dans l'ordre des dates avec le dossier de ce qui a été établi avant, retours en arrière (contradiction, forme à plusieurs identités, passe de fin d'année), historique des décisions. Raison : le lecteur se trompe parfois et une lettre postérieure peut trancher. |
 | 1.5 | 2026-11-28 | Le registre devient une source de candidats ; le lecteur confirme toute identité d'après la lettre, et la justesse des identités se mesure au niveau du lecteur. Critère de l'étape 1 : aucune erreur systématique. Jeu de référence limité à la correspondance (les *Œuvres* à part). Raison : quatre contrôles du registre (71 à 86 %) ; les erreurs restantes (homonymes de famille, rivière ou village du même nom) ne se tranchent qu'avec la lettre, et corriger les cas un à un est exclu. |
 | 1.4 | 2026-11-28 | Deux règles de statut : forme sans ressemblance avec le nom retenu, et lieu loin des lieux cités avec lui → « contexte » ; peintres du catalogue nés entre 1700 et 1880. Raison : contrôle v3 (`graphe/evaluations/controle_registre_v3_v4.md`). |

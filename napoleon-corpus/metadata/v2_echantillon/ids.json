@@ -1,0 +1,312 @@
+[
+ {
+  "id": "corr-09-07698",
+  "categorie": "OCR très abîmé",
+  "source": "corr"
+ },
+ {
+  "id": "corr-07-05392",
+  "categorie": "OCR très abîmé",
+  "source": "corr"
+ },
+ {
+  "id": "corr-27-21670",
+  "categorie": "OCR très abîmé",
+  "source": "corr"
+ },
+ {
+  "id": "corr-02-01496",
+  "categorie": "OCR très abîmé",
+  "source": "corr"
+ },
+ {
+  "id": "corr-06-05237",
+  "categorie": "OCR très abîmé",
+  "source": "corr"
+ },
+ {
+  "id": "corr-21-17168",
+  "categorie": "OCR très abîmé",
+  "source": "corr"
+ },
+ {
+  "id": "corr-15-12822",
+  "categorie": "bulletin",
+  "source": "corr"
+ },
+ {
+  "id": "corr-19-15487",
+  "categorie": "bulletin",
+  "source": "corr"
+ },
+ {
+  "id": "corr-14-11780",
+  "categorie": "bulletin",
+  "source": "corr"
+ },
+ {
+  "id": "corr-14-11349",
+  "categorie": "bulletin",
+  "source": "corr"
+ },
+ {
+  "id": "corr-07-05641",
+  "categorie": "proclamation",
+  "source": "corr"
+ },
+ {
+  "id": "corr-06-04723",
+  "categorie": "proclamation",
+  "source": "corr"
+ },
+ {
+  "id": "corr-18-14537",
+  "categorie": "proclamation",
+  "source": "corr"
+ },
+ {
+  "id": "corr-14-11352",
+  "categorie": "proclamation",
+  "source": "corr"
+ },
+ {
+  "id": "corr-15-12268",
+  "categorie": "ordre à tableaux",
+  "source": "corr"
+ },
+ {
+  "id": "corr-18-14473",
+  "categorie": "ordre à tableaux",
+  "source": "corr"
+ },
+ {
+  "id": "corr-14-11567",
+  "categorie": "ordre à tableaux",
+  "source": "corr"
+ },
+ {
+  "id": "corr-04-03323",
+  "categorie": "ordre à tableaux",
+  "source": "corr"
+ },
+ {
+  "id": "corr-03-01798",
+  "categorie": "notes de l'éditeur",
+  "source": "corr"
+ },
+ {
+  "id": "corr-04-02949",
+  "categorie": "notes de l'éditeur",
+  "source": "corr"
+ },
+ {
+  "id": "corr-26-20865",
+  "categorie": "notes de l'éditeur",
+  "source": "corr"
+ },
+ {
+  "id": "corr-10-08648",
+  "categorie": "notes de l'éditeur",
+  "source": "corr"
+ },
+ {
+  "id": "corr-19-15381",
+  "categorie": "notes de l'éditeur",
+  "source": "corr"
+ },
+ {
+  "id": "corr-04-03145",
+  "categorie": "date républicaine",
+  "source": "corr"
+ },
+ {
+  "id": "corr-09-07815",
+  "categorie": "date républicaine",
+  "source": "corr"
+ },
+ {
+  "id": "corr-09-07509",
+  "categorie": "date républicaine",
+  "source": "corr"
+ },
+ {
+  "id": "corr-09-07826",
+  "categorie": "date républicaine",
+  "source": "corr"
+ },
+ {
+  "id": "corr-04-02706",
+  "categorie": "date républicaine",
+  "source": "corr"
+ },
+ {
+  "id": "corr-02-01563",
+  "categorie": "par ordre",
+  "source": "corr"
+ },
+ {
+  "id": "corr-01-00406",
+  "categorie": "par ordre",
+  "source": "corr"
+ },
+ {
+  "id": "corr-17-13994",
+  "categorie": "numéro déduit",
+  "source": "corr"
+ },
+ {
+  "id": "corr-10-08754",
+  "categorie": "numéro déduit",
+  "source": "corr"
+ },
+ {
+  "id": "corr-01-00629",
+  "categorie": "date douteuse",
+  "source": "corr"
+ },
+ {
+  "id": "corr-08-07018",
+  "categorie": "date douteuse",
+  "source": "corr"
+ },
+ {
+  "id": "corr-11-09572",
+  "categorie": "date douteuse",
+  "source": "corr"
+ },
+ {
+  "id": "corr-23-18661",
+  "categorie": "longue (> 2 000 mots)",
+  "source": "corr"
+ },
+ {
+  "id": "corr-26-20339",
+  "categorie": "longue (> 2 000 mots)",
+  "source": "corr"
+ },
+ {
+  "id": "corr-26-20850",
+  "categorie": "longue (> 2 000 mots)",
+  "source": "corr"
+ },
+ {
+  "id": "corr-25-19688",
+  "categorie": "longue (> 2 000 mots)",
+  "source": "corr"
+ },
+ {
+  "id": "corr-13-10883",
+  "categorie": "courte (< 60 mots)",
+  "source": "corr"
+ },
+ {
+  "id": "corr-26-20903",
+  "categorie": "courte (< 60 mots)",
+  "source": "corr"
+ },
+ {
+  "id": "corr-02-01133",
+  "categorie": "courte (< 60 mots)",
+  "source": "corr"
+ },
+ {
+  "id": "corr-09-07445",
+  "categorie": "courte (< 60 mots)",
+  "source": "corr"
+ },
+ {
+  "id": "corr-21-16944",
+  "categorie": "courte (< 60 mots)",
+  "source": "corr"
+ },
+ {
+  "id": "corr-07-05907",
+  "categorie": "texte relu disponible (Panckoucke)",
+  "source": "corr"
+ },
+ {
+  "id": "corr-01-00473",
+  "categorie": "texte relu disponible (Panckoucke)",
+  "source": "corr"
+ },
+ {
+  "id": "corr-09-07714",
+  "categorie": "texte relu disponible (Panckoucke)",
+  "source": "corr"
+ },
+ {
+  "id": "corr-01-00786",
+  "categorie": "texte relu disponible (Panckoucke)",
+  "source": "corr"
+ },
+ {
+  "id": "corr-22-18221",
+  "categorie": "tome 22",
+  "source": "corr"
+ },
+ {
+  "id": "corr-28-21918",
+  "categorie": "tome 28",
+  "source": "corr"
+ },
+ {
+  "id": "oeuvres-29-p01423",
+  "categorie": "Sainte-Hélène, dictée",
+  "source": "oeuvres"
+ },
+ {
+  "id": "oeuvres-30-p01982",
+  "categorie": "Sainte-Hélène, dictée",
+  "source": "oeuvres"
+ },
+ {
+  "id": "oeuvres-29-p01397",
+  "categorie": "Sainte-Hélène, dictée",
+  "source": "oeuvres"
+ },
+ {
+  "id": "oeuvres-32-p01579",
+  "categorie": "Sainte-Hélène, témoin",
+  "source": "oeuvres"
+ },
+ {
+  "id": "oeuvres-32-p01286",
+  "categorie": "Sainte-Hélène, témoin",
+  "source": "oeuvres"
+ },
+ {
+  "id": "oeuvres-32-p02104",
+  "categorie": "Sainte-Hélène, captivité",
+  "source": "oeuvres"
+ },
+ {
+  "id": "bull-6-p01466",
+  "categorie": "bulletins (Pascal)",
+  "source": "bulletins"
+ },
+ {
+  "id": "bull-5-p01845",
+  "categorie": "bulletins (Pascal)",
+  "source": "bulletins"
+ },
+ {
+  "id": "josephine-0004",
+  "categorie": "recueil de lettres",
+  "source": "recueils"
+ },
+ {
+  "id": "josephine-0034",
+  "categorie": "recueil de lettres",
+  "source": "recueils"
+ },
+ {
+  "id": "pan-5-0048",
+  "categorie": "texte déjà propre (Panckoucke)",
+  "source": "panckoucke"
+ },
+ {
+  "id": "libri-p0043",
+  "categorie": "écrit de jeunesse (Libri)",
+  "source": "opuscules"
+ }
+]
