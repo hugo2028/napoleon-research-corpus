@@ -52,17 +52,53 @@ GRADES = re.compile(r"^(?:(?:le|la|les|l'|général|maréchal|amiral|colonel|cap
                     r"adjudant-général|adjudant général|général de division|général de brigade)\s+)+", re.I)
 
 
-def get(params, pause=0.6):
+class Freinage:
+    """Rythme commun des requêtes Wikimedia : quand le serveur répond « trop de requêtes » (429), on attend ce qu'il
+    demande (Retry-After, sinon une minute de plus à chaque refus) et l'on ralentit toutes les requêtes suivantes
+    (pause doublée, jusqu'à 10 s) ; après une série de réponses normales, on revient peu à peu au rythme de départ."""
+
+    def __init__(self, pause=0.6):
+        self.depart = self.pause = pause
+        self.suite = 0
+
+    def ok(self):
+        self.suite += 1
+        if self.suite >= 50 and self.pause > self.depart:
+            self.pause, self.suite = max(self.depart, self.pause / 2), 0
+        time.sleep(self.pause)
+
+    def refus(self, e, essai):
+        self.suite = 0
+        self.pause = min(10.0, self.pause * 2)
+        attente = int(e.headers.get("Retry-After") or 0) or 60 * (essai + 1)
+        print(f"  Wikimedia : trop de requêtes, pause de {attente} s (puis une requête toutes les "
+              f"{self.pause:.1f} s)", flush=True)
+        time.sleep(attente)
+
+
+FREIN = Freinage()
+
+
+class TropDeRequetes(RuntimeError):
+    """Refus répété pour excès de requêtes : ce n'est pas une réponse sur le contenu, ne rien mettre en cache."""
+
+
+def get(params, pause=None):
     err = None
     for essai in range(6):
         try:
             req = urllib.request.Request(f"{API}?{urllib.parse.urlencode(params)}", headers=UA)
             with urllib.request.urlopen(req, timeout=30) as r:
-                time.sleep(pause)
-                return json.loads(r.read().decode("utf-8"))
+                d = json.loads(r.read().decode("utf-8"))
+            FREIN.ok()
+            return d
         except urllib.error.HTTPError as e:
             err = e
-            time.sleep(max(int(e.headers.get("Retry-After") or 0) if e.code == 429 else 0, 5 * (essai + 1)))
+            if e.code == 429:
+                FREIN.refus(e, essai)
+                err = TropDeRequetes(str(e))
+            else:
+                time.sleep(5 * (essai + 1))
         except Exception as e:
             err = e
             time.sleep(3 * (essai + 1))
@@ -124,11 +160,18 @@ def sparql(requete):
             req = urllib.request.Request(f"{SPARQL}?{urllib.parse.urlencode({'query': requete, 'format': 'json'})}",
                                          headers=UA)
             with urllib.request.urlopen(req, timeout=90) as r:
-                time.sleep(1.0)
-                return json.loads(r.read().decode("utf-8"))["results"]["bindings"]
+                d = json.loads(r.read().decode("utf-8"))["results"]["bindings"]
+            time.sleep(max(1.0, FREIN.pause))
+            return d
         except urllib.error.HTTPError as e:
             err = e
-            time.sleep(max(int(e.headers.get("Retry-After") or 0) if e.code == 429 else 0, 8 * (essai + 1)))
+            if e.code == 429:
+                FREIN.refus(e, essai)
+                err = TropDeRequetes(str(e))
+            elif e.code == 400:
+                raise                                   # requête mal formée : inutile de la répéter
+            else:
+                time.sleep(8 * (essai + 1))
         except Exception as e:
             err = e
             time.sleep(5 * (essai + 1))

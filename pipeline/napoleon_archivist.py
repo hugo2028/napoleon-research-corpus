@@ -339,6 +339,28 @@ Dès que le sujet change (nouvel épisode, ou réponse libre sur autre chose), r
 servir_tour comme avec repondre_librement : l'œuvre du nouveau sujet, ou « aucun » — jamais l'œuvre d'un autre
 sujet laissée en place.
 
+10. « À ma place » (facultatif) : avec servir_tour ou repondre_librement, tu peux faire poser par Napoléon une
+question au visiteur : face à une situation réelle d'une lettre de CE tour, qu'aurait-il fait à sa place ? Champs
+defi = a_ma_place et dilemme :
+   - lettre : l'identifiant d'une lettre que tu sers à ce tour, où Napoléon prend une décision claire (un ordre, un
+refus, une manœuvre, une nomination, un reproche, une grâce…) ;
+   - situation : une ou deux phrases, datées, qui posent le problème tel qu'il se présentait AVANT la décision, à
+partir de ce que dit la lettre et de ce qui vient d'être raconté ; sans dévoiler la décision ;
+   - choix : trois réponses courtes (une ligne chacune), dont la vraie décision et deux autres vraiment plausibles
+pour quelqu'un qui a suivi le récit (ni absurdes, ni pièges sur un détail) ; le visiteur doit pouvoir trouver en
+réfléchissant à ce qu'il vient d'entendre ;
+   - bon : l'indice (0, 1 ou 2) de la vraie décision dans choix ;
+   - citation : la phrase de la lettre où la décision se lit, copiée MOT POUR MOT (le programme vérifie ; sinon pas
+de jeu).
+   Napoléon pose la question à la fin de sa réponse ; trois boutons s'affichent dessous ; la réponse du visiteur révèle
+la phrase de la lettre. Le rythme est fixé par le programme : quand le résumé dit « DÉFI ATTENDU À CE TOUR », pose-le
+obligatoirement, dès qu'une lettre que tu sers contient une décision (sers-en une au besoin) ; sinon, n'en pose pas. Si le visiteur demande lui-même à jouer, mets defi_demande = true et choisis une lettre du sujet
+en cours qui s'y prête. Un refus se respecte : le résumé dit comment le visiteur a accueilli les défis précédents.
+   Récompense : quand le résumé dit que le visiteur a vu juste au dernier défi, Napoléon lui accorde une confidence à
+ce tour : sers une lettre plus personnelle liée au sujet (à un proche, une lettre intime, un aveu, une colère) ou un
+pan du sujet qu'il n'a pas encore abordé, et fais-la amener comme une faveur accordée à quelqu'un qui a l'instinct du
+commandement. Plus le visiteur a vu juste souvent (« confiance » du résumé), plus la confidence peut être intime.
+
 Les lettres :
 - Chaque identifiant désigne une LETTRE entière, même si elle est longue (« passages » : nombre de morceaux \
 dans la base ; lire_lettres en donne le début, « suite_non_lue » signale qu'elle continue). Une lettre ne \
@@ -397,6 +419,47 @@ _SCENE = {
                                "valeur, l'œuvre affichée ne change pas."},
 }
 
+# Défis proposés dans la conversation (napoleon_defis.py, docs/JEU_MECANIQUES.md) : l'archiviste choisit la
+# mécanique et le moment ; le programme fabrique le jeu à partir des lettres servies, sans modèle.
+DEFIS = ["aucun", "a_ma_place"]
+DEFI_ECART = 3            # tours au moins entre deux défis proposés
+DEFI_ECART_REFUS = 6      # après deux défis refusés ou laissés de côté
+RETOURS_DEFI = ("gagne", "perdu", "joue", "refuse", "ignore")
+# Réglages du visiteur (paramètres de l'interface)
+DIFFICULTES = {
+    "facile": "situation explicite, qui reprend ce qui vient d'être raconté ; les deux autres choix nettement "
+              "différents de la vraie décision",
+    "moyen": "situation claire ; deux autres choix plausibles, qui demandent de réfléchir à ce qui a été raconté",
+    "difficile": "situation plus elliptique ; trois choix proches, que seul un visiteur attentif au récit et au "
+                 "caractère de Napoléon départage",
+}
+LONGUEURS = {
+    "bref": {"consigne": "Longueur demandée par ton visiteur : réponse BRÈVE, 90 à 150 mots, l'essentiel seulement "
+                         "(une citation au plus). Cette consigne prime sur la longueur habituelle.", "max_tokens": 700},
+    "normal": {"consigne": "", "max_tokens": 1100},
+    "detaille": {"consigne": "Longueur demandée par ton visiteur : réponse DÉTAILLÉE, 400 à 550 mots, avec plus de "
+                             "circonstances, de noms et de citations des lettres servies (jamais d'invention pour "
+                             "allonger). Cette consigne prime sur la longueur habituelle.", "max_tokens": 1700},
+}
+_DEFI = {
+    "defi": {"type": "string", "enum": DEFIS,
+             "description": "Facultatif (règle 10) : a_ma_place pour faire demander au visiteur ce qu'il aurait "
+                            "décidé à la place de Napoléon, d'après une lettre de ce tour (remplis alors dilemme). "
+                            "aucun le plus souvent."},
+    "dilemme": {"type": "object",
+                "description": "Avec defi = a_ma_place seulement (règle 10).",
+                "properties": {
+                    "lettre": {"type": "integer", "description": "Lettre servie à ce tour où se lit la décision."},
+                    "situation": {"type": "string", "description": "1-2 phrases datées, le problème avant la décision."},
+                    "choix": {"type": "array", "items": {"type": "string"}, "minItems": 3, "maxItems": 3,
+                              "description": "Trois réponses courtes, toutes plausibles, dont la vraie."},
+                    "bon": {"type": "integer", "description": "Indice (0-2) de la vraie décision dans choix."},
+                    "citation": {"type": "string", "description": "La phrase de la lettre, mot pour mot."}},
+                "required": ["lettre", "situation", "choix", "bon", "citation"]},
+    "defi_demande": {"type": "boolean",
+                     "description": "Vrai seulement si le visiteur a demandé lui-même à jouer."},
+}
+
 
 def _fn(name, description, properties=None, required=None):
     return {"type": "function", "function": {
@@ -440,7 +503,9 @@ TOOLS = [
         "et sa « phrase citable ». Utile quand le visiteur veut autre chose sans dire quoi : le hasard d'une "
         "lettre ouvre un sujet concret, tiré des archives plutôt que de la mémoire générale."),
     _fn("memoires", "Recherche dans les Œuvres de Napoléon Bonaparte (éd. Panckoucke) : écrits des campagnes "
-        "et du règne réunis après coup. Ce ne sont pas des souvenirs de Sainte-Hélène.",
+        "et du règne réunis après coup. Ce ne sont pas des souvenirs de Sainte-Hélène. Ses identifiants "
+        "ont leur propre numérotation : ils vont dans « memoires » (fixer_plan, servir_tour), jamais dans "
+        "« lettres » ni lire_lettres, où le même numéro désigne une autre lettre.",
         {"requete": {"type": "string"},
          "limite": {"type": "integer", "description": "1-8, défaut 4."},
          "date_debut": {"type": "string", "description": "Facultatif : YYYY, YYYY-MM ou YYYY-MM-DD."},
@@ -488,7 +553,7 @@ TOOLS = [
          "pistes": {"type": "array", "items": {"type": "string"}, "description": "0 à 2 identifiants de chapitres non racontés : les variantes du moment suivant."},
          "transition": {"type": "string", "description": "Si aucune piste : moment de la vie vers lequel proposer d'enchaîner."},
          "note": {"type": "string", "description": "Consigne courte au narrateur (angle, émotion, lien avec la demande)."},
-         **_SCENE},
+         **_SCENE, **_DEFI},
         ["chapitre", "lettres", "pistes"]),
     _fn("repondre_librement",
         "Termine le tour hors du récit guidé : salutation, échange, question hors correspondance, "
@@ -500,7 +565,7 @@ TOOLS = [
          "memoires": {"type": "array", "items": {"type": "integer"},
                       "description": "Optionnel : 1 à 2 passages de ses Œuvres (outil memoires) quand aucune lettre ne répond."},
          "lettre_amorce": {"type": "integer", "description": "Optionnel : une lettre dont citer un détail pour proposer un sujet."},
-         **_SCENE},
+         **_SCENE, **_DEFI},
         ["consigne"]),
 ]
 
@@ -570,7 +635,45 @@ class Archivist:
     @staticmethod
     def new_state() -> dict:
         return {"plan": None, "chapitres": [], "racontees": [], "pistes": [], "tour": 0,
-                "derniere_reponse": "", "amorce": None, "citations_dites": []}
+                "derniere_reponse": "", "amorce": None, "citations_dites": [],
+                "defis": [], "tableau_epingle": None}
+
+    # ── Défis (proposition dans la conversation) ────────────────────────────
+    @staticmethod
+    def defi_permis(state: dict, demande: bool = False) -> tuple[bool, str]:
+        """Un défi peut-il être proposé à ce tour ? Jamais au premier tour, puis au plus un tous les DEFI_ECART tours
+        (DEFI_ECART_REFUS après deux défis refusés ou laissés de côté). Sauf si le visiteur demande à jouer."""
+        if demande:
+            return True, "le visiteur demande à jouer"
+        if state["tour"] == 0:
+            return False, "pas au premier tour"
+        defis = state.get("defis") or []
+        if not defis:
+            return True, "aucun défi proposé jusqu'ici"
+        derniers = [d.get("retour") for d in defis[-2:]]
+        ecart = (DEFI_ECART_REFUS if len(derniers) == 2 and all(r in ("refuse", "ignore") for r in derniers)
+                 else DEFI_ECART)
+        prochain = defis[-1]["tour"] + ecart
+        if state["tour"] < prochain:
+            return False, f"pas avant le tour n°{prochain + 1}"
+        return True, "possible"
+
+    @staticmethod
+    def confiance(state: dict) -> int:
+        """Nombre de dilemmes où le visiteur a vu juste : la récompense grandit avec."""
+        return sum(1 for d in state.get("defis") or [] if d.get("retour") == "gagne")
+
+    @staticmethod
+    def noter_retour_defi(state: dict, retour: str | None):
+        """Ce que le visiteur a fait du dernier défi proposé (gagne, perdu, joue, refuse, ignore), transmis par
+        l'interface."""
+        defis = state.setdefault("defis", [])
+        if defis and retour in RETOURS_DEFI and defis[-1].get("retour") in (None, "ignore"):
+            defis[-1]["retour"] = retour
+
+    @staticmethod
+    def noter_defi(state: dict, mecanique: str):
+        state.setdefault("defis", []).append({"tour": state["tour"], "mecanique": mecanique, "retour": None})
 
     def _random_letters(self, n: int = 5, exclure=()) -> list[dict]:
         """Lettres tirées au hasard pour amorcer un sujet (lettres/proclamations de Napoléon, datées)."""
@@ -849,6 +952,24 @@ class Archivist:
                 out[i] = sec.get("periode") or ""
         return out
 
+    def _confusion_oeuvres(self, ids, debut: str | None, fin: str | None, plan_memoires=()) -> str | None:
+        """Lettres et passages des Œuvres ont des numérotations séparées : un identifiant de l'outil memoires
+        donné comme lettre désigne une autre lettre, souvent d'une autre année. Repère ces confusions : l'id
+        est aussi un passage des Œuvres daté de la période demandée, ou déjà placé dans « memoires »."""
+        ids = [int(i) for i in ids if str(i).isdigit()]
+        if not ids:
+            return None
+        per = self._periodes_oeuvres(ids)
+        lo, hi = (debut or "")[:7], (fin or "")[:7]
+        suspects = [i for i in ids if i in per and (
+            i in set(plan_memoires) or (lo and hi and per[i][:4].isdigit() and lo <= per[i][:7] <= hi + "\xff"))]
+        if not suspects:
+            return None
+        return (f"Les identifiants {suspects} sont des passages des Œuvres (outil memoires), pas des lettres : "
+                "lettres et Œuvres ont des numérotations séparées, et comme lettre ces numéros désignent d'autres "
+                "textes. Mets-les dans « memoires », et cherche les lettres de l'épisode avec explorer_periode "
+                "ou rechercher (les identifiants de lettres viennent de ces outils).")
+
     def _oeuvres_ecartees(self, ids: list[int]) -> list[int]:
         """Passages des Œuvres inconnus ou écartés de la recherche (date incertaine, texte d'un éditeur)."""
         if not ids or self.m_conn is None:
@@ -869,6 +990,21 @@ class Archivist:
         return [{"id": r[0], "score": r[3], "titre": (r[1] or "")[:80], "texte": (r[2] or "")[:400]} for r in rows]
 
     def t_fixer_plan(self, state, sujet, chapitres, periode_debut=None, periode_fin=None):
+        # Un épisode du catalogue (proposé au visiteur) a ses bornes : le plan les couvre en entier, sinon il
+        # ne raconte qu'un fragment et les contrôles (lettres hors période, plan maigre) se règlent sur ce fragment
+        episode = next((e for e in EPISODES.values() if e.get("titre") and str(sujet).startswith(e["titre"])), None)
+        elargie = None
+        if episode and episode.get("debut") and episode.get("fin"):
+            d0 = min(periode_debut or episode["debut"], episode["debut"])
+            f0 = max(periode_fin or episode["fin"], episode["fin"])
+            if (d0, f0) != (periode_debut, periode_fin):
+                elargie = (f"« {episode['titre']} » est un épisode du catalogue : du {episode['debut']} au "
+                           f"{episode['fin']}. Le plan couvre désormais toute cette période ({d0} → {f0}) ; "
+                           "raconte l'épisode entier, pas seulement ses premiers jours.")
+                periode_debut, periode_fin = d0, f0
+        confusion = self._confusion_oeuvres(
+            [i for ch in chapitres for i in (ch.get("lettres") or [])], periode_debut, periode_fin,
+            [i for ch in chapitres for i in (ch.get("memoires") or [])])
         for ch in chapitres:
             ch["lettres"] = self.lettres(ch.get("lettres", []))
         meta = self._meta([i for ch in chapitres for i in ch["lettres"]])
@@ -896,7 +1032,7 @@ class Archivist:
         prises = {l for c in gardes for l in c["lettres"]}
         deja_racontees, en_double = [], []
         n0 = len(state["chapitres"])
-        nouveaux = []
+        nouveaux, sans_source = [], []
         for k, ch in enumerate(chapitres, 1):
             lettres = []
             for lid in ch["lettres"]:
@@ -920,6 +1056,7 @@ class Archivist:
                         memoires.remove(m)
             faits = []   # la fiche n'est pas une source : un chapitre repose sur des lettres ou des Œuvres
             if not (lettres or memoires or faits):
+                sans_source.append(ch.get("titre", f"chapitre {k}"))
                 continue
             nouveaux.append({"id": f"c{n0 + k}", "moment": int(ch.get("moment") or k),
                              "titre": ch["titre"], "resume": ch.get("resume", ""),
@@ -1031,6 +1168,18 @@ class Archivist:
             result["avertissement"] = (
                 "Lettres ou passages des Œuvres refusés car hors de la période de l'épisode (un plan = un seul épisode) : "
                 f"{hors_periode}. Si elles appartiennent à un autre épisode, garde-les pour une transition.")
+        if confusion:
+            result["identifiants_confondus"] = confusion
+        if elargie:
+            result["periode_de_l_episode"] = elargie
+        if sans_source:
+            result["chapitres_ecartes_sans_source"] = (
+                f"Chapitres retirés du plan car ils n'ont ni lettre valide ni passage des Œuvres : {sans_source}. "
+                "Ils n'existent pas : ne les sers pas. Un chapitre repose sur une source ; cherche-en (memoires, "
+                "rechercher, explorer_periode). Si les sources se taisent sur ce moment, termine avec "
+                "repondre_librement : Napoléon le dit franchement et propose un moment documenté.")
+            if not nouveaux:
+                result["ok"] = False
         return result
 
     # ── Contexte d'état donné à l'archiviste ────────────────────────────────
@@ -1056,13 +1205,40 @@ class Archivist:
                       f"« {a.get('proposition', '')[:300]} ». Si le visiteur accepte, bâtis le plan de cet épisode "
                       "en y intégrant cette lettre.\n")
         hasard = ""
-        if state["tour"] == 0 and not state["plan"]:
+        if state.get("lettre_depart"):
+            try:
+                lid = self.lettre(state["lettre_depart"])
+                m = self._meta([lid]).get(lid)
+            except (TypeError, ValueError):
+                lid, m = None, None
+            if lid and m:
+                hasard = (f"LETTRE CHOISIE PAR LE VISITEUR : n°{lid} ({m[1] or '?'}, {(m[2] or '')[:90]}). Le récit part de cette lettre : lis-la, sers-la "
+                          "à ce tour (servir_tour si elle appartient à un épisode que tu peux planifier autour d'elle, "
+                          "sinon repondre_librement en la servant) et fais-la raconter : ses circonstances, ce qu'elle "
+                          "dit, ce qu'elle annonce. Ne la remplace pas par une autre plus connue.\n")
+        elif state["tour"] == 0 and not state["plan"]:
             letters = self._random_letters()
             if letters:
                 hasard = "Lettres tirées au hasard pour ce premier tour :\n" + "\n".join(
                     f"  n°{l['id']} [{l['date']}] {l['titre']} — {l['extrait']}…\n"
                     f"      phrase citable : {l['phrase_citable']}" for l in letters) + "\n"
-        return (f"Tour n°{state['tour'] + 1}.\n{plan}\n{pistes}\n{amorce}{hasard}"
+        permis, raison = self.defi_permis(state)
+        noms = {"gagne": "vu juste", "perdu": "joué, sans voir juste", "joue": "joué", "refuse": "refusé",
+                "ignore": "laissé de côté", None: "pas encore de réponse"}
+        passes = "; ".join(f"{x['mecanique']} au tour n°{x['tour'] + 1} ({noms.get(x.get('retour'), '?')})"
+                           for x in (state.get("defis") or [])[-3:])
+        defis = (f"Défis : {'DÉFI ATTENDU À CE TOUR (règle 10)' if permis else 'pas à ce tour (' + raison + ')'}"
+                 + (f" ; déjà proposés : {passes}" if passes else "")
+                 + (f" ; œuvre épinglée : {state['tableau_epingle']}" if state.get("tableau_epingle") else "") + "\n")
+        if permis:
+            diff = (state.get("reglages") or {}).get("difficulte", "moyen")
+            defis += f"Difficulté choisie par le visiteur : {diff} — {DIFFICULTES.get(diff, DIFFICULTES['moyen'])}.\n"
+        derniers_defis = state.get("defis") or []
+        if derniers_defis and derniers_defis[-1].get("retour") == "gagne" and not derniers_defis[-1].get("recompense"):
+            derniers_defis[-1]["recompense"] = state["tour"]
+            defis += (f"RÉCOMPENSE À CE TOUR : le visiteur a vu juste au dernier défi (confiance "
+                      f"{self.confiance(state)}) : accorde-lui une confidence (règle 10).\n")
+        return (f"Tour n°{state['tour'] + 1}.\n{plan}\n{pistes}\n{amorce}{hasard}{defis}"
                 f"Lettres déjà racontées : {state['racontees'] or 'aucune'}\n"
                 f"Dernière réponse de Napoléon : {state['derniere_reponse'][:400] or '(aucune)'}")
 
@@ -1142,6 +1318,10 @@ class Archivist:
             if t:   # l'interface affiche l'œuvre avec son cartel
                 decision["scene"]["tableau"] = {**{k: t[k] for k in ("id", "titre", "peintre", "date")},
                                                 "ref": f"tableau:{t['id']}"}
+            # Défi souhaité par l'archiviste : fabriqué (ou abandonné) par napoleon_api, selon defi_permis
+            if args.get("defi") in DEFIS[1:]:
+                decision["defi_souhaite"] = {"mecanique": args["defi"], "demande": bool(args.get("defi_demande")),
+                                             "dilemme": args.get("dilemme")}
         return decision
 
     def _finalize_core(self, state, name, args) -> dict | None:
@@ -1187,7 +1367,11 @@ class Archivist:
         ch = {c["id"]: c for c in state["chapitres"]}
         cid = args.get("chapitre")
         if cid not in ch:
-            return {"_erreur": f"chapitre « {cid} » inconnu : choisis un chapitre du plan ou fixe un nouveau plan."}
+            ouverts = [c["id"] for c in state["chapitres"] if c["statut"] in ("a_raconter", "en_cours")]
+            return {"_erreur": (f"chapitre « {cid} » inconnu. Chapitres du plan à raconter : {ouverts or 'aucun'}. "
+                                + ("Le plan n'a aucun chapitre (aucun n'avait de source) : cherche des sources, ou "
+                                   "termine avec repondre_librement." if not ouverts else
+                                   "Choisis l'un d'eux ou fixe un nouveau plan."))}
         # Les lettres servies doivent appartenir au chapitre : les notes à l'écran (épisode, chapitre,
         # lettres) et les sources restent ainsi cohérentes avec ce que Napoléon raconte.
         # On ne substitue rien : l'archiviste corrige lui-même sa décision.
@@ -1204,6 +1388,14 @@ class Archivist:
                                 f"{[l for l in ch[cid]['lettres'] if l not in state['racontees']] or 'aucune'}.")}
         hors = [l for l in demandees if l not in ch[cid]["lettres"]]
         if hors:
+            plan = state.get("plan") or {}
+            confusion = self._confusion_oeuvres(
+                [i for i in (args.get("lettres") or []) if self.lettre(i) in hors] if all(
+                    str(i).isdigit() for i in (args.get("lettres") or [])) else [],
+                plan.get("debut"), plan.get("fin"), ch[cid].get("memoires") or [])
+            if confusion:
+                return {"_erreur": confusion + f" Le chapitre {cid} a pour lettres {ch[cid]['lettres'] or 'aucune'} "
+                                   f"et pour passages des Œuvres {ch[cid].get('memoires') or 'aucun'}."}
             return {"_erreur": (
                 f"les lettres {hors} n'appartiennent pas au chapitre {cid} « {ch[cid]['titre']} » "
                 f"(lettres du chapitre : {ch[cid]['lettres']}). Si le visiteur change de sujet, enquête et "
@@ -1226,9 +1418,23 @@ class Archivist:
                   and ch[p]["statut"] not in ("raconte", "ecarte")
                   # l'autre variante du moment servi est abandonnée : elle ne peut pas être proposée
                   and not (ch[cid].get("moment") is not None and ch[p].get("moment") == ch[cid]["moment"])][:2]
+        transition = args.get("transition")
+        reste = [c for c in state["chapitres"] if c["id"] != cid and c["statut"] in ("a_raconter", "en_cours")
+                 and not (ch[cid].get("moment") is not None and c.get("moment") == ch[cid]["moment"])]
+        if not pistes and reste and not transition:
+            # Pistes oubliées alors que le plan continue : les chapitres du moment suivant (ses variantes)
+            m = min((c.get("moment") or 0) for c in reste)
+            pistes = [c["id"] for c in reste if (c.get("moment") or 0) == m][:2]
+        if not pistes and not reste and not transition:
+            # Épisode épuisé sans transition donnée : l'épisode suivant du catalogue, pour que le récit continue
+            fin = ((state.get("plan") or {}).get("fin") or ch[cid].get("date") or "")[:10]
+            suivants = sorted((e for e in EPISODES.values() if e.get("titre") and e.get("debut", "") > fin),
+                              key=lambda e: e["debut"]) if fin else []
+            if suivants:
+                transition = f"{suivants[0]['titre']} ({suivants[0]['debut'][:7]})"
         return {"type": "tour", "chapitre": ch[cid], "lettres": lettres,
                 "memoires": memoires, "faits": [fiche[i] for i in faits],
-                "pistes": [ch[p] for p in pistes], "transition": args.get("transition"),
+                "pistes": [ch[p] for p in pistes], "transition": transition,
                 "citations": self._choisir_citations(
                     state, lettres, f"Ce que Napoléon raconte : {ch[cid]['titre']} — {ch[cid]['resume']}")
                 if lettres else [],
@@ -1237,6 +1443,9 @@ class Archivist:
     # ── Après narration ─────────────────────────────────────────────────────
     @staticmethod
     def commit(state: dict, decision: dict, speech: str):
+        t = (decision.get("scene") or {}).get("tableau")
+        if t:   # l'œuvre au chevalet, pour un défi « tableau » à un tour suivant
+            state["tableau_epingle"] = None if t == "aucun" else (t.get("id") if isinstance(t, dict) else t)
         state["tour"] += 1
         state["derniere_reponse"] = speech
         dites = state.setdefault("citations_dites", [])
@@ -1284,6 +1493,20 @@ class Archivist:
                 per = f", {sec['periode']}" if sec.get("periode") else ""
                 out.append(f"[{sec['ouvrage']}{per}]\n{(row[1] or '')[:900]}")
         return out
+
+    @staticmethod
+    def _consigne_defi(defi: dict) -> str:
+        """La question « à ma place » : la situation seulement, jamais la décision ; le visiteur reste libre.
+        « Quel tableau ? » : trois toiles s'affichent, le visiteur cherche celle qui montre ce qui vient d'être raconté."""
+        if defi.get("mecanique") == "quel_tableau":
+            return ("Petit jeu à proposer à ton visiteur : termine ta réponse (à la place de ta phrase finale habituelle) "
+                    "en lui disant, dans ta voix et en une phrase, que trois toiles sont posées devant lui et qu'une "
+                    "seule montre ce que tu viens de raconter ; demande-lui laquelle. Ne décris AUCUNE toile, ne donne "
+                    "ni titre ni peintre ni indice : les trois images s'affichent sous ta réponse.")
+        return ("Question à poser à ton visiteur : termine ta réponse (à la place de ta phrase finale habituelle) en lui "
+                "décrivant, dans ta voix et en une ou deux phrases, cette situation : « " + (defi.get("situation") or "")
+                + " » — puis demande-lui ce qu'il aurait fait à ta place. Ne dis RIEN de ce que tu as décidé, ni "
+                "d'indice ; n'énumère pas de réponses : trois choix s'affichent sous ta réponse.")
 
     def narrator_prompt(self, state: dict, decision: dict, user_message: str,
                         nouvel_episode: bool = False, premiere_reponse: bool = False) -> str:
@@ -1343,6 +1566,11 @@ class Archivist:
                              "ci-dessus. Si un passage de tes écrits est fourni, nomme-le. Sinon, tu n'as AUCUNE "
                              "source : dis-le simplement, en une ou deux phrases, sans raconter le sujet de mémoire, "
                              "puis propose l'autre sujet indiqué par la consigne.")
+            if decision.get("defi"):
+                parts.append(self._consigne_defi(decision["defi"]))
+            longueur = LONGUEURS.get((state.get("reglages") or {}).get("detail"), {}).get("consigne")
+            if longueur:
+                parts.append(longueur)
             parts.append(f"Message du visiteur : {user_message}")
             return "\n\n---\n\n".join(parts)
 
@@ -1416,6 +1644,11 @@ class Archivist:
         else:
             parts.append("Suite du récit — ce sujet est entièrement raconté. NE propose PAS de choix : "
                          "conclus et invite ton visiteur à te poser une autre question.")
+        if decision.get("defi"):
+            parts.append(self._consigne_defi(decision["defi"]))
+        longueur = LONGUEURS.get((state.get("reglages") or {}).get("detail"), {}).get("consigne")
+        if longueur:
+            parts.append(longueur)
         parts.append(f"Message du visiteur : {user_message}")
         parts.append(
             "RAPPEL ABSOLU — registre : tu t'adresses à ton visiteur à Sainte-Hélène, JAMAIS à Joséphine "

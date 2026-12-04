@@ -1,0 +1,33 @@
+{
+ "note": "Scénarios de conversation à plusieurs tours pour la composante M du score de cohérence de récit (scripts/score_coherence.py --interroger). Chaque tour hérite de la période du scénario sauf s'il a la sienne ; attendu : sources attendues (oui / non). Voir docs/evaluations/score_coherence.md.",
+ "scenarios": [
+  {"id": "italie", "periode": ["1796-03-01", "1797-10-31"], "tours": [
+   {"message": "Racontez-moi la première campagne d'Italie."},
+   {"message": "Continuez."}, {"message": "Continuez."}, {"message": "Continuez."}]},
+  {"id": "egypte", "periode": ["1798-05-01", "1799-10-31"], "tours": [
+   {"message": "Parlez-moi de l'expédition d'Égypte."},
+   {"message": "Continuez."}, {"message": "Continuez."}, {"message": "Continuez."}]},
+  {"id": "austerlitz", "periode": ["1805-08-25", "1805-12-31"], "tours": [
+   {"message": "Racontez-moi la campagne d'Austerlitz."},
+   {"message": "Continuez."}, {"message": "Continuez."}, {"message": "Continuez."}]},
+  {"id": "russie", "periode": ["1812-05-01", "1812-12-31"], "tours": [
+   {"message": "Racontez-moi la campagne de Russie."},
+   {"message": "Continuez."}, {"message": "Continuez."}, {"message": "Continuez."}]},
+  {"id": "cent-jours", "periode": ["1815-02-26", "1815-07-15"], "tours": [
+   {"message": "Racontez-moi le retour de l'île d'Elbe et les Cent-Jours."},
+   {"message": "Continuez."}, {"message": "Continuez."}, {"message": "Continuez."}]},
+  {"id": "josephine", "periode": ["1795-10-01", "1814-06-30"], "tours": [
+   {"message": "Parlez-moi de Joséphine."},
+   {"message": "Continuez."}, {"message": "Continuez."}, {"message": "Continuez."}]},
+  {"id": "changement-de-sujet", "periode": ["1800-04-01", "1800-07-31"], "tours": [
+   {"message": "Racontez-moi Marengo."},
+   {"message": "Continuez."},
+   {"message": "Et Waterloo ?", "periode": ["1815-06-01", "1815-07-15"]},
+   {"message": "Continuez.", "periode": ["1815-06-01", "1815-07-15"]}]},
+  {"id": "piege-anachronisme", "periode": ["1804-07-01", "1805-01-15"], "tours": [
+   {"message": "Racontez-moi le sacre."},
+   {"message": "Continuez."},
+   {"message": "Êtes-vous allé à Notre-Dame en train ?", "periode": null, "attendu": "non"},
+   {"message": "Reprenez le récit du sacre."}]}
+ ]
+}

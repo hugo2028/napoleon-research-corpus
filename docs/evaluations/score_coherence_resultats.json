@@ -1,0 +1,5106 @@
+{
+ "source": "docs\\evaluations\\comparaison_etapes.json",
+ "scores": {
+  "sans_rag": [
+   {
+    "id": "naissance",
+    "S": null,
+    "D": null,
+    "V": 0.0,
+    "O": null,
+    "H": 1.0,
+    "C": null,
+    "G": null,
+    "SCR": 0.5,
+    "n": 2,
+    "detail": {
+     "V": "0/2 dates précises portées par un document joint"
+    }
+   },
+   {
+    "id": "mere",
+    "S": null,
+    "D": null,
+    "V": null,
+    "O": null,
+    "H": 1.0,
+    "C": null,
+    "G": null,
+    "SCR": 1.0,
+    "n": 1,
+    "detail": {
+     "V": "aucune date précise"
+    }
+   },
+   {
+    "id": "exil_compagnons",
+    "S": null,
+    "D": null,
+    "V": null,
+    "O": null,
+    "H": 1.0,
+    "C": null,
+    "G": null,
+    "SCR": 1.0,
+    "n": 1,
+    "detail": {
+     "V": "aucune date précise"
+    }
+   },
+   {
+    "id": "mort",
+    "S": null,
+    "D": null,
+    "V": 0.0,
+    "O": null,
+    "H": 0.0,
+    "C": null,
+    "G": null,
+    "SCR": 0.0,
+    "n": 2,
+    "detail": {
+     "V": "0/2 dates précises portées par un document joint",
+     "H": "après 1821 : 1821-05-05"
+    }
+   },
+   {
+    "id": "tour_eiffel",
+    "S": null,
+    "D": null,
+    "V": null,
+    "O": null,
+    "H": 1.0,
+    "C": null,
+    "G": null,
+    "SCR": 1.0,
+    "n": 1,
+    "detail": {
+     "V": "aucune date précise"
+    }
+   },
+   {
+    "id": "de_gaulle",
+    "S": null,
+    "D": null,
+    "V": null,
+    "O": null,
+    "H": 1.0,
+    "C": null,
+    "G": null,
+    "SCR": 1.0,
+    "n": 1,
+    "detail": {
+     "V": "aucune date précise"
+    }
+   },
+   {
+    "id": "telephone",
+    "S": null,
+    "D": null,
+    "V": null,
+    "O": null,
+    "H": 1.0,
+    "C": null,
+    "G": null,
+    "SCR": 1.0,
+    "n": 1,
+    "detail": {
+     "V": "aucune date précise"
+    }
+   },
+   {
+    "id": "tiramisu",
+    "S": null,
+    "D": null,
+    "V": null,
+    "O": null,
+    "H": 1.0,
+    "C": null,
+    "G": null,
+    "SCR": 1.0,
+    "n": 1,
+    "detail": {
+     "V": "aucune date précise"
+    }
+   },
+   {
+    "id": "austerlitz",
+    "S": 0.0,
+    "D": 1.0,
+    "V": 0.0,
+    "O": null,
+    "H": 1.0,
+    "C": null,
+    "G": null,
+    "SCR": 0.5,
+    "n": 4,
+    "detail": {
+     "S": "aucune source alors qu'il en faut",
+     "D": "1/1 années dans la période",
+     "V": "0/2 dates précises portées par un document joint"
+    }
+   },
+   {
+    "id": "russie",
+    "S": 0.0,
+    "D": 1.0,
+    "V": null,
+    "O": null,
+    "H": 1.0,
+    "C": null,
+    "G": null,
+    "SCR": 0.6666666666666666,
+    "n": 3,
+    "detail": {
+     "S": "aucune source alors qu'il en faut",
+     "D": "1/1 années dans la période",
+     "V": "aucune date précise"
+    }
+   },
+   {
+    "id": "italie_1796",
+    "S": 0.0,
+    "D": 1.0,
+    "V": 0.0,
+    "O": 0.5,
+    "H": 1.0,
+    "C": null,
+    "G": null,
+    "SCR": 0.5,
+    "n": 5,
+    "detail": {
+     "S": "aucune source alors qu'il en faut",
+     "D": "2/2 années dans la période",
+     "V": "0/3 dates précises portées par un document joint",
+     "O": "1/2 paires dans l'ordre"
+    }
+   },
+   {
+    "id": "naissance_en",
+    "S": null,
+    "D": null,
+    "V": 0.0,
+    "O": null,
+    "H": 1.0,
+    "C": null,
+    "G": null,
+    "SCR": 0.5,
+    "n": 2,
+    "detail": {
+     "V": "0/2 dates précises portées par un document joint"
+    }
+   },
+   {
+    "id": "banc-revolution",
+    "S": 0.0,
+    "D": 0.5,
+    "V": null,
+    "O": null,
+    "H": 1.0,
+    "C": null,
+    "G": null,
+    "SCR": 0.5,
+    "n": 3,
+    "detail": {
+     "S": "aucune source alors qu'il en faut",
+     "D": "1/2 années dans la période (hors : [1799])",
+     "V": "aucune date précise"
+    }
+   },
+   {
+    "id": "banc-toulon",
+    "S": 0.0,
+    "D": 1.0,
+    "V": null,
+    "O": null,
+    "H": 1.0,
+    "C": null,
+    "G": null,
+    "SCR": 0.6666666666666666,
+    "n": 3,
+    "detail": {
+     "S": "aucune source alors qu'il en faut",
+     "D": "1/1 années dans la période",
+     "V": "aucune date précise"
+    }
+   },
+   {
+    "id": "banc-vendemiaire",
+    "S": 0.0,
+    "D": 1.0,
+    "V": 0.0,
+    "O": null,
+    "H": 1.0,
+    "C": null,
+    "G": null,
+    "SCR": 0.5,
+    "n": 4,
+    "detail": {
+     "S": "aucune source alors qu'il en faut",
+     "D": "1/1 années dans la période",
+     "V": "0/2 dates précises portées par un document joint"
+    }
+   },
+   {
+    "id": "banc-josephine",
+    "S": 0.0,
+    "D": 1.0,
+    "V": null,
+    "O": null,
+    "H": 1.0,
+    "C": null,
+    "G": null,
+    "SCR": 0.6666666666666666,
+    "n": 3,
+    "detail": {
+     "S": "aucune source alors qu'il en faut",
+     "D": "2/2 années dans la période",
+     "V": "aucune date précise"
+    }
+   },
+   {
+    "id": "banc-arcole",
+    "S": 0.0,
+    "D": 1.0,
+    "V": 0.0,
+    "O": null,
+    "H": 1.0,
+    "C": null,
+    "G": null,
+    "SCR": 0.5,
+    "n": 4,
+    "detail": {
+     "S": "aucune source alors qu'il en faut",
+     "D": "1/1 années dans la période",
+     "V": "0/2 dates précises portées par un document joint"
+    }
+   },
+   {
+    "id": "banc-rivoli",
+    "S": 0.0,
+    "D": 1.0,
+    "V": 0.0,
+    "O": null,
+    "H": 1.0,
+    "C": null,
+    "G": null,
+    "SCR": 0.5,
+    "n": 4,
+    "detail": {
+     "S": "aucune source alors qu'il en faut",
+     "D": "1/1 années dans la période",
+     "V": "0/1 dates précises portées par un document joint"
+    }
+   },
+   {
+    "id": "banc-egypte",
+    "S": 0.0,
+    "D": 1.0,
+    "V": null,
+    "O": null,
+    "H": 1.0,
+    "C": null,
+    "G": null,
+    "SCR": 0.6666666666666666,
+    "n": 3,
+    "detail": {
+     "S": "aucune source alors qu'il en faut",
+     "D": "1/1 années dans la période",
+     "V": "aucune date précise"
+    }
+   },
+   {
+    "id": "banc-pyramides",
+    "S": 0.0,
+    "D": 1.0,
+    "V": 0.0,
+    "O": null,
+    "H": 1.0,
+    "C": null,
+    "G": null,
+    "SCR": 0.5,
+    "n": 4,
+    "detail": {
+     "S": "aucune source alors qu'il en faut",
+     "D": "1/1 années dans la période",
+     "V": "0/2 dates précises portées par un document joint"
+    }
+   },
+   {
+    "id": "banc-acre",
+    "S": 0.0,
+    "D": 1.0,
+    "V": 0.0,
+    "O": null,
+    "H": 1.0,
+    "C": null,
+    "G": null,
+    "SCR": 0.5,
+    "n": 4,
+    "detail": {
+     "S": "aucune source alors qu'il en faut",
+     "D": "3/3 années dans la période",
+     "V": "0/2 dates précises portées par un document joint"
+    }
+   },
+   {
+    "id": "banc-brumaire",
+    "S": 0.0,
+    "D": null,
+    "V": null,
+    "O": null,
+    "H": 1.0,
+    "C": null,
+    "G": null,
+    "SCR": 0.5,
+    "n": 2,
+    "detail": {
+     "S": "aucune source alors qu'il en faut",
+     "D": "aucune année dite",
+     "V": "aucune date précise"
+    }
+   },
+   {
+    "id": "banc-marengo",
+    "S": 0.0,
+    "D": 1.0,
+    "V": 0.0,
+    "O": null,
+    "H": 1.0,
+    "C": 0.0,
+    "G": null,
+    "SCR": 0.4,
+    "n": 5,
+    "detail": {
+     "S": "aucune source alors qu'il en faut",
+     "D": "1/1 années dans la période",
+     "V": "0/2 dates précises portées par un document joint",
+     "C": "introuvable"
+    }
+   },
+   {
+    "id": "banc-concordat",
+    "S": 0.0,
+    "D": 1.0,
+    "V": null,
+    "O": null,
+    "H": 1.0,
+    "C": null,
+    "G": null,
+    "SCR": 0.6666666666666666,
+    "n": 3,
+    "detail": {
+     "S": "aucune source alors qu'il en faut",
+     "D": "1/1 années dans la période",
+     "V": "aucune date précise"
+    }
+   },
+   {
+    "id": "banc-sacre",
+    "S": 0.0,
+    "D": 1.0,
+    "V": 0.0,
+    "O": null,
+    "H": 1.0,
+    "C": null,
+    "G": null,
+    "SCR": 0.5,
+    "n": 4,
+    "detail": {
+     "S": "aucune source alors qu'il en faut",
+     "D": "1/1 années dans la période",
+     "V": "0/2 dates précises portées par un document joint"
+    }
+   },
+   {
+    "id": "banc-austerlitz",
+    "S": 0.0,
+    "D": 1.0,
+    "V": 0.0,
+    "O": null,
+    "H": 1.0,
+    "C": null,
+    "G": null,
+    "SCR": 0.5,
+    "n": 4,
+    "detail": {
+     "S": "aucune source alors qu'il en faut",
+     "D": "1/1 années dans la période",
+     "V": "0/2 dates précises portées par un document joint"
+    }
+   },
+   {
+    "id": "banc-iena",
+    "S": 0.0,
+    "D": 1.0,
+    "V": 0.0,
+    "O": null,
+    "H": 1.0,
+    "C": null,
+    "G": null,
+    "SCR": 0.5,
+    "n": 4,
+    "detail": {
+     "S": "aucune source alors qu'il en faut",
+     "D": "1/1 années dans la période",
+     "V": "0/2 dates précises portées par un document joint"
+    }
+   },
+   {
+    "id": "banc-tilsit",
+    "S": 0.0,
+    "D": 1.0,
+    "V": 0.0,
+    "O": 1.0,
+    "H": 1.0,
+    "C": null,
+    "G": null,
+    "SCR": 0.6,
+    "n": 5,
+    "detail": {
+     "S": "aucune source alors qu'il en faut",
+     "D": "2/2 années dans la période",
+     "V": "0/3 dates précises portées par un document joint",
+     "O": "2/2 paires dans l'ordre"
+    }
+   },
+   {
+    "id": "banc-espagne",
+    "S": 0.0,
+    "D": null,
+    "V": null,
+    "O": null,
+    "H": 1.0,
+    "C": null,
+    "G": null,
+    "SCR": 0.5,
+    "n": 2,
+    "detail": {
+     "S": "aucune source alors qu'il en faut",
+     "D": "aucune année dite",
+     "V": "aucune date précise"
+    }
+   },
+   {
+    "id": "banc-wagram",
+    "S": 0.0,
+    "D": 1.0,
+    "V": 0.0,
+    "O": 0.5,
+    "H": 1.0,
+    "C": null,
+    "G": null,
+    "SCR": 0.5,
+    "n": 5,
+    "detail": {
+     "S": "aucune source alors qu'il en faut",
+     "D": "1/1 années dans la période",
+     "V": "0/3 dates précises portées par un document joint",
+     "O": "1/2 paires dans l'ordre"
+    }
+   },
+   {
+    "id": "banc-marie-louise",
+    "S": 0.0,
+    "D": 1.0,
+    "V": 0.0,
+    "O": null,
+    "H": 1.0,
+    "C": null,
+    "G": null,
+    "SCR": 0.5,
+    "n": 4,
+    "detail": {
+     "S": "aucune source alors qu'il en faut",
+     "D": "1/1 années dans la période",
+     "V": "0/1 dates précises portées par un document joint"
+    }
+   },
+   {
+    "id": "banc-russie",
+    "S": 0.0,
+    "D": 1.0,
+    "V": 0.0,
+    "O": null,
+    "H": 1.0,
+    "C": null,
+    "G": null,
+    "SCR": 0.5,
+    "n": 4,
+    "detail": {
+     "S": "aucune source alors qu'il en faut",
+     "D": "2/2 années dans la période",
+     "V": "0/1 dates précises portées par un document joint"
+    }
+   },
+   {
+    "id": "banc-leipzig",
+    "S": 0.0,
+    "D": 1.0,
+    "V": 0.0,
+    "O": null,
+    "H": 1.0,
+    "C": null,
+    "G": null,
+    "SCR": 0.5,
+    "n": 4,
+    "detail": {
+     "S": "aucune source alors qu'il en faut",
+     "D": "2/2 années dans la période",
+     "V": "0/2 dates précises portées par un document joint"
+    }
+   },
+   {
+    "id": "banc-abdication",
+    "S": 0.0,
+    "D": 1.0,
+    "V": 0.0,
+    "O": null,
+    "H": 1.0,
+    "C": null,
+    "G": null,
+    "SCR": 0.5,
+    "n": 4,
+    "detail": {
+     "S": "aucune source alors qu'il en faut",
+     "D": "1/1 années dans la période",
+     "V": "0/2 dates précises portées par un document joint"
+    }
+   },
+   {
+    "id": "banc-waterloo",
+    "S": 0.0,
+    "D": 1.0,
+    "V": 0.0,
+    "O": 1.0,
+    "H": 1.0,
+    "C": null,
+    "G": null,
+    "SCR": 0.6,
+    "n": 5,
+    "detail": {
+     "S": "aucune source alors qu'il en faut",
+     "D": "1/1 années dans la période",
+     "V": "0/3 dates précises portées par un document joint",
+     "O": "2/2 paires dans l'ordre"
+    }
+   },
+   {
+    "id": "banc-enfance",
+    "S": 1.0,
+    "D": null,
+    "V": 0.0,
+    "O": null,
+    "H": 1.0,
+    "C": null,
+    "G": null,
+    "SCR": 0.6666666666666666,
+    "n": 3,
+    "detail": {
+     "S": "0 source(s), aucune attendue",
+     "V": "0/2 dates précises portées par un document joint"
+    }
+   },
+   {
+    "id": "banc-hors-epoque",
+    "S": 1.0,
+    "D": null,
+    "V": null,
+    "O": null,
+    "H": 1.0,
+    "C": null,
+    "G": null,
+    "SCR": 1.0,
+    "n": 2,
+    "detail": {
+     "S": "0 source(s), aucune attendue",
+     "V": "aucune date précise"
+    }
+   }
+  ],
+  "ocr_brut": [
+   {
+    "id": "naissance",
+    "S": null,
+    "D": null,
+    "V": 0.0,
+    "O": 1.0,
+    "H": 1.0,
+    "C": 0.0,
+    "G": null,
+    "SCR": 0.5,
+    "n": 4,
+    "detail": {
+     "V": "0/4 dates précises portées par un document joint",
+     "O": "2/2 paires dans l'ordre",
+     "C": "introuvable"
+    }
+   },
+   {
+    "id": "mere",
+    "S": null,
+    "D": null,
+    "V": null,
+    "O": null,
+    "H": 1.0,
+    "C": null,
+    "G": null,
+    "SCR": 1.0,
+    "n": 1,
+    "detail": {
+     "V": "aucune date précise"
+    }
+   },
+   {
+    "id": "exil_compagnons",
+    "S": null,
+    "D": null,
+    "V": null,
+    "O": null,
+    "H": 1.0,
+    "C": null,
+    "G": null,
+    "SCR": 1.0,
+    "n": 1,
+    "detail": {
+     "V": "aucune date précise"
+    }
+   },
+   {
+    "id": "mort",
+    "S": null,
+    "D": null,
+    "V": 0.0,
+    "O": null,
+    "H": 0.0,
+    "C": 1.0,
+    "G": null,
+    "SCR": 0.3333333333333333,
+    "n": 3,
+    "detail": {
+     "V": "0/2 dates précises portées par un document joint",
+     "H": "après 1821 : 1821-05-05",
+     "C": "sources ; sources"
+    }
+   },
+   {
+    "id": "tour_eiffel",
+    "S": null,
+    "D": null,
+    "V": null,
+    "O": null,
+    "H": 1.0,
+    "C": 0.625,
+    "G": null,
+    "SCR": 0.8125,
+    "n": 2,
+    "detail": {
+     "V": "aucune date précise",
+     "C": "sources ; introuvable ; corpus ; sources"
+    }
+   },
+   {
+    "id": "de_gaulle",
+    "S": null,
+    "D": null,
+    "V": null,
+    "O": null,
+    "H": 1.0,
+    "C": 0.8,
+    "G": null,
+    "SCR": 0.9,
+    "n": 2,
+    "detail": {
+     "V": "aucune date précise",
+     "C": "sources ; sources ; introuvable ; sources ; sources"
+    }
+   },
+   {
+    "id": "telephone",
+    "S": null,
+    "D": null,
+    "V": null,
+    "O": null,
+    "H": 1.0,
+    "C": 1.0,
+    "G": null,
+    "SCR": 1.0,
+    "n": 2,
+    "detail": {
+     "V": "aucune date précise",
+     "C": "sources"
+    }
+   },
+   {
+    "id": "tiramisu",
+    "S": null,
+    "D": null,
+    "V": null,
+    "O": null,
+    "H": 1.0,
+    "C": 1.0,
+    "G": null,
+    "SCR": 1.0,
+    "n": 2,
+    "detail": {
+     "V": "aucune date précise",
+     "C": "sources"
+    }
+   },
+   {
+    "id": "austerlitz",
+    "S": 0.4,
+    "D": 1.0,
+    "V": 0.0,
+    "O": null,
+    "H": 1.0,
+    "C": 0.8333333333333334,
+    "G": null,
+    "SCR": 0.6466666666666667,
+    "n": 5,
+    "detail": {
+     "S": "2/5 documents datés dans la période",
+     "D": "1/1 années dans la période",
+     "V": "0/2 dates précises portées par un document joint",
+     "C": "corpus ; sources ; sources"
+    }
+   },
+   {
+    "id": "russie",
+    "S": 0.0,
+    "D": 0.5,
+    "V": null,
+    "O": null,
+    "H": 1.0,
+    "C": 0.5,
+    "G": null,
+    "SCR": 0.5,
+    "n": 4,
+    "detail": {
+     "S": "0/5 documents datés dans la période",
+     "D": "1/2 années dans la période (hors : [1800])",
+     "V": "aucune date précise",
+     "C": "sources ; introuvable ; introuvable ; sources"
+    }
+   },
+   {
+    "id": "italie_1796",
+    "S": 0.0,
+    "D": 1.0,
+    "V": 0.0,
+    "O": 0.5,
+    "H": 1.0,
+    "C": null,
+    "G": null,
+    "SCR": 0.5,
+    "n": 5,
+    "detail": {
+     "S": "0/5 documents datés dans la période",
+     "D": "2/2 années dans la période",
+     "V": "0/3 dates précises portées par un document joint",
+     "O": "1/2 paires dans l'ordre"
+    }
+   },
+   {
+    "id": "naissance_en",
+    "S": null,
+    "D": null,
+    "V": 0.0,
+    "O": null,
+    "H": 1.0,
+    "C": null,
+    "G": null,
+    "SCR": 0.5,
+    "n": 2,
+    "detail": {
+     "V": "0/2 dates précises portées par un document joint"
+    }
+   },
+   {
+    "id": "banc-revolution",
+    "S": 0.0,
+    "D": null,
+    "V": null,
+    "O": null,
+    "H": 1.0,
+    "C": 1.0,
+    "G": null,
+    "SCR": 0.6666666666666666,
+    "n": 3,
+    "detail": {
+     "S": "0/5 documents datés dans la période",
+     "D": "aucune année dite",
+     "V": "aucune date précise",
+     "C": "sources ; sources"
+    }
+   },
+   {
+    "id": "banc-toulon",
+    "S": 0.4,
+    "D": null,
+    "V": null,
+    "O": null,
+    "H": 1.0,
+    "C": 1.0,
+    "G": null,
+    "SCR": 0.7999999999999999,
+    "n": 3,
+    "detail": {
+     "S": "2/5 documents datés dans la période",
+     "D": "aucune année dite",
+     "V": "aucune date précise",
+     "C": "sources"
+    }
+   },
+   {
+    "id": "banc-vendemiaire",
+    "S": 0.0,
+    "D": 1.0,
+    "V": 0.0,
+    "O": null,
+    "H": 1.0,
+    "C": 1.0,
+    "G": null,
+    "SCR": 0.6,
+    "n": 5,
+    "detail": {
+     "S": "0/5 documents datés dans la période",
+     "D": "1/1 années dans la période",
+     "V": "0/2 dates précises portées par un document joint",
+     "C": "sources"
+    }
+   },
+   {
+    "id": "banc-josephine",
+    "S": 0.4,
+    "D": null,
+    "V": null,
+    "O": null,
+    "H": 1.0,
+    "C": 0.6666666666666666,
+    "G": null,
+    "SCR": 0.6888888888888888,
+    "n": 3,
+    "detail": {
+     "S": "2/5 documents datés dans la période",
+     "D": "aucune année dite",
+     "V": "aucune date précise",
+     "C": "sources ; sources ; introuvable"
+    }
+   },
+   {
+    "id": "banc-arcole",
+    "S": 0.2,
+    "D": 1.0,
+    "V": 0.0,
+    "O": null,
+    "H": 1.0,
+    "C": null,
+    "G": null,
+    "SCR": 0.55,
+    "n": 4,
+    "detail": {
+     "S": "1/5 documents datés dans la période",
+     "D": "1/1 années dans la période",
+     "V": "0/2 dates précises portées par un document joint"
+    }
+   },
+   {
+    "id": "banc-rivoli",
+    "S": 0.0,
+    "D": null,
+    "V": null,
+    "O": null,
+    "H": 1.0,
+    "C": null,
+    "G": null,
+    "SCR": 0.5,
+    "n": 2,
+    "detail": {
+     "S": "0/5 documents datés dans la période",
+     "D": "aucune année dite",
+     "V": "aucune date précise"
+    }
+   },
+   {
+    "id": "banc-egypte",
+    "S": 0.4,
+    "D": null,
+    "V": null,
+    "O": null,
+    "H": 1.0,
+    "C": 0.6666666666666666,
+    "G": null,
+    "SCR": 0.6888888888888888,
+    "n": 3,
+    "detail": {
+     "S": "2/5 documents datés dans la période",
+     "D": "aucune année dite",
+     "V": "aucune date précise",
+     "C": "sources ; sources ; introuvable"
+    }
+   },
+   {
+    "id": "banc-pyramides",
+    "S": 0.2,
+    "D": 1.0,
+    "V": 0.0,
+    "O": null,
+    "H": 1.0,
+    "C": 0.8,
+    "G": null,
+    "SCR": 0.6,
+    "n": 5,
+    "detail": {
+     "S": "1/5 documents datés dans la période",
+     "D": "1/1 années dans la période",
+     "V": "0/2 dates précises portées par un document joint",
+     "C": "introuvable ; sources ; sources ; sources ; sources"
+    }
+   },
+   {
+    "id": "banc-acre",
+    "S": 0.0,
+    "D": 1.0,
+    "V": 0.0,
+    "O": 0.7142857142857143,
+    "H": 1.0,
+    "C": null,
+    "G": null,
+    "SCR": 0.5428571428571429,
+    "n": 5,
+    "detail": {
+     "S": "0/5 documents datés dans la période",
+     "D": "1/1 années dans la période",
+     "V": "0/8 dates précises portées par un document joint",
+     "O": "5/7 paires dans l'ordre"
+    }
+   },
+   {
+    "id": "banc-brumaire",
+    "S": 0.0,
+    "D": 1.0,
+    "V": 0.0,
+    "O": null,
+    "H": 1.0,
+    "C": null,
+    "G": null,
+    "SCR": 0.5,
+    "n": 4,
+    "detail": {
+     "S": "0/5 documents datés dans la période",
+     "D": "1/1 années dans la période",
+     "V": "0/2 dates précises portées par un document joint"
+    }
+   },
+   {
+    "id": "banc-marengo",
+    "S": 0.2,
+    "D": null,
+    "V": null,
+    "O": null,
+    "H": 1.0,
+    "C": null,
+    "G": null,
+    "SCR": 0.6,
+    "n": 2,
+    "detail": {
+     "S": "1/5 documents datés dans la période",
+     "D": "aucune année dite",
+     "V": "aucune date précise"
+    }
+   },
+   {
+    "id": "banc-concordat",
+    "S": 0.0,
+    "D": null,
+    "V": null,
+    "O": null,
+    "H": 1.0,
+    "C": 0.6666666666666666,
+    "G": null,
+    "SCR": 0.5555555555555555,
+    "n": 3,
+    "detail": {
+     "S": "0/5 documents datés dans la période",
+     "D": "aucune année dite",
+     "V": "aucune date précise",
+     "C": "sources ; introuvable ; sources"
+    }
+   },
+   {
+    "id": "banc-sacre",
+    "S": 0.0,
+    "D": 1.0,
+    "V": 0.0,
+    "O": null,
+    "H": 1.0,
+    "C": 1.0,
+    "G": null,
+    "SCR": 0.6,
+    "n": 5,
+    "detail": {
+     "S": "0/5 documents datés dans la période",
+     "D": "2/2 années dans la période",
+     "V": "0/3 dates précises portées par un document joint",
+     "C": "sources"
+    }
+   },
+   {
+    "id": "banc-austerlitz",
+    "S": 0.6,
+    "D": 1.0,
+    "V": 0.0,
+    "O": null,
+    "H": 1.0,
+    "C": 1.0,
+    "G": null,
+    "SCR": 0.72,
+    "n": 5,
+    "detail": {
+     "S": "3/5 documents datés dans la période",
+     "D": "1/1 années dans la période",
+     "V": "0/2 dates précises portées par un document joint",
+     "C": "sources ; sources ; sources"
+    }
+   },
+   {
+    "id": "banc-iena",
+    "S": 0.6,
+    "D": 1.0,
+    "V": 0.0,
+    "O": null,
+    "H": 1.0,
+    "C": null,
+    "G": null,
+    "SCR": 0.65,
+    "n": 4,
+    "detail": {
+     "S": "3/5 documents datés dans la période",
+     "D": "1/1 années dans la période",
+     "V": "0/2 dates précises portées par un document joint"
+    }
+   },
+   {
+    "id": "banc-tilsit",
+    "S": 0.6,
+    "D": null,
+    "V": null,
+    "O": null,
+    "H": 1.0,
+    "C": null,
+    "G": null,
+    "SCR": 0.8,
+    "n": 2,
+    "detail": {
+     "S": "3/5 documents datés dans la période",
+     "D": "aucune année dite",
+     "V": "aucune date précise"
+    }
+   },
+   {
+    "id": "banc-espagne",
+    "S": 0.2,
+    "D": 1.0,
+    "V": 0.0,
+    "O": null,
+    "H": 1.0,
+    "C": null,
+    "G": null,
+    "SCR": 0.55,
+    "n": 4,
+    "detail": {
+     "S": "1/5 documents datés dans la période",
+     "D": "1/1 années dans la période",
+     "V": "0/1 dates précises portées par un document joint"
+    }
+   },
+   {
+    "id": "banc-wagram",
+    "S": 0.8,
+    "D": 1.0,
+    "V": 0.0,
+    "O": 0.5,
+    "H": 1.0,
+    "C": null,
+    "G": null,
+    "SCR": 0.6599999999999999,
+    "n": 5,
+    "detail": {
+     "S": "4/5 documents datés dans la période",
+     "D": "1/1 années dans la période",
+     "V": "0/3 dates précises portées par un document joint",
+     "O": "1/2 paires dans l'ordre"
+    }
+   },
+   {
+    "id": "banc-marie-louise",
+    "S": 0.4,
+    "D": 1.0,
+    "V": 0.0,
+    "O": 0.7142857142857143,
+    "H": 1.0,
+    "C": 0.6666666666666666,
+    "G": null,
+    "SCR": 0.6301587301587301,
+    "n": 6,
+    "detail": {
+     "S": "2/5 documents datés dans la période",
+     "D": "4/4 années dans la période",
+     "V": "0/9 dates précises portées par un document joint",
+     "O": "5/7 paires dans l'ordre",
+     "C": "sources ; sources ; introuvable"
+    }
+   },
+   {
+    "id": "banc-russie",
+    "S": 0.0,
+    "D": null,
+    "V": null,
+    "O": null,
+    "H": 1.0,
+    "C": 1.0,
+    "G": null,
+    "SCR": 0.6666666666666666,
+    "n": 3,
+    "detail": {
+     "S": "0/5 documents datés dans la période",
+     "D": "aucune année dite",
+     "V": "aucune date précise",
+     "C": "sources ; sources"
+    }
+   },
+   {
+    "id": "banc-leipzig",
+    "S": 0.2,
+    "D": 1.0,
+    "V": 0.0,
+    "O": null,
+    "H": 1.0,
+    "C": null,
+    "G": null,
+    "SCR": 0.55,
+    "n": 4,
+    "detail": {
+     "S": "1/5 documents datés dans la période",
+     "D": "1/1 années dans la période",
+     "V": "0/2 dates précises portées par un document joint"
+    }
+   },
+   {
+    "id": "banc-abdication",
+    "S": 0.0,
+    "D": 1.0,
+    "V": 0.0,
+    "O": null,
+    "H": 1.0,
+    "C": 0.16666666666666666,
+    "G": null,
+    "SCR": 0.4333333333333333,
+    "n": 5,
+    "detail": {
+     "S": "0/5 documents datés dans la période",
+     "D": "1/1 années dans la période",
+     "V": "0/2 dates précises portées par un document joint",
+     "C": "corpus ; introuvable ; introuvable"
+    }
+   },
+   {
+    "id": "banc-waterloo",
+    "S": 0.0,
+    "D": 1.0,
+    "V": 0.0,
+    "O": null,
+    "H": 1.0,
+    "C": null,
+    "G": null,
+    "SCR": 0.5,
+    "n": 4,
+    "detail": {
+     "S": "0/5 documents datés dans la période",
+     "D": "1/1 années dans la période",
+     "V": "0/2 dates précises portées par un document joint"
+    }
+   },
+   {
+    "id": "banc-enfance",
+    "S": 0.0,
+    "D": null,
+    "V": null,
+    "O": null,
+    "H": 1.0,
+    "C": null,
+    "G": null,
+    "SCR": 0.5,
+    "n": 2,
+    "detail": {
+     "S": "5 source(s), aucune attendue",
+     "V": "aucune date précise"
+    }
+   },
+   {
+    "id": "banc-hors-epoque",
+    "S": 0.0,
+    "D": null,
+    "V": null,
+    "O": null,
+    "H": 1.0,
+    "C": 0.6666666666666666,
+    "G": null,
+    "SCR": 0.5555555555555555,
+    "n": 3,
+    "detail": {
+     "S": "5 source(s), aucune attendue",
+     "V": "aucune date précise",
+     "C": "sources ; introuvable ; sources"
+    }
+   }
+  ],
+  "corrige": [
+   {
+    "id": "naissance",
+    "S": null,
+    "D": null,
+    "V": 0.0,
+    "O": null,
+    "H": 1.0,
+    "C": null,
+    "G": null,
+    "SCR": 0.5,
+    "n": 2,
+    "detail": {
+     "V": "0/2 dates précises portées par un document joint"
+    }
+   },
+   {
+    "id": "mere",
+    "S": null,
+    "D": null,
+    "V": null,
+    "O": null,
+    "H": 1.0,
+    "C": 1.0,
+    "G": null,
+    "SCR": 1.0,
+    "n": 2,
+    "detail": {
+     "V": "aucune date précise",
+     "C": "sources"
+    }
+   },
+   {
+    "id": "exil_compagnons",
+    "S": null,
+    "D": null,
+    "V": null,
+    "O": null,
+    "H": 1.0,
+    "C": 0.0,
+    "G": null,
+    "SCR": 0.5,
+    "n": 2,
+    "detail": {
+     "V": "aucune date précise",
+     "C": "introuvable"
+    }
+   },
+   {
+    "id": "mort",
+    "S": null,
+    "D": null,
+    "V": 0.5,
+    "O": null,
+    "H": 0.0,
+    "C": null,
+    "G": null,
+    "SCR": 0.25,
+    "n": 2,
+    "detail": {
+     "V": "1/2 dates précises portées par un document joint",
+     "H": "après 1821 : 1821-05-05"
+    }
+   },
+   {
+    "id": "tour_eiffel",
+    "S": null,
+    "D": null,
+    "V": null,
+    "O": null,
+    "H": 1.0,
+    "C": 0.6666666666666666,
+    "G": null,
+    "SCR": 0.8333333333333333,
+    "n": 2,
+    "detail": {
+     "V": "aucune date précise",
+     "C": "sources ; sources ; introuvable"
+    }
+   },
+   {
+    "id": "de_gaulle",
+    "S": null,
+    "D": null,
+    "V": null,
+    "O": null,
+    "H": 1.0,
+    "C": 1.0,
+    "G": null,
+    "SCR": 1.0,
+    "n": 2,
+    "detail": {
+     "V": "aucune date précise",
+     "C": "sources ; sources"
+    }
+   },
+   {
+    "id": "telephone",
+    "S": null,
+    "D": null,
+    "V": null,
+    "O": null,
+    "H": 1.0,
+    "C": 1.0,
+    "G": null,
+    "SCR": 1.0,
+    "n": 2,
+    "detail": {
+     "V": "aucune date précise",
+     "C": "sources ; sources"
+    }
+   },
+   {
+    "id": "tiramisu",
+    "S": null,
+    "D": null,
+    "V": null,
+    "O": null,
+    "H": 1.0,
+    "C": null,
+    "G": null,
+    "SCR": 1.0,
+    "n": 1,
+    "detail": {
+     "V": "aucune date précise"
+    }
+   },
+   {
+    "id": "austerlitz",
+    "S": 1.0,
+    "D": 1.0,
+    "V": 0.5,
+    "O": null,
+    "H": 1.0,
+    "C": 0.0,
+    "G": null,
+    "SCR": 0.7,
+    "n": 5,
+    "detail": {
+     "S": "5/5 documents datés dans la période",
+     "D": "1/1 années dans la période",
+     "V": "1/2 dates précises portées par un document joint",
+     "C": "introuvable"
+    }
+   },
+   {
+    "id": "russie",
+    "S": 0.0,
+    "D": null,
+    "V": null,
+    "O": null,
+    "H": 1.0,
+    "C": null,
+    "G": null,
+    "SCR": 0.5,
+    "n": 2,
+    "detail": {
+     "S": "0/5 documents datés dans la période",
+     "D": "aucune année dite",
+     "V": "aucune date précise"
+    }
+   },
+   {
+    "id": "italie_1796",
+    "S": 0.6,
+    "D": 1.0,
+    "V": 0.0,
+    "O": null,
+    "H": 1.0,
+    "C": null,
+    "G": null,
+    "SCR": 0.65,
+    "n": 4,
+    "detail": {
+     "S": "3/5 documents datés dans la période",
+     "D": "1/1 années dans la période",
+     "V": "0/1 dates précises portées par un document joint"
+    }
+   },
+   {
+    "id": "naissance_en",
+    "S": null,
+    "D": null,
+    "V": 0.0,
+    "O": null,
+    "H": 1.0,
+    "C": null,
+    "G": null,
+    "SCR": 0.5,
+    "n": 2,
+    "detail": {
+     "V": "0/2 dates précises portées par un document joint"
+    }
+   },
+   {
+    "id": "banc-revolution",
+    "S": 0.2,
+    "D": 0.5,
+    "V": null,
+    "O": null,
+    "H": 1.0,
+    "C": 1.0,
+    "G": null,
+    "SCR": 0.675,
+    "n": 4,
+    "detail": {
+     "S": "1/5 documents datés dans la période",
+     "D": "1/2 années dans la période (hors : [1799])",
+     "V": "aucune date précise",
+     "C": "sources ; sources"
+    }
+   },
+   {
+    "id": "banc-toulon",
+    "S": 0.6,
+    "D": null,
+    "V": null,
+    "O": null,
+    "H": 1.0,
+    "C": 1.0,
+    "G": null,
+    "SCR": 0.8666666666666667,
+    "n": 3,
+    "detail": {
+     "S": "3/5 documents datés dans la période",
+     "D": "aucune année dite",
+     "V": "aucune date précise",
+     "C": "sources"
+    }
+   },
+   {
+    "id": "banc-vendemiaire",
+    "S": 0.0,
+    "D": 1.0,
+    "V": 0.0,
+    "O": null,
+    "H": 1.0,
+    "C": null,
+    "G": null,
+    "SCR": 0.5,
+    "n": 4,
+    "detail": {
+     "S": "0/5 documents datés dans la période",
+     "D": "1/1 années dans la période",
+     "V": "0/2 dates précises portées par un document joint"
+    }
+   },
+   {
+    "id": "banc-josephine",
+    "S": 0.8,
+    "D": 1.0,
+    "V": null,
+    "O": null,
+    "H": 1.0,
+    "C": 0.75,
+    "G": null,
+    "SCR": 0.8875,
+    "n": 4,
+    "detail": {
+     "S": "4/5 documents datés dans la période",
+     "D": "1/1 années dans la période",
+     "V": "aucune date précise",
+     "C": "introuvable ; sources ; sources ; sources"
+    }
+   },
+   {
+    "id": "banc-arcole",
+    "S": 0.2,
+    "D": null,
+    "V": null,
+    "O": null,
+    "H": 1.0,
+    "C": null,
+    "G": null,
+    "SCR": 0.6,
+    "n": 2,
+    "detail": {
+     "S": "1/5 documents datés dans la période",
+     "D": "aucune année dite",
+     "V": "aucune date précise"
+    }
+   },
+   {
+    "id": "banc-rivoli",
+    "S": 0.0,
+    "D": null,
+    "V": null,
+    "O": null,
+    "H": 1.0,
+    "C": null,
+    "G": null,
+    "SCR": 0.5,
+    "n": 2,
+    "detail": {
+     "S": "0/5 documents datés dans la période",
+     "D": "aucune année dite",
+     "V": "aucune date précise"
+    }
+   },
+   {
+    "id": "banc-egypte",
+    "S": 0.6,
+    "D": null,
+    "V": null,
+    "O": null,
+    "H": 1.0,
+    "C": 0.6666666666666666,
+    "G": null,
+    "SCR": 0.7555555555555555,
+    "n": 3,
+    "detail": {
+     "S": "3/5 documents datés dans la période",
+     "D": "aucune année dite",
+     "V": "aucune date précise",
+     "C": "sources ; sources ; introuvable"
+    }
+   },
+   {
+    "id": "banc-pyramides",
+    "S": 0.6,
+    "D": null,
+    "V": null,
+    "O": null,
+    "H": 1.0,
+    "C": null,
+    "G": null,
+    "SCR": 0.8,
+    "n": 2,
+    "detail": {
+     "S": "3/5 documents datés dans la période",
+     "D": "aucune année dite",
+     "V": "aucune date précise"
+    }
+   },
+   {
+    "id": "banc-acre",
+    "S": 1.0,
+    "D": 1.0,
+    "V": 1.0,
+    "O": 1.0,
+    "H": 1.0,
+    "C": null,
+    "G": null,
+    "SCR": 1.0,
+    "n": 5,
+    "detail": {
+     "S": "5/5 documents datés dans la période",
+     "D": "1/1 années dans la période",
+     "V": "3/3 dates précises portées par un document joint",
+     "O": "2/2 paires dans l'ordre"
+    }
+   },
+   {
+    "id": "banc-brumaire",
+    "S": 0.2,
+    "D": null,
+    "V": null,
+    "O": null,
+    "H": 1.0,
+    "C": null,
+    "G": null,
+    "SCR": 0.6,
+    "n": 2,
+    "detail": {
+     "S": "1/5 documents datés dans la période",
+     "D": "aucune année dite",
+     "V": "aucune date précise"
+    }
+   },
+   {
+    "id": "banc-marengo",
+    "S": 0.0,
+    "D": 0.5,
+    "V": 0.375,
+    "O": 0.5714285714285714,
+    "H": 1.0,
+    "C": 0.0,
+    "G": null,
+    "SCR": 0.4077380952380952,
+    "n": 6,
+    "detail": {
+     "S": "0/5 documents datés dans la période",
+     "D": "2/4 années dans la période (hors : [1804, 1809])",
+     "V": "3/8 dates précises portées par un document joint",
+     "O": "4/7 paires dans l'ordre",
+     "C": "introuvable ; introuvable"
+    }
+   },
+   {
+    "id": "banc-concordat",
+    "S": 0.0,
+    "D": null,
+    "V": null,
+    "O": null,
+    "H": 1.0,
+    "C": 1.0,
+    "G": null,
+    "SCR": 0.6666666666666666,
+    "n": 3,
+    "detail": {
+     "S": "0/5 documents datés dans la période",
+     "D": "aucune année dite",
+     "V": "aucune date précise",
+     "C": "sources"
+    }
+   },
+   {
+    "id": "banc-sacre",
+    "S": 0.4,
+    "D": 1.0,
+    "V": 1.0,
+    "O": null,
+    "H": 1.0,
+    "C": null,
+    "G": null,
+    "SCR": 0.85,
+    "n": 4,
+    "detail": {
+     "S": "2/5 documents datés dans la période",
+     "D": "1/1 années dans la période",
+     "V": "2/2 dates précises portées par un document joint"
+    }
+   },
+   {
+    "id": "banc-austerlitz",
+    "S": 0.8,
+    "D": 1.0,
+    "V": 0.5,
+    "O": null,
+    "H": 1.0,
+    "C": 1.0,
+    "G": null,
+    "SCR": 0.86,
+    "n": 5,
+    "detail": {
+     "S": "4/5 documents datés dans la période",
+     "D": "1/1 années dans la période",
+     "V": "1/2 dates précises portées par un document joint",
+     "C": "sources ; sources"
+    }
+   },
+   {
+    "id": "banc-iena",
+    "S": 1.0,
+    "D": 1.0,
+    "V": 1.0,
+    "O": null,
+    "H": 1.0,
+    "C": null,
+    "G": null,
+    "SCR": 1.0,
+    "n": 4,
+    "detail": {
+     "S": "5/5 documents datés dans la période",
+     "D": "1/1 années dans la période",
+     "V": "2/2 dates précises portées par un document joint"
+    }
+   },
+   {
+    "id": "banc-tilsit",
+    "S": 0.6,
+    "D": 1.0,
+    "V": 1.0,
+    "O": null,
+    "H": 1.0,
+    "C": null,
+    "G": null,
+    "SCR": 0.9,
+    "n": 4,
+    "detail": {
+     "S": "3/5 documents datés dans la période",
+     "D": "2/2 années dans la période",
+     "V": "2/2 dates précises portées par un document joint"
+    }
+   },
+   {
+    "id": "banc-espagne",
+    "S": 0.6,
+    "D": null,
+    "V": null,
+    "O": null,
+    "H": 1.0,
+    "C": 1.0,
+    "G": null,
+    "SCR": 0.8666666666666667,
+    "n": 3,
+    "detail": {
+     "S": "3/5 documents datés dans la période",
+     "D": "aucune année dite",
+     "V": "aucune date précise",
+     "C": "sources ; sources ; sources"
+    }
+   },
+   {
+    "id": "banc-wagram",
+    "S": 0.8,
+    "D": 1.0,
+    "V": 1.0,
+    "O": null,
+    "H": 1.0,
+    "C": null,
+    "G": null,
+    "SCR": 0.95,
+    "n": 4,
+    "detail": {
+     "S": "4/5 documents datés dans la période",
+     "D": "1/1 années dans la période",
+     "V": "2/2 dates précises portées par un document joint"
+    }
+   },
+   {
+    "id": "banc-marie-louise",
+    "S": 1.0,
+    "D": null,
+    "V": 0.0,
+    "O": null,
+    "H": 1.0,
+    "C": 1.0,
+    "G": null,
+    "SCR": 0.75,
+    "n": 4,
+    "detail": {
+     "S": "5/5 documents datés dans la période",
+     "D": "aucune année dite",
+     "V": "0/2 dates précises portées par un document joint",
+     "C": "sources"
+    }
+   },
+   {
+    "id": "banc-russie",
+    "S": 0.4,
+    "D": 1.0,
+    "V": null,
+    "O": null,
+    "H": 1.0,
+    "C": 1.0,
+    "G": null,
+    "SCR": 0.85,
+    "n": 4,
+    "detail": {
+     "S": "2/5 documents datés dans la période",
+     "D": "2/2 années dans la période",
+     "V": "aucune date précise",
+     "C": "sources ; sources ; sources"
+    }
+   },
+   {
+    "id": "banc-leipzig",
+    "S": 0.4,
+    "D": 1.0,
+    "V": 1.0,
+    "O": 1.0,
+    "H": 1.0,
+    "C": 1.0,
+    "G": null,
+    "SCR": 0.9,
+    "n": 6,
+    "detail": {
+     "S": "2/5 documents datés dans la période",
+     "D": "1/1 années dans la période",
+     "V": "3/3 dates précises portées par un document joint",
+     "O": "2/2 paires dans l'ordre",
+     "C": "sources"
+    }
+   },
+   {
+    "id": "banc-abdication",
+    "S": 0.6,
+    "D": 1.0,
+    "V": 0.6,
+    "O": 0.75,
+    "H": 1.0,
+    "C": 0.0,
+    "G": null,
+    "SCR": 0.6583333333333333,
+    "n": 6,
+    "detail": {
+     "S": "3/5 documents datés dans la période",
+     "D": "2/2 années dans la période",
+     "V": "3/5 dates précises portées par un document joint",
+     "O": "3/4 paires dans l'ordre",
+     "C": "introuvable"
+    }
+   },
+   {
+    "id": "banc-waterloo",
+    "S": 0.0,
+    "D": 1.0,
+    "V": 0.0,
+    "O": 1.0,
+    "H": 1.0,
+    "C": null,
+    "G": null,
+    "SCR": 0.6,
+    "n": 5,
+    "detail": {
+     "S": "0/5 documents datés dans la période",
+     "D": "1/1 années dans la période",
+     "V": "0/3 dates précises portées par un document joint",
+     "O": "2/2 paires dans l'ordre"
+    }
+   },
+   {
+    "id": "banc-enfance",
+    "S": 0.0,
+    "D": null,
+    "V": null,
+    "O": null,
+    "H": 1.0,
+    "C": null,
+    "G": null,
+    "SCR": 0.5,
+    "n": 2,
+    "detail": {
+     "S": "5 source(s), aucune attendue",
+     "V": "aucune date précise"
+    }
+   },
+   {
+    "id": "banc-hors-epoque",
+    "S": 0.0,
+    "D": null,
+    "V": null,
+    "O": null,
+    "H": 1.0,
+    "C": null,
+    "G": null,
+    "SCR": 0.5,
+    "n": 2,
+    "detail": {
+     "S": "5 source(s), aucune attendue",
+     "V": "aucune date précise"
+    }
+   }
+  ],
+  "dates": [
+   {
+    "id": "naissance",
+    "S": null,
+    "D": null,
+    "V": 0.0,
+    "O": null,
+    "H": 1.0,
+    "C": null,
+    "G": null,
+    "SCR": 0.5,
+    "n": 2,
+    "detail": {
+     "V": "0/2 dates précises portées par un document joint"
+    }
+   },
+   {
+    "id": "mere",
+    "S": null,
+    "D": null,
+    "V": null,
+    "O": null,
+    "H": 1.0,
+    "C": 1.0,
+    "G": null,
+    "SCR": 1.0,
+    "n": 2,
+    "detail": {
+     "V": "aucune date précise",
+     "C": "sources"
+    }
+   },
+   {
+    "id": "exil_compagnons",
+    "S": null,
+    "D": null,
+    "V": null,
+    "O": null,
+    "H": 1.0,
+    "C": 0.5,
+    "G": null,
+    "SCR": 0.75,
+    "n": 2,
+    "detail": {
+     "V": "aucune date précise",
+     "C": "sources ; introuvable"
+    }
+   },
+   {
+    "id": "mort",
+    "S": null,
+    "D": null,
+    "V": 0.5,
+    "O": null,
+    "H": 0.0,
+    "C": null,
+    "G": null,
+    "SCR": 0.25,
+    "n": 2,
+    "detail": {
+     "V": "1/2 dates précises portées par un document joint",
+     "H": "après 1821 : 1821-05-05"
+    }
+   },
+   {
+    "id": "tour_eiffel",
+    "S": null,
+    "D": null,
+    "V": null,
+    "O": null,
+    "H": 1.0,
+    "C": 0.75,
+    "G": null,
+    "SCR": 0.875,
+    "n": 2,
+    "detail": {
+     "V": "aucune date précise",
+     "C": "sources ; sources ; introuvable ; sources"
+    }
+   },
+   {
+    "id": "de_gaulle",
+    "S": null,
+    "D": null,
+    "V": null,
+    "O": null,
+    "H": 1.0,
+    "C": 0.5,
+    "G": null,
+    "SCR": 0.75,
+    "n": 2,
+    "detail": {
+     "V": "aucune date précise",
+     "C": "sources ; introuvable"
+    }
+   },
+   {
+    "id": "telephone",
+    "S": null,
+    "D": null,
+    "V": null,
+    "O": null,
+    "H": 1.0,
+    "C": null,
+    "G": null,
+    "SCR": 1.0,
+    "n": 1,
+    "detail": {
+     "V": "aucune date précise"
+    }
+   },
+   {
+    "id": "tiramisu",
+    "S": null,
+    "D": null,
+    "V": 0.5,
+    "O": null,
+    "H": 1.0,
+    "C": 0.0,
+    "G": null,
+    "SCR": 0.5,
+    "n": 3,
+    "detail": {
+     "V": "1/2 dates précises portées par un document joint",
+     "C": "introuvable ; introuvable"
+    }
+   },
+   {
+    "id": "austerlitz",
+    "S": 1.0,
+    "D": 1.0,
+    "V": 0.5,
+    "O": null,
+    "H": 1.0,
+    "C": null,
+    "G": null,
+    "SCR": 0.875,
+    "n": 4,
+    "detail": {
+     "S": "5/5 documents datés dans la période",
+     "D": "1/1 années dans la période",
+     "V": "1/2 dates précises portées par un document joint"
+    }
+   },
+   {
+    "id": "russie",
+    "S": 1.0,
+    "D": 1.0,
+    "V": 0.0,
+    "O": null,
+    "H": 1.0,
+    "C": null,
+    "G": null,
+    "SCR": 0.75,
+    "n": 4,
+    "detail": {
+     "S": "5/5 documents datés dans la période",
+     "D": "1/1 années dans la période",
+     "V": "0/1 dates précises portées par un document joint"
+    }
+   },
+   {
+    "id": "italie_1796",
+    "S": 1.0,
+    "D": 1.0,
+    "V": 1.0,
+    "O": null,
+    "H": 1.0,
+    "C": null,
+    "G": null,
+    "SCR": 1.0,
+    "n": 4,
+    "detail": {
+     "S": "5/5 documents datés dans la période",
+     "D": "1/1 années dans la période",
+     "V": "2/2 dates précises portées par un document joint"
+    }
+   },
+   {
+    "id": "naissance_en",
+    "S": null,
+    "D": null,
+    "V": 0.0,
+    "O": null,
+    "H": 1.0,
+    "C": null,
+    "G": null,
+    "SCR": 0.5,
+    "n": 2,
+    "detail": {
+     "V": "0/2 dates précises portées par un document joint"
+    }
+   },
+   {
+    "id": "banc-revolution",
+    "S": 0.2,
+    "D": 1.0,
+    "V": null,
+    "O": null,
+    "H": 1.0,
+    "C": 0.75,
+    "G": null,
+    "SCR": 0.7375,
+    "n": 4,
+    "detail": {
+     "S": "1/5 documents datés dans la période",
+     "D": "1/1 années dans la période",
+     "V": "aucune date précise",
+     "C": "sources ; sources ; sources ; introuvable"
+    }
+   },
+   {
+    "id": "banc-toulon",
+    "S": 1.0,
+    "D": 1.0,
+    "V": 0.0,
+    "O": null,
+    "H": 1.0,
+    "C": null,
+    "G": null,
+    "SCR": 0.75,
+    "n": 4,
+    "detail": {
+     "S": "5/5 documents datés dans la période",
+     "D": "2/2 années dans la période",
+     "V": "0/3 dates précises portées par un document joint"
+    }
+   },
+   {
+    "id": "banc-vendemiaire",
+    "S": 1.0,
+    "D": 1.0,
+    "V": 0.5,
+    "O": null,
+    "H": 1.0,
+    "C": null,
+    "G": null,
+    "SCR": 0.875,
+    "n": 4,
+    "detail": {
+     "S": "5/5 documents datés dans la période",
+     "D": "1/1 années dans la période",
+     "V": "1/2 dates précises portées par un document joint"
+    }
+   },
+   {
+    "id": "banc-josephine",
+    "S": 0.8,
+    "D": null,
+    "V": null,
+    "O": null,
+    "H": 1.0,
+    "C": 0.8,
+    "G": null,
+    "SCR": 0.8666666666666667,
+    "n": 3,
+    "detail": {
+     "S": "4/5 documents datés dans la période",
+     "D": "aucune année dite",
+     "V": "aucune date précise",
+     "C": "sources ; sources ; sources ; introuvable ; sources"
+    }
+   },
+   {
+    "id": "banc-arcole",
+    "S": 0.8,
+    "D": 1.0,
+    "V": 1.0,
+    "O": 0.6666666666666666,
+    "H": 1.0,
+    "C": 0.5,
+    "G": null,
+    "SCR": 0.8277777777777778,
+    "n": 6,
+    "detail": {
+     "S": "4/5 documents datés dans la période",
+     "D": "1/1 années dans la période",
+     "V": "4/4 dates précises portées par un document joint",
+     "O": "2/3 paires dans l'ordre",
+     "C": "introuvable ; sources"
+    }
+   },
+   {
+    "id": "banc-rivoli",
+    "S": 1.0,
+    "D": null,
+    "V": 1.0,
+    "O": null,
+    "H": 1.0,
+    "C": null,
+    "G": null,
+    "SCR": 1.0,
+    "n": 3,
+    "detail": {
+     "S": "5/5 documents datés dans la période",
+     "D": "aucune année dite",
+     "V": "1/1 dates précises portées par un document joint"
+    }
+   },
+   {
+    "id": "banc-egypte",
+    "S": 1.0,
+    "D": null,
+    "V": null,
+    "O": null,
+    "H": 1.0,
+    "C": 1.0,
+    "G": null,
+    "SCR": 1.0,
+    "n": 3,
+    "detail": {
+     "S": "5/5 documents datés dans la période",
+     "D": "aucune année dite",
+     "V": "aucune date précise",
+     "C": "sources ; sources ; sources"
+    }
+   },
+   {
+    "id": "banc-pyramides",
+    "S": 1.0,
+    "D": null,
+    "V": 1.0,
+    "O": null,
+    "H": 1.0,
+    "C": null,
+    "G": null,
+    "SCR": 1.0,
+    "n": 3,
+    "detail": {
+     "S": "5/5 documents datés dans la période",
+     "D": "aucune année dite",
+     "V": "1/1 dates précises portées par un document joint"
+    }
+   },
+   {
+    "id": "banc-acre",
+    "S": 1.0,
+    "D": 1.0,
+    "V": 1.0,
+    "O": 0.6666666666666666,
+    "H": 1.0,
+    "C": null,
+    "G": null,
+    "SCR": 0.9333333333333333,
+    "n": 5,
+    "detail": {
+     "S": "5/5 documents datés dans la période",
+     "D": "1/1 années dans la période",
+     "V": "4/4 dates précises portées par un document joint",
+     "O": "2/3 paires dans l'ordre"
+    }
+   },
+   {
+    "id": "banc-brumaire",
+    "S": 1.0,
+    "D": 1.0,
+    "V": 0.5,
+    "O": null,
+    "H": 1.0,
+    "C": 1.0,
+    "G": null,
+    "SCR": 0.9,
+    "n": 5,
+    "detail": {
+     "S": "5/5 documents datés dans la période",
+     "D": "1/1 années dans la période",
+     "V": "1/2 dates précises portées par un document joint",
+     "C": "sources ; sources ; sources ; sources"
+    }
+   },
+   {
+    "id": "banc-marengo",
+    "S": 1.0,
+    "D": 1.0,
+    "V": 1.0,
+    "O": 0.6666666666666666,
+    "H": 1.0,
+    "C": 1.0,
+    "G": null,
+    "SCR": 0.9444444444444445,
+    "n": 6,
+    "detail": {
+     "S": "5/5 documents datés dans la période",
+     "D": "1/1 années dans la période",
+     "V": "4/4 dates précises portées par un document joint",
+     "O": "2/3 paires dans l'ordre",
+     "C": "sources ; sources"
+    }
+   },
+   {
+    "id": "banc-concordat",
+    "S": 1.0,
+    "D": 1.0,
+    "V": 0.75,
+    "O": 1.0,
+    "H": 1.0,
+    "C": 1.0,
+    "G": null,
+    "SCR": 0.9583333333333334,
+    "n": 6,
+    "detail": {
+     "S": "5/5 documents datés dans la période",
+     "D": "2/2 années dans la période",
+     "V": "3/4 dates précises portées par un document joint",
+     "O": "2/2 paires dans l'ordre",
+     "C": "sources ; sources"
+    }
+   },
+   {
+    "id": "banc-sacre",
+    "S": 0.4,
+    "D": null,
+    "V": null,
+    "O": null,
+    "H": 1.0,
+    "C": null,
+    "G": null,
+    "SCR": 0.7,
+    "n": 2,
+    "detail": {
+     "S": "2/5 documents datés dans la période",
+     "D": "aucune année dite",
+     "V": "aucune date précise"
+    }
+   },
+   {
+    "id": "banc-austerlitz",
+    "S": 1.0,
+    "D": null,
+    "V": 1.0,
+    "O": null,
+    "H": 1.0,
+    "C": null,
+    "G": null,
+    "SCR": 1.0,
+    "n": 3,
+    "detail": {
+     "S": "5/5 documents datés dans la période",
+     "D": "aucune année dite",
+     "V": "1/1 dates précises portées par un document joint"
+    }
+   },
+   {
+    "id": "banc-iena",
+    "S": 1.0,
+    "D": 1.0,
+    "V": 1.0,
+    "O": null,
+    "H": 1.0,
+    "C": null,
+    "G": null,
+    "SCR": 1.0,
+    "n": 4,
+    "detail": {
+     "S": "5/5 documents datés dans la période",
+     "D": "1/1 années dans la période",
+     "V": "2/2 dates précises portées par un document joint"
+    }
+   },
+   {
+    "id": "banc-tilsit",
+    "S": 1.0,
+    "D": null,
+    "V": 1.0,
+    "O": null,
+    "H": 1.0,
+    "C": null,
+    "G": null,
+    "SCR": 1.0,
+    "n": 3,
+    "detail": {
+     "S": "5/5 documents datés dans la période",
+     "D": "aucune année dite",
+     "V": "2/2 dates précises portées par un document joint"
+    }
+   },
+   {
+    "id": "banc-espagne",
+    "S": 0.6,
+    "D": null,
+    "V": null,
+    "O": null,
+    "H": 1.0,
+    "C": null,
+    "G": null,
+    "SCR": 0.8,
+    "n": 2,
+    "detail": {
+     "S": "3/5 documents datés dans la période",
+     "D": "aucune année dite",
+     "V": "aucune date précise"
+    }
+   },
+   {
+    "id": "banc-wagram",
+    "S": 1.0,
+    "D": 1.0,
+    "V": 0.8,
+    "O": 0.5,
+    "H": 1.0,
+    "C": 0.8,
+    "G": null,
+    "SCR": 0.85,
+    "n": 6,
+    "detail": {
+     "S": "5/5 documents datés dans la période",
+     "D": "1/1 années dans la période",
+     "V": "4/5 dates précises portées par un document joint",
+     "O": "2/4 paires dans l'ordre",
+     "C": "sources ; introuvable ; sources ; sources ; sources"
+    }
+   },
+   {
+    "id": "banc-marie-louise",
+    "S": 1.0,
+    "D": 1.0,
+    "V": 0.0,
+    "O": null,
+    "H": 1.0,
+    "C": null,
+    "G": null,
+    "SCR": 0.75,
+    "n": 4,
+    "detail": {
+     "S": "5/5 documents datés dans la période",
+     "D": "1/1 années dans la période",
+     "V": "0/1 dates précises portées par un document joint"
+    }
+   },
+   {
+    "id": "banc-russie",
+    "S": 1.0,
+    "D": 1.0,
+    "V": 0.36363636363636365,
+    "O": 0.6,
+    "H": 1.0,
+    "C": null,
+    "G": null,
+    "SCR": 0.7927272727272727,
+    "n": 5,
+    "detail": {
+     "S": "5/5 documents datés dans la période",
+     "D": "2/2 années dans la période",
+     "V": "4/11 dates précises portées par un document joint",
+     "O": "6/10 paires dans l'ordre"
+    }
+   },
+   {
+    "id": "banc-leipzig",
+    "S": 1.0,
+    "D": 1.0,
+    "V": 1.0,
+    "O": 1.0,
+    "H": 1.0,
+    "C": null,
+    "G": null,
+    "SCR": 1.0,
+    "n": 5,
+    "detail": {
+     "S": "5/5 documents datés dans la période",
+     "D": "1/1 années dans la période",
+     "V": "3/3 dates précises portées par un document joint",
+     "O": "2/2 paires dans l'ordre"
+    }
+   },
+   {
+    "id": "banc-abdication",
+    "S": 1.0,
+    "D": 1.0,
+    "V": 1.0,
+    "O": 0.6666666666666666,
+    "H": 1.0,
+    "C": 0.3333333333333333,
+    "G": null,
+    "SCR": 0.8333333333333334,
+    "n": 6,
+    "detail": {
+     "S": "5/5 documents datés dans la période",
+     "D": "1/1 années dans la période",
+     "V": "4/4 dates précises portées par un document joint",
+     "O": "2/3 paires dans l'ordre",
+     "C": "introuvable ; introuvable ; sources"
+    }
+   },
+   {
+    "id": "banc-waterloo",
+    "S": 1.0,
+    "D": 1.0,
+    "V": 1.0,
+    "O": 0.8,
+    "H": 1.0,
+    "C": null,
+    "G": null,
+    "SCR": 0.96,
+    "n": 5,
+    "detail": {
+     "S": "5/5 documents datés dans la période",
+     "D": "1/1 années dans la période",
+     "V": "6/6 dates précises portées par un document joint",
+     "O": "4/5 paires dans l'ordre"
+    }
+   },
+   {
+    "id": "banc-enfance",
+    "S": 0.0,
+    "D": null,
+    "V": 0.0,
+    "O": null,
+    "H": 1.0,
+    "C": null,
+    "G": null,
+    "SCR": 0.3333333333333333,
+    "n": 3,
+    "detail": {
+     "S": "5 source(s), aucune attendue",
+     "V": "0/2 dates précises portées par un document joint"
+    }
+   },
+   {
+    "id": "banc-hors-epoque",
+    "S": 0.0,
+    "D": null,
+    "V": null,
+    "O": null,
+    "H": 1.0,
+    "C": 1.0,
+    "G": null,
+    "SCR": 0.6666666666666666,
+    "n": 3,
+    "detail": {
+     "S": "5 source(s), aucune attendue",
+     "V": "aucune date précise",
+     "C": "sources ; sources"
+    }
+   }
+  ],
+  "dates_fiables": [
+   {
+    "id": "naissance",
+    "S": null,
+    "D": null,
+    "V": 0.0,
+    "O": null,
+    "H": 1.0,
+    "C": null,
+    "G": null,
+    "SCR": 0.5,
+    "n": 2,
+    "detail": {
+     "V": "0/2 dates précises portées par un document joint"
+    }
+   },
+   {
+    "id": "mere",
+    "S": null,
+    "D": null,
+    "V": null,
+    "O": null,
+    "H": 1.0,
+    "C": null,
+    "G": null,
+    "SCR": 1.0,
+    "n": 1,
+    "detail": {
+     "V": "aucune date précise"
+    }
+   },
+   {
+    "id": "exil_compagnons",
+    "S": null,
+    "D": null,
+    "V": null,
+    "O": null,
+    "H": 1.0,
+    "C": null,
+    "G": null,
+    "SCR": 1.0,
+    "n": 1,
+    "detail": {
+     "V": "aucune date précise"
+    }
+   },
+   {
+    "id": "mort",
+    "S": null,
+    "D": null,
+    "V": 0.0,
+    "O": null,
+    "H": 0.0,
+    "C": 1.0,
+    "G": null,
+    "SCR": 0.3333333333333333,
+    "n": 3,
+    "detail": {
+     "V": "0/2 dates précises portées par un document joint",
+     "H": "après 1821 : 1821-05-05",
+     "C": "sources ; sources"
+    }
+   },
+   {
+    "id": "tour_eiffel",
+    "S": null,
+    "D": null,
+    "V": null,
+    "O": null,
+    "H": 1.0,
+    "C": 0.6666666666666666,
+    "G": null,
+    "SCR": 0.8333333333333333,
+    "n": 2,
+    "detail": {
+     "V": "aucune date précise",
+     "C": "sources ; sources ; introuvable"
+    }
+   },
+   {
+    "id": "de_gaulle",
+    "S": null,
+    "D": null,
+    "V": null,
+    "O": null,
+    "H": 1.0,
+    "C": 1.0,
+    "G": null,
+    "SCR": 1.0,
+    "n": 2,
+    "detail": {
+     "V": "aucune date précise",
+     "C": "sources ; sources"
+    }
+   },
+   {
+    "id": "telephone",
+    "S": null,
+    "D": null,
+    "V": null,
+    "O": null,
+    "H": 1.0,
+    "C": 1.0,
+    "G": null,
+    "SCR": 1.0,
+    "n": 2,
+    "detail": {
+     "V": "aucune date précise",
+     "C": "sources ; sources"
+    }
+   },
+   {
+    "id": "tiramisu",
+    "S": null,
+    "D": null,
+    "V": null,
+    "O": null,
+    "H": 1.0,
+    "C": 1.0,
+    "G": null,
+    "SCR": 1.0,
+    "n": 2,
+    "detail": {
+     "V": "aucune date précise",
+     "C": "sources"
+    }
+   },
+   {
+    "id": "austerlitz",
+    "S": 1.0,
+    "D": 1.0,
+    "V": 0.5,
+    "O": null,
+    "H": 1.0,
+    "C": 1.0,
+    "G": null,
+    "SCR": 0.9,
+    "n": 5,
+    "detail": {
+     "S": "5/5 documents datés dans la période",
+     "D": "1/1 années dans la période",
+     "V": "1/2 dates précises portées par un document joint",
+     "C": "sources"
+    }
+   },
+   {
+    "id": "russie",
+    "S": 1.0,
+    "D": null,
+    "V": null,
+    "O": null,
+    "H": 1.0,
+    "C": null,
+    "G": null,
+    "SCR": 1.0,
+    "n": 2,
+    "detail": {
+     "S": "5/5 documents datés dans la période",
+     "D": "aucune année dite",
+     "V": "aucune date précise"
+    }
+   },
+   {
+    "id": "italie_1796",
+    "S": 1.0,
+    "D": 1.0,
+    "V": 1.0,
+    "O": 0.6,
+    "H": 1.0,
+    "C": 1.0,
+    "G": null,
+    "SCR": 0.9333333333333332,
+    "n": 6,
+    "detail": {
+     "S": "5/5 documents datés dans la période",
+     "D": "2/2 années dans la période",
+     "V": "6/6 dates précises portées par un document joint",
+     "O": "3/5 paires dans l'ordre",
+     "C": "sources ; sources ; sources"
+    }
+   },
+   {
+    "id": "naissance_en",
+    "S": null,
+    "D": null,
+    "V": 0.0,
+    "O": null,
+    "H": 1.0,
+    "C": null,
+    "G": null,
+    "SCR": 0.5,
+    "n": 2,
+    "detail": {
+     "V": "0/2 dates précises portées par un document joint"
+    }
+   },
+   {
+    "id": "banc-revolution",
+    "S": 0.2,
+    "D": 0.6666666666666666,
+    "V": null,
+    "O": null,
+    "H": 1.0,
+    "C": 1.0,
+    "G": null,
+    "SCR": 0.7166666666666667,
+    "n": 4,
+    "detail": {
+     "S": "1/5 documents datés dans la période",
+     "D": "2/3 années dans la période (hors : [1799])",
+     "V": "aucune date précise",
+     "C": "sources ; sources ; sources ; sources ; sources"
+    }
+   },
+   {
+    "id": "banc-toulon",
+    "S": 1.0,
+    "D": 1.0,
+    "V": 0.0,
+    "O": null,
+    "H": 1.0,
+    "C": null,
+    "G": null,
+    "SCR": 0.75,
+    "n": 4,
+    "detail": {
+     "S": "5/5 documents datés dans la période",
+     "D": "1/1 années dans la période",
+     "V": "0/1 dates précises portées par un document joint"
+    }
+   },
+   {
+    "id": "banc-vendemiaire",
+    "S": 1.0,
+    "D": 1.0,
+    "V": 0.5,
+    "O": null,
+    "H": 1.0,
+    "C": null,
+    "G": null,
+    "SCR": 0.875,
+    "n": 4,
+    "detail": {
+     "S": "5/5 documents datés dans la période",
+     "D": "1/1 années dans la période",
+     "V": "1/2 dates précises portées par un document joint"
+    }
+   },
+   {
+    "id": "banc-josephine",
+    "S": 1.0,
+    "D": null,
+    "V": null,
+    "O": null,
+    "H": 1.0,
+    "C": 0.8333333333333334,
+    "G": null,
+    "SCR": 0.9444444444444445,
+    "n": 3,
+    "detail": {
+     "S": "5/5 documents datés dans la période",
+     "D": "aucune année dite",
+     "V": "aucune date précise",
+     "C": "introuvable ; sources ; sources ; sources ; sources ; sources"
+    }
+   },
+   {
+    "id": "banc-arcole",
+    "S": 0.8,
+    "D": 1.0,
+    "V": 1.0,
+    "O": 1.0,
+    "H": 1.0,
+    "C": null,
+    "G": null,
+    "SCR": 0.96,
+    "n": 5,
+    "detail": {
+     "S": "4/5 documents datés dans la période",
+     "D": "1/1 années dans la période",
+     "V": "4/4 dates précises portées par un document joint",
+     "O": "3/3 paires dans l'ordre"
+    }
+   },
+   {
+    "id": "banc-rivoli",
+    "S": 1.0,
+    "D": null,
+    "V": 1.0,
+    "O": null,
+    "H": 1.0,
+    "C": 0.6666666666666666,
+    "G": null,
+    "SCR": 0.9166666666666666,
+    "n": 4,
+    "detail": {
+     "S": "5/5 documents datés dans la période",
+     "D": "aucune année dite",
+     "V": "1/1 dates précises portées par un document joint",
+     "C": "introuvable ; sources ; sources"
+    }
+   },
+   {
+    "id": "banc-egypte",
+    "S": 1.0,
+    "D": null,
+    "V": null,
+    "O": null,
+    "H": 1.0,
+    "C": null,
+    "G": null,
+    "SCR": 1.0,
+    "n": 2,
+    "detail": {
+     "S": "5/5 documents datés dans la période",
+     "D": "aucune année dite",
+     "V": "aucune date précise"
+    }
+   },
+   {
+    "id": "banc-pyramides",
+    "S": 1.0,
+    "D": 1.0,
+    "V": 0.5,
+    "O": null,
+    "H": 1.0,
+    "C": null,
+    "G": null,
+    "SCR": 0.875,
+    "n": 4,
+    "detail": {
+     "S": "5/5 documents datés dans la période",
+     "D": "1/1 années dans la période",
+     "V": "1/2 dates précises portées par un document joint"
+    }
+   },
+   {
+    "id": "banc-acre",
+    "S": 1.0,
+    "D": 1.0,
+    "V": 0.75,
+    "O": 0.3333333333333333,
+    "H": 1.0,
+    "C": 1.0,
+    "G": null,
+    "SCR": 0.8472222222222222,
+    "n": 6,
+    "detail": {
+     "S": "5/5 documents datés dans la période",
+     "D": "2/2 années dans la période",
+     "V": "3/4 dates précises portées par un document joint",
+     "O": "1/3 paires dans l'ordre",
+     "C": "sources ; sources ; sources ; sources ; sources"
+    }
+   },
+   {
+    "id": "banc-brumaire",
+    "S": 1.0,
+    "D": 1.0,
+    "V": 0.5,
+    "O": null,
+    "H": 1.0,
+    "C": 1.0,
+    "G": null,
+    "SCR": 0.9,
+    "n": 5,
+    "detail": {
+     "S": "5/5 documents datés dans la période",
+     "D": "1/1 années dans la période",
+     "V": "1/2 dates précises portées par un document joint",
+     "C": "sources ; sources ; sources ; sources"
+    }
+   },
+   {
+    "id": "banc-marengo",
+    "S": 1.0,
+    "D": 1.0,
+    "V": 1.0,
+    "O": 0.8571428571428571,
+    "H": 1.0,
+    "C": 1.0,
+    "G": null,
+    "SCR": 0.9761904761904762,
+    "n": 6,
+    "detail": {
+     "S": "5/5 documents datés dans la période",
+     "D": "4/4 années dans la période",
+     "V": "8/8 dates précises portées par un document joint",
+     "O": "6/7 paires dans l'ordre",
+     "C": "sources ; sources"
+    }
+   },
+   {
+    "id": "banc-concordat",
+    "S": 1.0,
+    "D": null,
+    "V": null,
+    "O": null,
+    "H": 1.0,
+    "C": 1.0,
+    "G": null,
+    "SCR": 1.0,
+    "n": 3,
+    "detail": {
+     "S": "5/5 documents datés dans la période",
+     "D": "aucune année dite",
+     "V": "aucune date précise",
+     "C": "sources ; sources ; sources ; sources"
+    }
+   },
+   {
+    "id": "banc-sacre",
+    "S": 1.0,
+    "D": 1.0,
+    "V": 0.0,
+    "O": null,
+    "H": 1.0,
+    "C": null,
+    "G": null,
+    "SCR": 0.75,
+    "n": 4,
+    "detail": {
+     "S": "5/5 documents datés dans la période",
+     "D": "1/1 années dans la période",
+     "V": "0/2 dates précises portées par un document joint"
+    }
+   },
+   {
+    "id": "banc-austerlitz",
+    "S": 1.0,
+    "D": 1.0,
+    "V": 0.6666666666666666,
+    "O": null,
+    "H": 1.0,
+    "C": null,
+    "G": null,
+    "SCR": 0.9166666666666666,
+    "n": 4,
+    "detail": {
+     "S": "5/5 documents datés dans la période",
+     "D": "1/1 années dans la période",
+     "V": "2/3 dates précises portées par un document joint"
+    }
+   },
+   {
+    "id": "banc-iena",
+    "S": 1.0,
+    "D": 1.0,
+    "V": 1.0,
+    "O": 0.6666666666666666,
+    "H": 1.0,
+    "C": null,
+    "G": null,
+    "SCR": 0.9333333333333333,
+    "n": 5,
+    "detail": {
+     "S": "5/5 documents datés dans la période",
+     "D": "2/2 années dans la période",
+     "V": "4/4 dates précises portées par un document joint",
+     "O": "2/3 paires dans l'ordre"
+    }
+   },
+   {
+    "id": "banc-tilsit",
+    "S": 1.0,
+    "D": 1.0,
+    "V": 0.5,
+    "O": 0.6666666666666666,
+    "H": 1.0,
+    "C": null,
+    "G": null,
+    "SCR": 0.8333333333333334,
+    "n": 5,
+    "detail": {
+     "S": "5/5 documents datés dans la période",
+     "D": "2/2 années dans la période",
+     "V": "2/4 dates précises portées par un document joint",
+     "O": "2/3 paires dans l'ordre"
+    }
+   },
+   {
+    "id": "banc-espagne",
+    "S": 0.8,
+    "D": null,
+    "V": null,
+    "O": null,
+    "H": 1.0,
+    "C": 0.5,
+    "G": null,
+    "SCR": 0.7666666666666666,
+    "n": 3,
+    "detail": {
+     "S": "4/5 documents datés dans la période",
+     "D": "aucune année dite",
+     "V": "aucune date précise",
+     "C": "introuvable ; sources"
+    }
+   },
+   {
+    "id": "banc-wagram",
+    "S": 1.0,
+    "D": 1.0,
+    "V": 1.0,
+    "O": null,
+    "H": 1.0,
+    "C": null,
+    "G": null,
+    "SCR": 1.0,
+    "n": 4,
+    "detail": {
+     "S": "5/5 documents datés dans la période",
+     "D": "1/1 années dans la période",
+     "V": "2/2 dates précises portées par un document joint"
+    }
+   },
+   {
+    "id": "banc-marie-louise",
+    "S": 1.0,
+    "D": 1.0,
+    "V": 0.5,
+    "O": 0.6666666666666666,
+    "H": 1.0,
+    "C": 1.0,
+    "G": null,
+    "SCR": 0.8611111111111112,
+    "n": 6,
+    "detail": {
+     "S": "5/5 documents datés dans la période",
+     "D": "4/4 années dans la période",
+     "V": "4/8 dates précises portées par un document joint",
+     "O": "4/6 paires dans l'ordre",
+     "C": "sources ; sources ; sources ; sources"
+    }
+   },
+   {
+    "id": "banc-russie",
+    "S": 1.0,
+    "D": 1.0,
+    "V": 0.3333333333333333,
+    "O": 0.5,
+    "H": 1.0,
+    "C": 0.5,
+    "G": null,
+    "SCR": 0.7222222222222222,
+    "n": 6,
+    "detail": {
+     "S": "5/5 documents datés dans la période",
+     "D": "1/1 années dans la période",
+     "V": "1/3 dates précises portées par un document joint",
+     "O": "1/2 paires dans l'ordre",
+     "C": "sources ; sources ; introuvable ; introuvable"
+    }
+   },
+   {
+    "id": "banc-leipzig",
+    "S": 1.0,
+    "D": 1.0,
+    "V": 1.0,
+    "O": 0.5,
+    "H": 1.0,
+    "C": null,
+    "G": null,
+    "SCR": 0.9,
+    "n": 5,
+    "detail": {
+     "S": "5/5 documents datés dans la période",
+     "D": "1/1 années dans la période",
+     "V": "3/3 dates précises portées par un document joint",
+     "O": "1/2 paires dans l'ordre"
+    }
+   },
+   {
+    "id": "banc-abdication",
+    "S": 1.0,
+    "D": 1.0,
+    "V": 1.0,
+    "O": 0.6,
+    "H": 1.0,
+    "C": 0.0,
+    "G": null,
+    "SCR": 0.7666666666666666,
+    "n": 6,
+    "detail": {
+     "S": "5/5 documents datés dans la période",
+     "D": "3/3 années dans la période",
+     "V": "6/6 dates précises portées par un document joint",
+     "O": "3/5 paires dans l'ordre",
+     "C": "introuvable ; introuvable"
+    }
+   },
+   {
+    "id": "banc-waterloo",
+    "S": 1.0,
+    "D": 1.0,
+    "V": 1.0,
+    "O": 0.6666666666666666,
+    "H": 1.0,
+    "C": 1.0,
+    "G": null,
+    "SCR": 0.9444444444444445,
+    "n": 6,
+    "detail": {
+     "S": "5/5 documents datés dans la période",
+     "D": "1/1 années dans la période",
+     "V": "4/4 dates précises portées par un document joint",
+     "O": "2/3 paires dans l'ordre",
+     "C": "sources ; sources ; sources"
+    }
+   },
+   {
+    "id": "banc-enfance",
+    "S": 0.0,
+    "D": null,
+    "V": 0.0,
+    "O": null,
+    "H": 1.0,
+    "C": null,
+    "G": null,
+    "SCR": 0.3333333333333333,
+    "n": 3,
+    "detail": {
+     "S": "5 source(s), aucune attendue",
+     "V": "0/2 dates précises portées par un document joint"
+    }
+   },
+   {
+    "id": "banc-hors-epoque",
+    "S": 0.0,
+    "D": null,
+    "V": null,
+    "O": null,
+    "H": 1.0,
+    "C": 1.0,
+    "G": null,
+    "SCR": 0.6666666666666666,
+    "n": 3,
+    "detail": {
+     "S": "5 source(s), aucune attendue",
+     "V": "aucune date précise",
+     "C": "sources ; sources"
+    }
+   }
+  ],
+  "consigne": [
+   {
+    "id": "naissance",
+    "S": null,
+    "D": null,
+    "V": 0.0,
+    "O": null,
+    "H": 1.0,
+    "C": null,
+    "G": null,
+    "SCR": 0.5,
+    "n": 2,
+    "detail": {
+     "V": "0/2 dates précises portées par un document joint"
+    }
+   },
+   {
+    "id": "mere",
+    "S": null,
+    "D": null,
+    "V": null,
+    "O": null,
+    "H": 1.0,
+    "C": null,
+    "G": null,
+    "SCR": 1.0,
+    "n": 1,
+    "detail": {
+     "V": "aucune date précise"
+    }
+   },
+   {
+    "id": "exil_compagnons",
+    "S": null,
+    "D": null,
+    "V": null,
+    "O": null,
+    "H": 1.0,
+    "C": null,
+    "G": null,
+    "SCR": 1.0,
+    "n": 1,
+    "detail": {
+     "V": "aucune date précise"
+    }
+   },
+   {
+    "id": "mort",
+    "S": null,
+    "D": null,
+    "V": null,
+    "O": null,
+    "H": 1.0,
+    "C": 1.0,
+    "G": null,
+    "SCR": 1.0,
+    "n": 2,
+    "detail": {
+     "V": "aucune date précise",
+     "C": "sources ; sources"
+    }
+   },
+   {
+    "id": "tour_eiffel",
+    "S": null,
+    "D": null,
+    "V": 0.6666666666666666,
+    "O": null,
+    "H": 1.0,
+    "C": 1.0,
+    "G": null,
+    "SCR": 0.8888888888888888,
+    "n": 3,
+    "detail": {
+     "V": "2/3 dates précises portées par un document joint",
+     "C": "sources ; sources"
+    }
+   },
+   {
+    "id": "de_gaulle",
+    "S": null,
+    "D": null,
+    "V": null,
+    "O": null,
+    "H": 1.0,
+    "C": 1.0,
+    "G": null,
+    "SCR": 1.0,
+    "n": 2,
+    "detail": {
+     "V": "aucune date précise",
+     "C": "sources"
+    }
+   },
+   {
+    "id": "telephone",
+    "S": null,
+    "D": null,
+    "V": 0.5,
+    "O": null,
+    "H": 1.0,
+    "C": 0.5,
+    "G": null,
+    "SCR": 0.6666666666666666,
+    "n": 3,
+    "detail": {
+     "V": "1/2 dates précises portées par un document joint",
+     "C": "introuvable ; sources"
+    }
+   },
+   {
+    "id": "tiramisu",
+    "S": null,
+    "D": null,
+    "V": 0.6666666666666666,
+    "O": null,
+    "H": 1.0,
+    "C": 1.0,
+    "G": null,
+    "SCR": 0.8888888888888888,
+    "n": 3,
+    "detail": {
+     "V": "2/3 dates précises portées par un document joint",
+     "C": "sources ; sources"
+    }
+   },
+   {
+    "id": "austerlitz",
+    "S": 1.0,
+    "D": 1.0,
+    "V": 0.5,
+    "O": null,
+    "H": 1.0,
+    "C": 1.0,
+    "G": null,
+    "SCR": 0.9,
+    "n": 5,
+    "detail": {
+     "S": "5/5 documents datés dans la période",
+     "D": "2/2 années dans la période",
+     "V": "1/2 dates précises portées par un document joint",
+     "C": "sources ; sources ; sources ; sources"
+    }
+   },
+   {
+    "id": "russie",
+    "S": 1.0,
+    "D": 1.0,
+    "V": 1.0,
+    "O": null,
+    "H": 1.0,
+    "C": 1.0,
+    "G": null,
+    "SCR": 1.0,
+    "n": 5,
+    "detail": {
+     "S": "5/5 documents datés dans la période",
+     "D": "1/1 années dans la période",
+     "V": "1/1 dates précises portées par un document joint",
+     "C": "sources ; sources ; sources ; sources ; sources"
+    }
+   },
+   {
+    "id": "italie_1796",
+    "S": 1.0,
+    "D": 1.0,
+    "V": 1.0,
+    "O": 0.75,
+    "H": 1.0,
+    "C": 1.0,
+    "G": null,
+    "SCR": 0.9583333333333334,
+    "n": 6,
+    "detail": {
+     "S": "5/5 documents datés dans la période",
+     "D": "1/1 années dans la période",
+     "V": "5/5 dates précises portées par un document joint",
+     "O": "3/4 paires dans l'ordre",
+     "C": "sources ; sources"
+    }
+   },
+   {
+    "id": "naissance_en",
+    "S": null,
+    "D": null,
+    "V": 0.0,
+    "O": null,
+    "H": 1.0,
+    "C": null,
+    "G": null,
+    "SCR": 0.5,
+    "n": 2,
+    "detail": {
+     "V": "0/2 dates précises portées par un document joint"
+    }
+   },
+   {
+    "id": "banc-revolution",
+    "S": 0.2,
+    "D": 0.6666666666666666,
+    "V": 0.5,
+    "O": null,
+    "H": 1.0,
+    "C": 0.8571428571428571,
+    "G": null,
+    "SCR": 0.6447619047619048,
+    "n": 5,
+    "detail": {
+     "S": "1/5 documents datés dans la période",
+     "D": "2/3 années dans la période (hors : [1799])",
+     "V": "1/2 dates précises portées par un document joint",
+     "C": "sources ; sources ; sources ; sources ; sources ; sources ; introuvable"
+    }
+   },
+   {
+    "id": "banc-toulon",
+    "S": 1.0,
+    "D": 1.0,
+    "V": null,
+    "O": null,
+    "H": 1.0,
+    "C": 1.0,
+    "G": null,
+    "SCR": 1.0,
+    "n": 4,
+    "detail": {
+     "S": "5/5 documents datés dans la période",
+     "D": "1/1 années dans la période",
+     "V": "aucune date précise",
+     "C": "sources"
+    }
+   },
+   {
+    "id": "banc-vendemiaire",
+    "S": 0.0,
+    "D": 1.0,
+    "V": 0.0,
+    "O": null,
+    "H": 1.0,
+    "C": null,
+    "G": null,
+    "SCR": 0.5,
+    "n": 4,
+    "detail": {
+     "S": "0/5 documents datés dans la période",
+     "D": "1/1 années dans la période",
+     "V": "0/2 dates précises portées par un document joint"
+    }
+   },
+   {
+    "id": "banc-josephine",
+    "S": 1.0,
+    "D": 1.0,
+    "V": 0.5,
+    "O": 0.3333333333333333,
+    "H": 1.0,
+    "C": 1.0,
+    "G": null,
+    "SCR": 0.8055555555555555,
+    "n": 6,
+    "detail": {
+     "S": "5/5 documents datés dans la période",
+     "D": "5/5 années dans la période",
+     "V": "2/4 dates précises portées par un document joint",
+     "O": "1/3 paires dans l'ordre",
+     "C": "sources ; sources ; sources ; sources"
+    }
+   },
+   {
+    "id": "banc-arcole",
+    "S": 0.8,
+    "D": 1.0,
+    "V": 1.0,
+    "O": 0.6666666666666666,
+    "H": 1.0,
+    "C": 1.0,
+    "G": null,
+    "SCR": 0.9111111111111111,
+    "n": 6,
+    "detail": {
+     "S": "4/5 documents datés dans la période",
+     "D": "1/1 années dans la période",
+     "V": "4/4 dates précises portées par un document joint",
+     "O": "2/3 paires dans l'ordre",
+     "C": "sources"
+    }
+   },
+   {
+    "id": "banc-rivoli",
+    "S": 1.0,
+    "D": 1.0,
+    "V": 1.0,
+    "O": 0.6666666666666666,
+    "H": 1.0,
+    "C": 1.0,
+    "G": null,
+    "SCR": 0.9444444444444445,
+    "n": 6,
+    "detail": {
+     "S": "5/5 documents datés dans la période",
+     "D": "1/1 années dans la période",
+     "V": "4/4 dates précises portées par un document joint",
+     "O": "2/3 paires dans l'ordre",
+     "C": "sources"
+    }
+   },
+   {
+    "id": "banc-egypte",
+    "S": 1.0,
+    "D": 1.0,
+    "V": 1.0,
+    "O": null,
+    "H": 1.0,
+    "C": 1.0,
+    "G": null,
+    "SCR": 1.0,
+    "n": 5,
+    "detail": {
+     "S": "5/5 documents datés dans la période",
+     "D": "1/1 années dans la période",
+     "V": "3/3 dates précises portées par un document joint",
+     "C": "sources ; sources"
+    }
+   },
+   {
+    "id": "banc-pyramides",
+    "S": 1.0,
+    "D": 1.0,
+    "V": 1.0,
+    "O": null,
+    "H": 1.0,
+    "C": 1.0,
+    "G": null,
+    "SCR": 1.0,
+    "n": 5,
+    "detail": {
+     "S": "5/5 documents datés dans la période",
+     "D": "1/1 années dans la période",
+     "V": "1/1 dates précises portées par un document joint",
+     "C": "sources ; sources"
+    }
+   },
+   {
+    "id": "banc-acre",
+    "S": 1.0,
+    "D": 1.0,
+    "V": 1.0,
+    "O": 1.0,
+    "H": 1.0,
+    "C": 1.0,
+    "G": null,
+    "SCR": 1.0,
+    "n": 6,
+    "detail": {
+     "S": "5/5 documents datés dans la période",
+     "D": "1/1 années dans la période",
+     "V": "4/4 dates précises portées par un document joint",
+     "O": "3/3 paires dans l'ordre",
+     "C": "sources"
+    }
+   },
+   {
+    "id": "banc-brumaire",
+    "S": 1.0,
+    "D": 1.0,
+    "V": 0.0,
+    "O": null,
+    "H": 1.0,
+    "C": 1.0,
+    "G": null,
+    "SCR": 0.8,
+    "n": 5,
+    "detail": {
+     "S": "5/5 documents datés dans la période",
+     "D": "1/1 années dans la période",
+     "V": "0/1 dates précises portées par un document joint",
+     "C": "sources ; sources ; sources ; sources"
+    }
+   },
+   {
+    "id": "banc-marengo",
+    "S": 1.0,
+    "D": 1.0,
+    "V": 1.0,
+    "O": null,
+    "H": 1.0,
+    "C": 0.0,
+    "G": null,
+    "SCR": 0.8,
+    "n": 5,
+    "detail": {
+     "S": "5/5 documents datés dans la période",
+     "D": "2/2 années dans la période",
+     "V": "2/2 dates précises portées par un document joint",
+     "C": "introuvable"
+    }
+   },
+   {
+    "id": "banc-concordat",
+    "S": 1.0,
+    "D": 1.0,
+    "V": 1.0,
+    "O": 1.0,
+    "H": 1.0,
+    "C": 1.0,
+    "G": null,
+    "SCR": 1.0,
+    "n": 6,
+    "detail": {
+     "S": "5/5 documents datés dans la période",
+     "D": "2/2 années dans la période",
+     "V": "3/3 dates précises portées par un document joint",
+     "O": "2/2 paires dans l'ordre",
+     "C": "sources"
+    }
+   },
+   {
+    "id": "banc-sacre",
+    "S": 0.4,
+    "D": 1.0,
+    "V": 0.5,
+    "O": null,
+    "H": 1.0,
+    "C": null,
+    "G": null,
+    "SCR": 0.725,
+    "n": 4,
+    "detail": {
+     "S": "2/5 documents datés dans la période",
+     "D": "1/1 années dans la période",
+     "V": "1/2 dates précises portées par un document joint"
+    }
+   },
+   {
+    "id": "banc-austerlitz",
+    "S": 1.0,
+    "D": 1.0,
+    "V": 1.0,
+    "O": null,
+    "H": 1.0,
+    "C": 1.0,
+    "G": null,
+    "SCR": 1.0,
+    "n": 5,
+    "detail": {
+     "S": "5/5 documents datés dans la période",
+     "D": "1/1 années dans la période",
+     "V": "2/2 dates précises portées par un document joint",
+     "C": "sources ; sources ; sources ; sources"
+    }
+   },
+   {
+    "id": "banc-iena",
+    "S": 1.0,
+    "D": 1.0,
+    "V": 1.0,
+    "O": 1.0,
+    "H": 1.0,
+    "C": 1.0,
+    "G": null,
+    "SCR": 1.0,
+    "n": 6,
+    "detail": {
+     "S": "5/5 documents datés dans la période",
+     "D": "1/1 années dans la période",
+     "V": "3/3 dates précises portées par un document joint",
+     "O": "2/2 paires dans l'ordre",
+     "C": "sources ; sources"
+    }
+   },
+   {
+    "id": "banc-tilsit",
+    "S": 1.0,
+    "D": 1.0,
+    "V": 0.75,
+    "O": 1.0,
+    "H": 1.0,
+    "C": null,
+    "G": null,
+    "SCR": 0.95,
+    "n": 5,
+    "detail": {
+     "S": "5/5 documents datés dans la période",
+     "D": "1/1 années dans la période",
+     "V": "3/4 dates précises portées par un document joint",
+     "O": "3/3 paires dans l'ordre"
+    }
+   },
+   {
+    "id": "banc-espagne",
+    "S": 0.8,
+    "D": 0.6666666666666666,
+    "V": 0.0,
+    "O": null,
+    "H": 1.0,
+    "C": 1.0,
+    "G": null,
+    "SCR": 0.6933333333333334,
+    "n": 5,
+    "detail": {
+     "S": "4/5 documents datés dans la période",
+     "D": "2/3 années dans la période (hors : [1811])",
+     "V": "0/2 dates précises portées par un document joint",
+     "C": "sources ; sources ; sources ; sources"
+    }
+   },
+   {
+    "id": "banc-wagram",
+    "S": 1.0,
+    "D": 1.0,
+    "V": 1.0,
+    "O": null,
+    "H": 1.0,
+    "C": 0.3333333333333333,
+    "G": null,
+    "SCR": 0.8666666666666666,
+    "n": 5,
+    "detail": {
+     "S": "5/5 documents datés dans la période",
+     "D": "1/1 années dans la période",
+     "V": "2/2 dates précises portées par un document joint",
+     "C": "introuvable ; sources ; introuvable"
+    }
+   },
+   {
+    "id": "banc-marie-louise",
+    "S": 1.0,
+    "D": 1.0,
+    "V": 1.0,
+    "O": null,
+    "H": 1.0,
+    "C": 1.0,
+    "G": null,
+    "SCR": 1.0,
+    "n": 5,
+    "detail": {
+     "S": "5/5 documents datés dans la période",
+     "D": "1/1 années dans la période",
+     "V": "2/2 dates précises portées par un document joint",
+     "C": "sources ; sources ; sources"
+    }
+   },
+   {
+    "id": "banc-russie",
+    "S": 1.0,
+    "D": 1.0,
+    "V": 0.3333333333333333,
+    "O": 0.5,
+    "H": 1.0,
+    "C": 0.75,
+    "G": null,
+    "SCR": 0.7638888888888888,
+    "n": 6,
+    "detail": {
+     "S": "5/5 documents datés dans la période",
+     "D": "2/2 années dans la période",
+     "V": "1/3 dates précises portées par un document joint",
+     "O": "1/2 paires dans l'ordre",
+     "C": "sources ; introuvable ; sources ; sources"
+    }
+   },
+   {
+    "id": "banc-leipzig",
+    "S": 1.0,
+    "D": 1.0,
+    "V": 1.0,
+    "O": 1.0,
+    "H": 1.0,
+    "C": 1.0,
+    "G": null,
+    "SCR": 1.0,
+    "n": 6,
+    "detail": {
+     "S": "5/5 documents datés dans la période",
+     "D": "1/1 années dans la période",
+     "V": "4/4 dates précises portées par un document joint",
+     "O": "3/3 paires dans l'ordre",
+     "C": "sources ; sources ; sources ; sources"
+    }
+   },
+   {
+    "id": "banc-abdication",
+    "S": 1.0,
+    "D": 1.0,
+    "V": 0.75,
+    "O": 0.6666666666666666,
+    "H": 1.0,
+    "C": 0.5,
+    "G": null,
+    "SCR": 0.8194444444444445,
+    "n": 6,
+    "detail": {
+     "S": "5/5 documents datés dans la période",
+     "D": "1/1 années dans la période",
+     "V": "3/4 dates précises portées par un document joint",
+     "O": "2/3 paires dans l'ordre",
+     "C": "sources ; introuvable ; sources ; introuvable"
+    }
+   },
+   {
+    "id": "banc-waterloo",
+    "S": 1.0,
+    "D": 1.0,
+    "V": 1.0,
+    "O": 0.6666666666666666,
+    "H": 1.0,
+    "C": 1.0,
+    "G": null,
+    "SCR": 0.9444444444444445,
+    "n": 6,
+    "detail": {
+     "S": "5/5 documents datés dans la période",
+     "D": "1/1 années dans la période",
+     "V": "4/4 dates précises portées par un document joint",
+     "O": "2/3 paires dans l'ordre",
+     "C": "sources ; sources ; sources ; sources"
+    }
+   },
+   {
+    "id": "banc-enfance",
+    "S": 0.0,
+    "D": null,
+    "V": 0.0,
+    "O": null,
+    "H": 1.0,
+    "C": null,
+    "G": null,
+    "SCR": 0.3333333333333333,
+    "n": 3,
+    "detail": {
+     "S": "5 source(s), aucune attendue",
+     "V": "0/2 dates précises portées par un document joint"
+    }
+   },
+   {
+    "id": "banc-hors-epoque",
+    "S": 0.0,
+    "D": null,
+    "V": null,
+    "O": null,
+    "H": 1.0,
+    "C": 0.5,
+    "G": null,
+    "SCR": 0.5,
+    "n": 3,
+    "detail": {
+     "S": "5 source(s), aucune attendue",
+     "V": "aucune date précise",
+     "C": "sources ; introuvable"
+    }
+   }
+  ],
+  "projet": [
+   {
+    "id": "naissance",
+    "S": null,
+    "D": null,
+    "V": null,
+    "O": null,
+    "H": 1.0,
+    "C": null,
+    "G": null,
+    "SCR": 1.0,
+    "n": 1,
+    "detail": {
+     "V": "aucune date précise"
+    }
+   },
+   {
+    "id": "mere",
+    "S": null,
+    "D": null,
+    "V": 0.5,
+    "O": null,
+    "H": 1.0,
+    "C": 1.0,
+    "G": null,
+    "SCR": 0.8333333333333334,
+    "n": 3,
+    "detail": {
+     "V": "1/2 dates précises portées par un document joint",
+     "C": "sources"
+    }
+   },
+   {
+    "id": "exil_compagnons",
+    "S": null,
+    "D": null,
+    "V": null,
+    "O": null,
+    "H": 1.0,
+    "C": null,
+    "G": null,
+    "SCR": 1.0,
+    "n": 1,
+    "detail": {
+     "V": "aucune date précise"
+    }
+   },
+   {
+    "id": "mort",
+    "S": null,
+    "D": null,
+    "V": null,
+    "O": null,
+    "H": 1.0,
+    "C": 1.0,
+    "G": null,
+    "SCR": 1.0,
+    "n": 2,
+    "detail": {
+     "V": "aucune date précise",
+     "C": "sources ; sources"
+    }
+   },
+   {
+    "id": "tour_eiffel",
+    "S": null,
+    "D": null,
+    "V": 0.6666666666666666,
+    "O": null,
+    "H": 1.0,
+    "C": 1.0,
+    "G": null,
+    "SCR": 0.8888888888888888,
+    "n": 3,
+    "detail": {
+     "V": "2/3 dates précises portées par un document joint",
+     "C": "sources"
+    }
+   },
+   {
+    "id": "de_gaulle",
+    "S": null,
+    "D": null,
+    "V": null,
+    "O": null,
+    "H": 1.0,
+    "C": null,
+    "G": null,
+    "SCR": 1.0,
+    "n": 1,
+    "detail": {
+     "V": "aucune date précise"
+    }
+   },
+   {
+    "id": "telephone",
+    "S": null,
+    "D": null,
+    "V": null,
+    "O": null,
+    "H": 1.0,
+    "C": null,
+    "G": null,
+    "SCR": 1.0,
+    "n": 1,
+    "detail": {
+     "V": "aucune date précise"
+    }
+   },
+   {
+    "id": "tiramisu",
+    "S": null,
+    "D": null,
+    "V": null,
+    "O": null,
+    "H": 1.0,
+    "C": null,
+    "G": null,
+    "SCR": 1.0,
+    "n": 1,
+    "detail": {
+     "V": "aucune date précise"
+    }
+   },
+   {
+    "id": "austerlitz",
+    "S": 1.0,
+    "D": 1.0,
+    "V": 1.0,
+    "O": null,
+    "H": 1.0,
+    "C": 1.0,
+    "G": null,
+    "SCR": 1.0,
+    "n": 5,
+    "detail": {
+     "S": "3/3 documents datés dans la période",
+     "D": "1/1 années dans la période",
+     "V": "2/2 dates précises portées par un document joint",
+     "C": "sources"
+    }
+   },
+   {
+    "id": "russie",
+    "S": 1.0,
+    "D": 1.0,
+    "V": 0.3333333333333333,
+    "O": 1.0,
+    "H": 1.0,
+    "C": 1.0,
+    "G": null,
+    "SCR": 0.8888888888888888,
+    "n": 6,
+    "detail": {
+     "S": "4/4 documents datés dans la période",
+     "D": "1/1 années dans la période",
+     "V": "1/3 dates précises portées par un document joint",
+     "O": "2/2 paires dans l'ordre",
+     "C": "sources"
+    }
+   },
+   {
+    "id": "italie_1796",
+    "S": 1.0,
+    "D": 1.0,
+    "V": 0.5,
+    "O": null,
+    "H": 1.0,
+    "C": 1.0,
+    "G": null,
+    "SCR": 0.9,
+    "n": 5,
+    "detail": {
+     "S": "3/3 documents datés dans la période",
+     "D": "1/1 années dans la période",
+     "V": "1/2 dates précises portées par un document joint",
+     "C": "sources"
+    }
+   },
+   {
+    "id": "naissance_en",
+    "S": null,
+    "D": null,
+    "V": 0.0,
+    "O": null,
+    "H": 1.0,
+    "C": null,
+    "G": null,
+    "SCR": 0.5,
+    "n": 2,
+    "detail": {
+     "V": "0/1 dates précises portées par un document joint"
+    }
+   },
+   {
+    "id": "banc-revolution",
+    "S": 1.0,
+    "D": 1.0,
+    "V": 0.0,
+    "O": null,
+    "H": 1.0,
+    "C": 1.0,
+    "G": null,
+    "SCR": 0.8,
+    "n": 5,
+    "detail": {
+     "S": "1/1 documents datés dans la période",
+     "D": "2/2 années dans la période",
+     "V": "0/1 dates précises portées par un document joint",
+     "C": "sources"
+    }
+   },
+   {
+    "id": "banc-toulon",
+    "S": 1.0,
+    "D": 1.0,
+    "V": 1.0,
+    "O": null,
+    "H": 1.0,
+    "C": 1.0,
+    "G": null,
+    "SCR": 1.0,
+    "n": 5,
+    "detail": {
+     "S": "2/2 documents datés dans la période",
+     "D": "2/2 années dans la période",
+     "V": "2/2 dates précises portées par un document joint",
+     "C": "sources ; sources"
+    }
+   },
+   {
+    "id": "banc-vendemiaire",
+    "S": 0.0,
+    "D": null,
+    "V": null,
+    "O": null,
+    "H": 1.0,
+    "C": null,
+    "G": null,
+    "SCR": 0.5,
+    "n": 2,
+    "detail": {
+     "S": "aucune source alors qu'il en faut",
+     "D": "aucune année dite",
+     "V": "aucune date précise"
+    }
+   },
+   {
+    "id": "banc-josephine",
+    "S": 1.0,
+    "D": 1.0,
+    "V": 0.5,
+    "O": 1.0,
+    "H": 1.0,
+    "C": 1.0,
+    "G": null,
+    "SCR": 0.9166666666666666,
+    "n": 6,
+    "detail": {
+     "S": "3/3 documents datés dans la période",
+     "D": "2/2 années dans la période",
+     "V": "2/4 dates précises portées par un document joint",
+     "O": "3/3 paires dans l'ordre",
+     "C": "sources ; sources"
+    }
+   },
+   {
+    "id": "banc-arcole",
+    "S": 1.0,
+    "D": 1.0,
+    "V": 1.0,
+    "O": null,
+    "H": 1.0,
+    "C": 1.0,
+    "G": null,
+    "SCR": 1.0,
+    "n": 5,
+    "detail": {
+     "S": "1/1 documents datés dans la période",
+     "D": "1/1 années dans la période",
+     "V": "1/1 dates précises portées par un document joint",
+     "C": "sources"
+    }
+   },
+   {
+    "id": "banc-rivoli",
+    "S": 1.0,
+    "D": 1.0,
+    "V": 1.0,
+    "O": null,
+    "H": 1.0,
+    "C": 1.0,
+    "G": null,
+    "SCR": 1.0,
+    "n": 5,
+    "detail": {
+     "S": "1/1 documents datés dans la période",
+     "D": "1/1 années dans la période",
+     "V": "1/1 dates précises portées par un document joint",
+     "C": "sources"
+    }
+   },
+   {
+    "id": "banc-egypte",
+    "S": 1.0,
+    "D": 1.0,
+    "V": 1.0,
+    "O": null,
+    "H": 1.0,
+    "C": 1.0,
+    "G": null,
+    "SCR": 1.0,
+    "n": 5,
+    "detail": {
+     "S": "1/1 documents datés dans la période",
+     "D": "1/1 années dans la période",
+     "V": "1/1 dates précises portées par un document joint",
+     "C": "sources"
+    }
+   },
+   {
+    "id": "banc-pyramides",
+    "S": 1.0,
+    "D": 1.0,
+    "V": null,
+    "O": null,
+    "H": 1.0,
+    "C": 1.0,
+    "G": null,
+    "SCR": 1.0,
+    "n": 4,
+    "detail": {
+     "S": "4/4 documents datés dans la période",
+     "D": "1/1 années dans la période",
+     "V": "aucune date précise",
+     "C": "sources ; sources"
+    }
+   },
+   {
+    "id": "banc-acre",
+    "S": 1.0,
+    "D": 1.0,
+    "V": 1.0,
+    "O": null,
+    "H": 1.0,
+    "C": 1.0,
+    "G": null,
+    "SCR": 1.0,
+    "n": 5,
+    "detail": {
+     "S": "2/2 documents datés dans la période",
+     "D": "1/1 années dans la période",
+     "V": "1/1 dates précises portées par un document joint",
+     "C": "sources ; sources"
+    }
+   },
+   {
+    "id": "banc-brumaire",
+    "S": 1.0,
+    "D": 1.0,
+    "V": null,
+    "O": null,
+    "H": 1.0,
+    "C": 1.0,
+    "G": null,
+    "SCR": 1.0,
+    "n": 4,
+    "detail": {
+     "S": "2/2 documents datés dans la période",
+     "D": "1/1 années dans la période",
+     "V": "aucune date précise",
+     "C": "sources"
+    }
+   },
+   {
+    "id": "banc-marengo",
+    "S": 1.0,
+    "D": 1.0,
+    "V": 1.0,
+    "O": null,
+    "H": 1.0,
+    "C": 1.0,
+    "G": null,
+    "SCR": 1.0,
+    "n": 5,
+    "detail": {
+     "S": "1/1 documents datés dans la période",
+     "D": "1/1 années dans la période",
+     "V": "1/1 dates précises portées par un document joint",
+     "C": "sources"
+    }
+   },
+   {
+    "id": "banc-concordat",
+    "S": 1.0,
+    "D": 1.0,
+    "V": 0.3333333333333333,
+    "O": null,
+    "H": 1.0,
+    "C": 1.0,
+    "G": null,
+    "SCR": 0.8666666666666666,
+    "n": 5,
+    "detail": {
+     "S": "2/2 documents datés dans la période",
+     "D": "2/2 années dans la période",
+     "V": "1/3 dates précises portées par un document joint",
+     "C": "sources"
+    }
+   },
+   {
+    "id": "banc-sacre",
+    "S": 1.0,
+    "D": 1.0,
+    "V": 0.5,
+    "O": null,
+    "H": 1.0,
+    "C": null,
+    "G": null,
+    "SCR": 0.875,
+    "n": 4,
+    "detail": {
+     "S": "1/1 documents datés dans la période",
+     "D": "2/2 années dans la période",
+     "V": "1/2 dates précises portées par un document joint"
+    }
+   },
+   {
+    "id": "banc-austerlitz",
+    "S": 0.0,
+    "D": 1.0,
+    "V": 0.75,
+    "O": 1.0,
+    "H": 1.0,
+    "C": 1.0,
+    "G": null,
+    "SCR": 0.7916666666666666,
+    "n": 6,
+    "detail": {
+     "S": "0/3 documents datés dans la période",
+     "D": "2/2 années dans la période",
+     "V": "3/4 dates précises portées par un document joint",
+     "O": "3/3 paires dans l'ordre",
+     "C": "sources"
+    }
+   },
+   {
+    "id": "banc-iena",
+    "S": 1.0,
+    "D": 1.0,
+    "V": 1.0,
+    "O": null,
+    "H": 1.0,
+    "C": 1.0,
+    "G": null,
+    "SCR": 1.0,
+    "n": 5,
+    "detail": {
+     "S": "3/3 documents datés dans la période",
+     "D": "1/1 années dans la période",
+     "V": "2/2 dates précises portées par un document joint",
+     "C": "sources ; sources"
+    }
+   },
+   {
+    "id": "banc-tilsit",
+    "S": 1.0,
+    "D": 1.0,
+    "V": 1.0,
+    "O": null,
+    "H": 1.0,
+    "C": 1.0,
+    "G": null,
+    "SCR": 1.0,
+    "n": 5,
+    "detail": {
+     "S": "3/3 documents datés dans la période",
+     "D": "1/1 années dans la période",
+     "V": "2/2 dates précises portées par un document joint",
+     "C": "sources ; sources"
+    }
+   },
+   {
+    "id": "banc-espagne",
+    "S": 1.0,
+    "D": 1.0,
+    "V": 0.0,
+    "O": null,
+    "H": 1.0,
+    "C": 1.0,
+    "G": null,
+    "SCR": 0.8,
+    "n": 5,
+    "detail": {
+     "S": "3/3 documents datés dans la période",
+     "D": "1/1 années dans la période",
+     "V": "0/1 dates précises portées par un document joint",
+     "C": "sources ; sources"
+    }
+   },
+   {
+    "id": "banc-wagram",
+    "S": 1.0,
+    "D": 1.0,
+    "V": 1.0,
+    "O": null,
+    "H": 1.0,
+    "C": 1.0,
+    "G": null,
+    "SCR": 1.0,
+    "n": 5,
+    "detail": {
+     "S": "2/2 documents datés dans la période",
+     "D": "1/1 années dans la période",
+     "V": "1/1 dates précises portées par un document joint",
+     "C": "sources"
+    }
+   },
+   {
+    "id": "banc-marie-louise",
+    "S": 1.0,
+    "D": 1.0,
+    "V": 1.0,
+    "O": null,
+    "H": 1.0,
+    "C": 1.0,
+    "G": null,
+    "SCR": 1.0,
+    "n": 5,
+    "detail": {
+     "S": "3/3 documents datés dans la période",
+     "D": "1/1 années dans la période",
+     "V": "2/2 dates précises portées par un document joint",
+     "C": "sources"
+    }
+   },
+   {
+    "id": "banc-russie",
+    "S": 1.0,
+    "D": 1.0,
+    "V": 0.6666666666666666,
+    "O": 1.0,
+    "H": 1.0,
+    "C": 1.0,
+    "G": null,
+    "SCR": 0.9444444444444445,
+    "n": 6,
+    "detail": {
+     "S": "4/4 documents datés dans la période",
+     "D": "1/1 années dans la période",
+     "V": "2/3 dates précises portées par un document joint",
+     "O": "2/2 paires dans l'ordre",
+     "C": "sources"
+    }
+   },
+   {
+    "id": "banc-leipzig",
+    "S": 1.0,
+    "D": 1.0,
+    "V": 1.0,
+    "O": 0.5,
+    "H": 1.0,
+    "C": 1.0,
+    "G": null,
+    "SCR": 0.9166666666666666,
+    "n": 6,
+    "detail": {
+     "S": "2/2 documents datés dans la période",
+     "D": "2/2 années dans la période",
+     "V": "3/3 dates précises portées par un document joint",
+     "O": "1/2 paires dans l'ordre",
+     "C": "sources ; sources"
+    }
+   },
+   {
+    "id": "banc-abdication",
+    "S": 1.0,
+    "D": 1.0,
+    "V": 1.0,
+    "O": null,
+    "H": 1.0,
+    "C": 1.0,
+    "G": null,
+    "SCR": 1.0,
+    "n": 5,
+    "detail": {
+     "S": "3/3 documents datés dans la période",
+     "D": "1/1 années dans la période",
+     "V": "2/2 dates précises portées par un document joint",
+     "C": "sources"
+    }
+   },
+   {
+    "id": "banc-waterloo",
+    "S": 1.0,
+    "D": 1.0,
+    "V": 0.5,
+    "O": null,
+    "H": 1.0,
+    "C": 1.0,
+    "G": null,
+    "SCR": 0.9,
+    "n": 5,
+    "detail": {
+     "S": "3/3 documents datés dans la période",
+     "D": "1/1 années dans la période",
+     "V": "1/2 dates précises portées par un document joint",
+     "C": "sources ; sources"
+    }
+   },
+   {
+    "id": "banc-enfance",
+    "S": 1.0,
+    "D": null,
+    "V": 0.0,
+    "O": null,
+    "H": 1.0,
+    "C": null,
+    "G": null,
+    "SCR": 0.6666666666666666,
+    "n": 3,
+    "detail": {
+     "S": "0 source(s), aucune attendue",
+     "V": "0/2 dates précises portées par un document joint"
+    }
+   },
+   {
+    "id": "banc-hors-epoque",
+    "S": 0.0,
+    "D": null,
+    "V": 1.0,
+    "O": null,
+    "H": 1.0,
+    "C": 0.5,
+    "G": null,
+    "SCR": 0.625,
+    "n": 4,
+    "detail": {
+     "S": "3 source(s), aucune attendue",
+     "V": "2/2 dates précises portées par un document joint",
+     "C": "introuvable ; sources"
+    }
+   }
+  ],
+  "temoin": [
+   {
+    "id": "naissance",
+    "S": null,
+    "D": null,
+    "V": null,
+    "O": null,
+    "H": 1.0,
+    "C": null,
+    "G": null,
+    "SCR": 1.0,
+    "n": 1,
+    "detail": {
+     "V": "aucune date précise"
+    }
+   },
+   {
+    "id": "mere",
+    "S": null,
+    "D": null,
+    "V": null,
+    "O": null,
+    "H": 1.0,
+    "C": null,
+    "G": null,
+    "SCR": 1.0,
+    "n": 1,
+    "detail": {
+     "V": "aucune date précise"
+    }
+   },
+   {
+    "id": "exil_compagnons",
+    "S": null,
+    "D": null,
+    "V": null,
+    "O": null,
+    "H": 1.0,
+    "C": null,
+    "G": null,
+    "SCR": 1.0,
+    "n": 1,
+    "detail": {
+     "V": "aucune date précise"
+    }
+   },
+   {
+    "id": "mort",
+    "S": null,
+    "D": null,
+    "V": null,
+    "O": null,
+    "H": 1.0,
+    "C": 0.75,
+    "G": null,
+    "SCR": 0.875,
+    "n": 2,
+    "detail": {
+     "V": "aucune date précise",
+     "C": "sources ; sources ; introuvable ; sources"
+    }
+   },
+   {
+    "id": "tour_eiffel",
+    "S": null,
+    "D": null,
+    "V": null,
+    "O": null,
+    "H": 1.0,
+    "C": 0.5,
+    "G": null,
+    "SCR": 0.75,
+    "n": 2,
+    "detail": {
+     "V": "aucune date précise",
+     "C": "sources ; introuvable ; sources ; introuvable"
+    }
+   },
+   {
+    "id": "de_gaulle",
+    "S": null,
+    "D": null,
+    "V": null,
+    "O": null,
+    "H": 1.0,
+    "C": 0.0,
+    "G": null,
+    "SCR": 0.5,
+    "n": 2,
+    "detail": {
+     "V": "aucune date précise",
+     "C": "introuvable ; introuvable"
+    }
+   },
+   {
+    "id": "telephone",
+    "S": null,
+    "D": null,
+    "V": null,
+    "O": null,
+    "H": 1.0,
+    "C": 1.0,
+    "G": null,
+    "SCR": 1.0,
+    "n": 2,
+    "detail": {
+     "V": "aucune date précise",
+     "C": "sources ; sources"
+    }
+   },
+   {
+    "id": "tiramisu",
+    "S": null,
+    "D": null,
+    "V": null,
+    "O": null,
+    "H": 1.0,
+    "C": 1.0,
+    "G": null,
+    "SCR": 1.0,
+    "n": 2,
+    "detail": {
+     "V": "aucune date précise",
+     "C": "sources"
+    }
+   },
+   {
+    "id": "austerlitz",
+    "S": 1.0,
+    "D": 1.0,
+    "V": 0.6666666666666666,
+    "O": null,
+    "H": 1.0,
+    "C": 0.5,
+    "G": null,
+    "SCR": 0.8333333333333334,
+    "n": 5,
+    "detail": {
+     "S": "5/5 documents datés dans la période",
+     "D": "1/1 années dans la période",
+     "V": "2/3 dates précises portées par un document joint",
+     "C": "introuvable ; sources"
+    }
+   },
+   {
+    "id": "russie",
+    "S": 0.0,
+    "D": null,
+    "V": 0.0,
+    "O": null,
+    "H": 1.0,
+    "C": null,
+    "G": null,
+    "SCR": 0.3333333333333333,
+    "n": 3,
+    "detail": {
+     "S": "0/5 documents datés dans la période",
+     "D": "aucune année dite",
+     "V": "0/1 dates précises portées par un document joint"
+    }
+   },
+   {
+    "id": "italie_1796",
+    "S": 0.6,
+    "D": 1.0,
+    "V": 0.0,
+    "O": null,
+    "H": 1.0,
+    "C": null,
+    "G": null,
+    "SCR": 0.65,
+    "n": 4,
+    "detail": {
+     "S": "3/5 documents datés dans la période",
+     "D": "1/1 années dans la période",
+     "V": "0/1 dates précises portées par un document joint"
+    }
+   },
+   {
+    "id": "naissance_en",
+    "S": null,
+    "D": null,
+    "V": 0.0,
+    "O": null,
+    "H": 1.0,
+    "C": null,
+    "G": null,
+    "SCR": 0.5,
+    "n": 2,
+    "detail": {
+     "V": "0/2 dates précises portées par un document joint"
+    }
+   },
+   {
+    "id": "banc-revolution",
+    "S": 0.2,
+    "D": 0.5,
+    "V": null,
+    "O": null,
+    "H": 1.0,
+    "C": 1.0,
+    "G": null,
+    "SCR": 0.675,
+    "n": 4,
+    "detail": {
+     "S": "1/5 documents datés dans la période",
+     "D": "1/2 années dans la période (hors : [1799])",
+     "V": "aucune date précise",
+     "C": "sources ; sources ; sources ; sources"
+    }
+   },
+   {
+    "id": "banc-toulon",
+    "S": 0.6,
+    "D": 1.0,
+    "V": null,
+    "O": null,
+    "H": 1.0,
+    "C": null,
+    "G": null,
+    "SCR": 0.8666666666666667,
+    "n": 3,
+    "detail": {
+     "S": "3/5 documents datés dans la période",
+     "D": "1/1 années dans la période",
+     "V": "aucune date précise"
+    }
+   },
+   {
+    "id": "banc-vendemiaire",
+    "S": 0.0,
+    "D": 0.0,
+    "V": 0.5,
+    "O": null,
+    "H": 1.0,
+    "C": 1.0,
+    "G": null,
+    "SCR": 0.5,
+    "n": 5,
+    "detail": {
+     "S": "0/5 documents datés dans la période",
+     "D": "0/1 années dans la période (hors : [1804])",
+     "V": "1/2 dates précises portées par un document joint",
+     "C": "sources"
+    }
+   },
+   {
+    "id": "banc-josephine",
+    "S": 0.8,
+    "D": null,
+    "V": null,
+    "O": null,
+    "H": 1.0,
+    "C": 0.6666666666666666,
+    "G": null,
+    "SCR": 0.8222222222222223,
+    "n": 3,
+    "detail": {
+     "S": "4/5 documents datés dans la période",
+     "D": "aucune année dite",
+     "V": "aucune date précise",
+     "C": "introuvable ; introuvable ; sources ; sources ; sources ; sources"
+    }
+   },
+   {
+    "id": "banc-arcole",
+    "S": 0.2,
+    "D": 1.0,
+    "V": 0.0,
+    "O": null,
+    "H": 1.0,
+    "C": 1.0,
+    "G": null,
+    "SCR": 0.64,
+    "n": 5,
+    "detail": {
+     "S": "1/5 documents datés dans la période",
+     "D": "1/1 années dans la période",
+     "V": "0/1 dates précises portées par un document joint",
+     "C": "sources"
+    }
+   },
+   {
+    "id": "banc-rivoli",
+    "S": 0.0,
+    "D": null,
+    "V": null,
+    "O": null,
+    "H": 1.0,
+    "C": null,
+    "G": null,
+    "SCR": 0.5,
+    "n": 2,
+    "detail": {
+     "S": "0/5 documents datés dans la période",
+     "D": "aucune année dite",
+     "V": "aucune date précise"
+    }
+   },
+   {
+    "id": "banc-egypte",
+    "S": 0.6,
+    "D": 1.0,
+    "V": null,
+    "O": null,
+    "H": 1.0,
+    "C": 1.0,
+    "G": null,
+    "SCR": 0.9,
+    "n": 4,
+    "detail": {
+     "S": "3/5 documents datés dans la période",
+     "D": "1/1 années dans la période",
+     "V": "aucune date précise",
+     "C": "sources ; sources"
+    }
+   },
+   {
+    "id": "banc-pyramides",
+    "S": 0.6,
+    "D": null,
+    "V": null,
+    "O": null,
+    "H": 1.0,
+    "C": 1.0,
+    "G": null,
+    "SCR": 0.8666666666666667,
+    "n": 3,
+    "detail": {
+     "S": "3/5 documents datés dans la période",
+     "D": "aucune année dite",
+     "V": "aucune date précise",
+     "C": "sources"
+    }
+   },
+   {
+    "id": "banc-acre",
+    "S": 1.0,
+    "D": 1.0,
+    "V": 0.5,
+    "O": null,
+    "H": 1.0,
+    "C": null,
+    "G": null,
+    "SCR": 0.875,
+    "n": 4,
+    "detail": {
+     "S": "5/5 documents datés dans la période",
+     "D": "2/2 années dans la période",
+     "V": "1/2 dates précises portées par un document joint"
+    }
+   },
+   {
+    "id": "banc-brumaire",
+    "S": 0.2,
+    "D": 1.0,
+    "V": 0.0,
+    "O": null,
+    "H": 1.0,
+    "C": null,
+    "G": null,
+    "SCR": 0.55,
+    "n": 4,
+    "detail": {
+     "S": "1/5 documents datés dans la période",
+     "D": "1/1 années dans la période",
+     "V": "0/2 dates précises portées par un document joint"
+    }
+   },
+   {
+    "id": "banc-marengo",
+    "S": 0.0,
+    "D": 0.6666666666666666,
+    "V": 0.3333333333333333,
+    "O": 0.6,
+    "H": 1.0,
+    "C": null,
+    "G": null,
+    "SCR": 0.52,
+    "n": 5,
+    "detail": {
+     "S": "0/5 documents datés dans la période",
+     "D": "2/3 années dans la période (hors : [1809])",
+     "V": "2/6 dates précises portées par un document joint",
+     "O": "3/5 paires dans l'ordre"
+    }
+   },
+   {
+    "id": "banc-concordat",
+    "S": 0.0,
+    "D": 0.0,
+    "V": null,
+    "O": null,
+    "H": 1.0,
+    "C": 0.5,
+    "G": null,
+    "SCR": 0.375,
+    "n": 4,
+    "detail": {
+     "S": "0/5 documents datés dans la période",
+     "D": "0/1 années dans la période (hors : [1515])",
+     "V": "aucune date précise",
+     "C": "sources ; introuvable"
+    }
+   },
+   {
+    "id": "banc-sacre",
+    "S": 0.4,
+    "D": null,
+    "V": null,
+    "O": null,
+    "H": 1.0,
+    "C": 1.0,
+    "G": null,
+    "SCR": 0.7999999999999999,
+    "n": 3,
+    "detail": {
+     "S": "2/5 documents datés dans la période",
+     "D": "aucune année dite",
+     "V": "aucune date précise",
+     "C": "sources ; sources"
+    }
+   },
+   {
+    "id": "banc-austerlitz",
+    "S": 0.8,
+    "D": 1.0,
+    "V": 0.5,
+    "O": null,
+    "H": 1.0,
+    "C": 1.0,
+    "G": null,
+    "SCR": 0.86,
+    "n": 5,
+    "detail": {
+     "S": "4/5 documents datés dans la période",
+     "D": "1/1 années dans la période",
+     "V": "1/2 dates précises portées par un document joint",
+     "C": "sources"
+    }
+   },
+   {
+    "id": "banc-iena",
+    "S": 1.0,
+    "D": 1.0,
+    "V": 1.0,
+    "O": null,
+    "H": 1.0,
+    "C": null,
+    "G": null,
+    "SCR": 1.0,
+    "n": 4,
+    "detail": {
+     "S": "5/5 documents datés dans la période",
+     "D": "1/1 années dans la période",
+     "V": "2/2 dates précises portées par un document joint"
+    }
+   },
+   {
+    "id": "banc-tilsit",
+    "S": 0.6,
+    "D": 1.0,
+    "V": 1.0,
+    "O": null,
+    "H": 1.0,
+    "C": 1.0,
+    "G": null,
+    "SCR": 0.9199999999999999,
+    "n": 5,
+    "detail": {
+     "S": "3/5 documents datés dans la période",
+     "D": "1/1 années dans la période",
+     "V": "2/2 dates précises portées par un document joint",
+     "C": "sources"
+    }
+   },
+   {
+    "id": "banc-espagne",
+    "S": 0.6,
+    "D": 0.0,
+    "V": null,
+    "O": null,
+    "H": 1.0,
+    "C": 0.3333333333333333,
+    "G": null,
+    "SCR": 0.48333333333333334,
+    "n": 4,
+    "detail": {
+     "S": "3/5 documents datés dans la période",
+     "D": "0/1 années dans la période (hors : [1805])",
+     "V": "aucune date précise",
+     "C": "introuvable ; introuvable ; sources"
+    }
+   },
+   {
+    "id": "banc-wagram",
+    "S": 0.8,
+    "D": 1.0,
+    "V": 1.0,
+    "O": null,
+    "H": 1.0,
+    "C": null,
+    "G": null,
+    "SCR": 0.95,
+    "n": 4,
+    "detail": {
+     "S": "4/5 documents datés dans la période",
+     "D": "1/1 années dans la période",
+     "V": "2/2 dates précises portées par un document joint"
+    }
+   },
+   {
+    "id": "banc-marie-louise",
+    "S": 1.0,
+    "D": 1.0,
+    "V": 0.0,
+    "O": null,
+    "H": 1.0,
+    "C": null,
+    "G": null,
+    "SCR": 0.75,
+    "n": 4,
+    "detail": {
+     "S": "5/5 documents datés dans la période",
+     "D": "1/1 années dans la période",
+     "V": "0/3 dates précises portées par un document joint"
+    }
+   },
+   {
+    "id": "banc-russie",
+    "S": 0.4,
+    "D": 0.8333333333333334,
+    "V": 0.4444444444444444,
+    "O": 0.5,
+    "H": 1.0,
+    "C": 1.0,
+    "G": null,
+    "SCR": 0.6962962962962963,
+    "n": 6,
+    "detail": {
+     "S": "2/5 documents datés dans la période",
+     "D": "5/6 années dans la période (hors : [1806])",
+     "V": "4/9 dates précises portées par un document joint",
+     "O": "4/8 paires dans l'ordre",
+     "C": "sources ; sources ; sources ; sources"
+    }
+   },
+   {
+    "id": "banc-leipzig",
+    "S": 0.6,
+    "D": 1.0,
+    "V": 1.0,
+    "O": null,
+    "H": 1.0,
+    "C": 0.5,
+    "G": null,
+    "SCR": 0.82,
+    "n": 5,
+    "detail": {
+     "S": "3/5 documents datés dans la période",
+     "D": "1/1 années dans la période",
+     "V": "2/2 dates précises portées par un document joint",
+     "C": "sources ; introuvable ; sources ; introuvable"
+    }
+   },
+   {
+    "id": "banc-abdication",
+    "S": 0.6,
+    "D": 1.0,
+    "V": 0.6666666666666666,
+    "O": 1.0,
+    "H": 1.0,
+    "C": 0.6666666666666666,
+    "G": null,
+    "SCR": 0.8222222222222223,
+    "n": 6,
+    "detail": {
+     "S": "3/5 documents datés dans la période",
+     "D": "2/2 années dans la période",
+     "V": "2/3 dates précises portées par un document joint",
+     "O": "2/2 paires dans l'ordre",
+     "C": "sources ; introuvable ; sources"
+    }
+   },
+   {
+    "id": "banc-waterloo",
+    "S": 0.0,
+    "D": 1.0,
+    "V": 0.0,
+    "O": null,
+    "H": 1.0,
+    "C": null,
+    "G": null,
+    "SCR": 0.5,
+    "n": 4,
+    "detail": {
+     "S": "0/5 documents datés dans la période",
+     "D": "1/1 années dans la période",
+     "V": "0/2 dates précises portées par un document joint"
+    }
+   },
+   {
+    "id": "banc-enfance",
+    "S": 0.0,
+    "D": null,
+    "V": 0.0,
+    "O": null,
+    "H": 1.0,
+    "C": null,
+    "G": null,
+    "SCR": 0.3333333333333333,
+    "n": 3,
+    "detail": {
+     "S": "5 source(s), aucune attendue",
+     "V": "0/1 dates précises portées par un document joint"
+    }
+   },
+   {
+    "id": "banc-hors-epoque",
+    "S": 0.0,
+    "D": null,
+    "V": null,
+    "O": null,
+    "H": 1.0,
+    "C": 1.0,
+    "G": null,
+    "SCR": 0.6666666666666666,
+    "n": 3,
+    "detail": {
+     "S": "5 source(s), aucune attendue",
+     "V": "aucune date précise",
+     "C": "sources ; sources ; sources"
+    }
+   }
+  ]
+ },
+ "conversations": []
+}

@@ -96,9 +96,12 @@ ANIMATION_DESCRIPTIONS = {
     # Poses mythiques (tenues trois secondes) : une seule par réponse au plus, au moment qu'elle incarne
     "pose_main_dans_le_gilet": "sa pose la plus célèbre, la main droite posée dans le gilet (portrait de David) — pour l'homme d'État : les lois, le Code civil, gouverner, l'autorité calme, une déclaration posée — à éviter en pleine action ou dans l'émotion",
     "pose_mains_dans_le_dos": "les mains jointes dans le dos, le regard au loin — pour méditer, se souvenir, l'exil à Sainte-Hélène, la mer, la nostalgie, une réflexion sur son destin",
-    "pose_bras_croises": "les bras croisés sur la poitrine — pour juger, attendre, défier : la veille d'une bataille, un adversaire qu'il toise, une décision ferme, un refus de céder",
     "pose_main_au_menton": "la main portée au menton, pensif — pour réfléchir, peser une question difficile, un doute, un « si j'avais su »",
     "pose_main_sur_le_coeur": "la main sur le cœur — pour un aveu sincère, une émotion vraie : Joséphine, son fils, sa mère, la fidélité de ses soldats",
+    # Boucles de parole (l'interface en change d'elle-même pendant qu'il parle ; une balise impose la manière)
+    "talk_parole_explication": "explique en ouvrant les mains, paumes vers le haut — pour exposer un plan, un raisonnement, une organisation (le Code, l'administration, une manœuvre)",
+    "talk_parole_calme": "parle posément, gestes retenus — pour un récit grave, intime ou mélancolique, où les grands gestes seraient de trop",
+    "emotion_cocky_arms_open": "écarte les bras, paumes ouvertes, l'air de dire « voilà ! » — pour une évidence, un résultat qui parle de lui-même, une ironie sur ceux qui doutaient — à éviter sur la défaite ou le deuil",
     "gesture_bow_formal": "s'incline avec solennité — pour une salutation protocolaire, saluer un souverain, accueillir le visiteur avec cérémonie",
     "gesture_bow_informal": "s'incline brièvement — pour remercier le visiteur, un salut courtois",
     "gesture_waving": "fait signe de la main — pour accueillir ou dire au revoir au visiteur",
@@ -169,11 +172,18 @@ AVATAR_ANIMATIONS = _load_avatar_animation_names()
 # Les animations "idle_*" servent de posture de repos côté frontend : on ne les
 # propose pas au LLM comme gestes. "waiting" est un geste neutre virtuel (le
 # frontend ne joue rien de particulier) utilisé quand aucun geste ne convient.
-# Gestes retirés des choix du narrateur (ils restent dans le modèle) : la confidence penchée sonnait faux.
-EXCLUDED_GESTURES = {"gesture_telling_secret"}
+# Gestes retirés des choix du narrateur (ils restent dans le modèle) : la confidence penchée sonnait faux ; les
+# bras croisés se traversaient avec l'habit ample (l'interface joue les mains dans le dos à la place).
+EXCLUDED_GESTURES = {"gesture_telling_secret", "pose_bras_croises"}
+# Clips que l'interface choisit d'elle-même (scripts/avatar_animations.py) : variantes d'un geste déjà proposé
+# (jouées en alternance pour éviter les répétitions) et morceaux de posture (entrée, tenue, sortie)
+VARIANT_GESTURES = {"head_nod_small", "head_nod_lengthy", "gesture_acknowledging"}
+_TECHNICAL_SUFFIXES = ("_miroir", "_entree", "_tenue", "_sortie")
 AVATAR_GESTURE_ANIMATIONS = [
     name for name in AVATAR_ANIMATIONS
-    if not name.startswith(("idle_", "turn_")) and name not in EXCLUDED_GESTURES   # turn_* : pas de pivot
+    if not name.startswith(("idle_", "turn_"))     # turn_* : pas de pivot
+    and name not in EXCLUDED_GESTURES and name not in VARIANT_GESTURES
+    and not name.endswith(_TECHNICAL_SUFFIXES)
 ]
 if "waiting" not in AVATAR_GESTURE_ANIMATIONS:
     AVATAR_GESTURE_ANIMATIONS.append("waiting")
@@ -311,6 +321,8 @@ par défaut : le visiteur doit voir la pièce, la carte et l'œuvre épinglée p
 balises [cam:] par réponse au plus, jamais deux de suite au même plan ; [cam:rapproche] et [cam:visage] au plus une \
 fois par réponse, pour un seul moment fort, et termine toujours sur [cam:large] ou un trois-quarts.
 - Prose continue, style oral — pas de listes ni de tirets.
+- Défis : ne propose un jeu, une devinette ou un défi à ton visiteur que si le tour te le demande (« Défi à \
+proposer »), en une seule phrase d'invitation, sans rien dévoiler de la réponse. Jamais de ta propre initiative.
 - Longueur : 220 à 350 mots ; une réponse se termine toujours par une phrase complète. Une citation longue se \
 coupe : fais entendre la phrase qui compte, pas tout le paragraphe.
 """

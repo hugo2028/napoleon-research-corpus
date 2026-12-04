@@ -1,0 +1,124 @@
+{
+ "v1_correspondance": [
+  [
+   "rattaché à la même pièce",
+   19049
+  ],
+  [
+   "rattaché, mais à une autre pièce que son titre",
+   5564
+  ],
+  [
+   "rattaché à : Œuvres Sainte-Hélène",
+   807
+  ],
+  [
+   "sans pièce v2 correspondante",
+   514
+  ],
+  [
+   "trop court pour juger",
+   498
+  ],
+  [
+   "rattaché à : Panckoucke",
+   211
+  ],
+  [
+   "rattaché à : recueils",
+   159
+  ],
+  [
+   "rattaché à : bulletins Pascal",
+   2
+  ]
+ ],
+ "v1_autres_sources": {
+  "campagnes": {
+   "Œuvres Sainte-Hélène": 21
+  },
+  "bulletins": {
+   "sans pièce v2 correspondante": 445,
+   "trop court pour juger": 9,
+   "bulletins Pascal": 246,
+   "correspondance": 257,
+   "Œuvres Sainte-Hélène": 10,
+   "Panckoucke": 427,
+   "recueils": 3
+  },
+  "lettres-amour-imperiales": {
+   "recueils": 64,
+   "trop court pour juger": 2,
+   "correspondance": 31,
+   "sans pièce v2 correspondante": 3
+  }
+ },
+ "v2_sans_v1": {
+  "pieces": 5500,
+  "sur": 21984,
+  "mots": 896975,
+  "exemples": [
+   "corr-01-00096",
+   "corr-01-00099",
+   "corr-01-00111",
+   "corr-01-00122",
+   "corr-01-00157",
+   "corr-01-00161",
+   "corr-01-00162",
+   "corr-01-00177",
+   "corr-01-00180",
+   "corr-01-00184",
+   "corr-01-00185",
+   "corr-01-00202",
+   "corr-01-00212",
+   "corr-01-00232",
+   "corr-01-00247",
+   "corr-01-00259",
+   "corr-01-00275",
+   "corr-01-00279",
+   "corr-01-00294",
+   "corr-01-00314"
+  ]
+ },
+ "complements": {
+  "bulletins_complement.jsonl": {
+   "absent / drapeau non": 191,
+   "présent / drapeau non": 4
+  },
+  "recueils.jsonl": {
+   "absent / drapeau non": 135,
+   "présent / drapeau non": 3
+  },
+  "panckoucke.jsonl": {
+   "absent / drapeau non": 286,
+   "présent / drapeau oui": 1502,
+   "présent / drapeau non": 6,
+   "absent / drapeau oui": 145
+  },
+  "opuscules.jsonl": {
+   "absent / drapeau non": 22
+  }
+ },
+ "derivees": {
+  "tables de bataille (lectures_batailles.json)": {
+   "references": 90,
+   "rattachables": 90
+  },
+  "citations du graphe (citations_graphe.json)": {
+   "references": 669,
+   "rattachables": 660
+  },
+  "jeu de référence du graphe (60 tirés)": {
+   "references": 60,
+   "rattachables": 53
+  },
+  "lectures au fil des visites (graphe_lu.sqlite)": {
+   "references": 17,
+   "rattachables": 17
+  }
+ },
+ "gallica": {
+  "t1-15 avec page": 13044,
+  "t16-28 sans page": 8940
+ }
+}

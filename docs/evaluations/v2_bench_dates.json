@@ -1,0 +1,211 @@
+{
+ "pieces": 21984,
+ "source_date": [
+  [
+   "grégorien",
+   11466
+  ],
+  [
+   "grégorien = républicain",
+   6439
+  ],
+  [
+   "républicain",
+   1535
+  ],
+  [
+   "jour et mois lus, année des voisines",
+   1119
+  ],
+  [
+   "sans date",
+   545
+  ],
+  [
+   "mois lu, jour inconnu, année des voisines",
+   470
+  ],
+  [
+   "grégorien, année corrigée par les voisines",
+   410
+  ]
+ ],
+ "conflit_signale": 1079,
+ "hors_suite": 28,
+ "deux_calendriers_lisibles": 3976,
+ "conflits_recalcules": 310,
+ "conflits_ecart": {
+  "plus de 10 jours": 203,
+  "2-10 jours": 96,
+  "±1 jour": 11
+ },
+ "conflits_exemples": [
+  {
+   "id": "corr-03-02096",
+   "numero": 2096,
+   "ligne_date": "Quartier général, Milan, 25 thermidor an V (12 août 1707).",
+   "republicain": "1797-08-12",
+   "gregorien": "1707-08-12",
+   "ecart_jours": -32873,
+   "date_v2": "1797-08-12"
+  },
+  {
+   "id": "corr-09-07294",
+   "numero": 7294,
+   "ligne_date": "Saint-Cloud, 27 brumaire an iii (19 novembre 1808).",
+   "republicain": "1794-11-17",
+   "gregorien": "1808-11-19",
+   "ecart_jours": 5115,
+   "date_v2": "1803-11-19"
+  },
+  {
+   "id": "corr-08-06492",
+   "numero": 6492,
+   "ligne_date": "Saint-Cloud, 27 frimaire an Il (18 décembre 1803).",
+   "republicain": "1793-12-17",
+   "gregorien": "1803-12-18",
+   "ecart_jours": 3652,
+   "date_v2": "1802-12-18"
+  },
+  {
+   "id": "corr-06-04579",
+   "numero": 4579,
+   "ligne_date": "Paris, 22 pluviôse an VIII (11 février 1809).",
+   "republicain": "1800-02-11",
+   "gregorien": "1809-02-11",
+   "ecart_jours": 3287,
+   "date_v2": "1800-02-11"
+  },
+  {
+   "id": "corr-07-06195",
+   "numero": 6195,
+   "ligne_date": "Paris, 1er thermidor an IL (20 juillet 1802).",
+   "republicain": "1794-07-19",
+   "gregorien": "1802-07-20",
+   "ecart_jours": 2922,
+   "date_v2": "1802-07-20"
+  },
+  {
+   "id": "corr-07-05441",
+   "numero": 5441,
+   "ligne_date": "Paris, 14 ventôse an Il. (5 mars 1801).",
+   "republicain": "1794-03-04",
+   "gregorien": "1801-03-05",
+   "ecart_jours": 2557,
+   "date_v2": "1801-03-05"
+  },
+  {
+   "id": "corr-08-06318",
+   "numero": 6318,
+   "ligne_date": "Paris, 23 fructidor an x ( 10 septembre 1809).",
+   "republicain": "1802-09-10",
+   "gregorien": "1809-09-10",
+   "ecart_jours": 2557,
+   "date_v2": "1802-09-10"
+  },
+  {
+   "id": "corr-08-06423",
+   "numero": 6423,
+   "ligne_date": "Dieppe, 21 brumaire an xi (12 novembre 1809).",
+   "republicain": "1802-11-12",
+   "gregorien": "1809-11-12",
+   "ecart_jours": 2557,
+   "date_v2": "1802-11-12"
+  },
+  {
+   "id": "corr-08-06426",
+   "numero": 6426,
+   "ligne_date": "Saint-Cloud, 26 brumaire an xi ( 17 novembre 1809 ).",
+   "republicain": "1802-11-17",
+   "gregorien": "1809-11-17",
+   "ecart_jours": 2557,
+   "date_v2": "1802-11-17"
+  },
+  {
+   "id": "corr-08-06432",
+   "numero": 6432,
+   "ligne_date": "Saint-Cloud, 26 brumaire an xi ( 17 novembre 1809).",
+   "republicain": "1802-11-17",
+   "gregorien": "1809-11-17",
+   "ecart_jours": 2557,
+   "date_v2": "1802-11-17"
+  },
+  {
+   "id": "corr-08-06466",
+   "numero": 6466,
+   "ligne_date": "Saint-Cloud, 10 frimaire an xi ( 1er décembre 1809).",
+   "republicain": "1802-12-01",
+   "gregorien": "1809-12-01",
+   "ecart_jours": 2557,
+   "date_v2": "1802-12-01"
+  },
+  {
+   "id": "corr-08-06483",
+   "numero": 6483,
+   "ligne_date": "Saint-Cloud, 20 frimaire an xi ( 11 décembre 1809 ).",
+   "republicain": "1802-12-11",
+   "gregorien": "1809-12-11",
+   "ecart_jours": 2557,
+   "date_v2": "1802-12-11"
+  },
+  {
+   "id": "corr-08-06487",
+   "numero": 6487,
+   "ligne_date": "Saint-CIoud, 22 frimaire an xi ( 1 3 décembre 1809).",
+   "republicain": "1802-12-13",
+   "gregorien": "1809-12-03",
+   "ecart_jours": 2547,
+   "date_v2": "1802-12-13"
+  },
+  {
+   "id": "corr-08-06393",
+   "numero": 6393,
+   "ligne_date": "Paris, 5 brumaire an xi ( 2 7 octobre 1809).",
+   "republicain": "1802-10-27",
+   "gregorien": "1809-10-07",
+   "ecart_jours": 2537,
+   "date_v2": "1802-10-27"
+  },
+  {
+   "id": "corr-03-02000",
+   "numero": 2000,
+   "ligne_date": "Mornbello. 19 messidor an V (1 juillet 1791).",
+   "republicain": "1797-07-07",
+   "gregorien": "1791-07-01",
+   "ecart_jours": -2198,
+   "date_v2": "1797-07-07"
+  }
+ ],
+ "v1_contre_v2": [
+  [
+   "identiques",
+   13218
+  ],
+  [
+   "numéro absent de la v1",
+   7213
+  ],
+  [
+   "écart ≤ 1 an",
+   578
+  ],
+  [
+   "une des deux sans date au jour",
+   465
+  ],
+  [
+   "écart ≤ 3 jours",
+   342
+  ],
+  [
+   "écart > 1 an",
+   168
+  ]
+ ],
+ "etalon": {
+  "pièces": 50,
+  "v2 règles exactes": 46,
+  "v1 présentes": 32,
+  "v1 exactes": 28
+ }
+}

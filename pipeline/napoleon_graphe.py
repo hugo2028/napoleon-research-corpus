@@ -46,6 +46,43 @@ class Graphe:
                 self._formes[cle(f)] = e
             for (e,) in self.db.execute("SELECT id FROM entites"):
                 self._formes.setdefault(e, e)
+            self._superposer_lectures()
+
+    def _superposer_lectures(self) -> None:
+        """Lettres lues au fil des visites (napoleon_lecture.py, data/rag/graphe_lu.sqlite) : leurs entités, mentions
+        et relations s'ajoutent à celles du corpus. Vues temporaires du même nom que les tables : toutes les requêtes
+        les voient sans changer, et la base du graphe n'est jamais modifiée."""
+        from napoleon_lecture import LU, preparer
+        try:
+            preparer(LU)
+            self.db.execute("ATTACH DATABASE ? AS lu", (str(LU),))
+        except sqlite3.Error as e:
+            print(f"[GRAPHE] lectures au fil non superposées : {e}")
+            return
+        self.db.executescript("""
+            CREATE TEMP VIEW entites AS
+              SELECT * FROM main.entites
+              UNION ALL
+              SELECT e.id, e.type, e.nom, e.notice, e.qid, NULL, NULL, NULL, NULL, NULL, NULL,
+                     (SELECT COUNT(DISTINCT document) FROM lu.mentions m WHERE m.entite = e.id)
+              FROM lu.entites e WHERE e.id NOT IN (SELECT id FROM main.entites);
+            CREATE TEMP VIEW mentions AS
+              SELECT entite, document FROM main.mentions UNION ALL SELECT DISTINCT entite, document FROM lu.mentions;
+            CREATE TEMP VIEW relations AS
+              SELECT a, b, relation, nature, document, NULL AS citation FROM main.relations
+              UNION ALL SELECT a, b, relation, nature, document, citation FROM lu.relations;
+        """)
+        self.rafraichir()
+
+    def rafraichir(self) -> None:
+        """Après une lecture au fil : noms des entités nouvelles, totaux à recompter."""
+        self._totaux = None
+        try:
+            for e, nom in self.db.execute("SELECT id, nom FROM lu.entites"):
+                self._formes.setdefault(cle(nom), e)
+                self._formes.setdefault(e, e)
+        except sqlite3.Error:
+            pass
 
     # ── Nœuds ──────────────────────────────────────────────────────────────────
     def _entite(self, r) -> dict:
@@ -155,14 +192,14 @@ class Graphe:
                 out.append((d, "a peint", 60))
             lus = set()
             for r in self.db.execute(
-                    "SELECT a, b, relation, COUNT(*) n, MIN(document) doc FROM relations WHERE a=? OR b=? "
+                    "SELECT a, b, relation, COUNT(*) n, MIN(document) doc, MAX(citation) citation FROM relations WHERE a=? OR b=? "
                     "GROUP BY a, b, relation ORDER BY n DESC LIMIT ?", (ref, ref, limite // 2)):
                 v = r["b"] if r["a"] == ref else r["a"]
                 if v in lus:
                     continue
                 lus.add(v)
                 rel = r["relation"] if r["a"] == ref else f"← {r['relation']}"
-                out.append((v, rel, 10 + r["n"], r["doc"]))
+                out.append((v, rel, 10 + r["n"], r["doc"], r["citation"]))
             for r in self.db.execute(
                     "SELECT CASE WHEN a=? THEN b ELSE a END AS v, poids FROM liens WHERE a=? OR b=? "
                     "ORDER BY poids DESC LIMIT ?", (ref, ref, ref, limite // 2)):
@@ -174,7 +211,8 @@ class Graphe:
                     "LIMIT ?", (ref, limite // 2)):
                 out.append((r["id"], "le cite" if r["type"] != "tableau" else "le représente", 2))
         noeuds = {n["ref"]: n for n in self.noeuds([o[0] for o in out])}
-        return [{**noeuds[o[0]], "relation": o[1], "force": o[2], **({"source": o[3]} if len(o) > 3 else {})}
+        return [{**noeuds[o[0]], "relation": o[1], "force": o[2], **({"source": o[3]} if len(o) > 3 else {}),
+                 **({"citation": o[4]} if len(o) > 4 and o[4] else {})}
                 for o in out if o[0] in noeuds]
 
     # ── Le jeu : ce qu'il y a à débloquer ─────────────────────────────────────
@@ -332,10 +370,12 @@ class Graphe:
         for v in vus:
             for k, n in enumerate(self.voisins(v, limite=16)):
                 if n["ref"] in connus:
-                    liens.append({"de": v, "vers": n["ref"], "relation": n["relation"], "force": n["force"]})
+                    liens.append({"de": v, "vers": n["ref"], "relation": n["relation"], "force": n["force"],
+                                  **{k: n[k] for k in ("source", "citation") if n.get(k)}})
                 elif k < 16 and len([1 for x in extra.values() if x["depuis"] == v]) < decouvrir:
                     extra.setdefault(n["ref"], {**n, "depuis": v, "decouvrir": True})
-                    liens.append({"de": v, "vers": n["ref"], "relation": n["relation"], "force": n["force"]})
+                    liens.append({"de": v, "vers": n["ref"], "relation": n["relation"], "force": n["force"],
+                                  **{k: n[k] for k in ("source", "citation") if n.get(k)}})
         vus_l = set()
         dedup = []
         for l in liens:

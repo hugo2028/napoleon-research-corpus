@@ -1,5 +1,8 @@
 {
  "austerlitz": [
+  [],
+  [],
+  [],
   [
    {
     "passage": 14289,
@@ -63,9 +66,12 @@
     "niveau": 1,
     "texte": "J'ai conclu une trêve. Les Russes s'en vont. La bataille d'Austerlitz est la plus belle de toutes celles que j'ai données : quarante-cinq drapeaux, plus de cent cinquante pièces de canon, les étendards de la garde de Russie, vingt généraux, trente mille prisonniers, plus de vingt mille tués ; spectacle horrible !"
    }
-  ]
+  ],
+  [],
+  []
  ],
  "marengo": [
+  [],
   [
    {
     "passage": 10534,
@@ -82,6 +88,10 @@
     "texte": "Enfin l'armée de réserve entre en scène; le Saint-Bernard nous a offert quelques difficultés. Depuis Charlemagne, il n'avait vu une armée aussi nombreuse; il a voulu surtout s'opposer au passage de nos grosses pièces de campagne; mais enfin la moitié de notre artillerie est à Aoste."
    }
   ],
+  [],
+  [],
+  [],
+  [],
   [
    {
     "passage": 10646,
@@ -175,9 +185,15 @@
     "niveau": 1,
     "texte": "C'est sur le champ de bataille de Marengo, au milieu des souffrances et environné de quinze mille cadavres, que je conjure Votre Majesté d'écouter le cri de l'humanité, et de ne pas permettre que la génération de deux braves et puissantes nations s'entr'égorge pour des intérêts qui leur sont étrangers."
    }
-  ]
+  ],
+  [],
+  []
  ],
  "waterloo": [
+  [],
+  [],
+  [],
+  [],
   [
    {
     "passage": 23428,
@@ -224,6 +240,7 @@
     "texte": "Ses tirailleurs engagèrent le combat à deux heures; mais ce ne fut qu'à trois heures, lorsque la canonnade de la bataille de Ligny se fit entendre dans toute sa force, qu'il aborda franchement l'ennemi. Le prince d'Orange et sa division furent bientôt culbutés; mais elle fut soutenue par la division du prince de Brunswick et la 5e division anglaise, qui arrivaient en toute hâte et mal en ordre. Ces deux divisions étaient parties de Bruxelles à neuf heures du matin et avaient fait huit lieues; elles n'avaient ni artillerie ni cavalerie. Le combat se renouvela avec chaleur. L'ennemi avait la supériorité du nombre, puisque la deuxième ligne du maréchal Ney était à trois lieues en arrière; mais l'artillerie et la cavalerie françaises étaient beaucoup plus nombreuses."
    }
   ],
+  [],
   [
    {
     "passage": 16900,
@@ -240,6 +257,7 @@
     "texte": "Napoléon, avec le premier corps d'infanterie, la Garde, une division de cavalerie légère de Pajol et les deux corps de cuirassiers de Milhaud et de Kellermann, en tout 62 000 hommes et deux cent trente-deux pièces de canon, était campé en avant de Plancenoit, sur la grande route de Bruxelles, à quatre lieues et demie de cette grande ville, ayant devant lui l'armée anglo-hollandaise, forte de 90 000 hommes et de deux cent cinquante-cinq pièces de canon, dont le quartier général était à Waterloo. Le maréchal Grouchy, avec 36 000 hommes et cent huit pièces de canon, devait être à Wavre; mais il était en effet en avant de Gembloux, ayant perdu de vue l'armée prussienne."
    }
   ],
+  [],
   [
    {
     "passage": 23447,
@@ -280,9 +298,16 @@
     "niveau": 1,
     "texte": "Soldats, quand je cède à la nécessité qui me force de m'éloigner de la brave armée française, j'emporte avec moi l'heureuse certitude qu'elle justifiera, par les services éminents que la patrie attend d'elle, les éloges que nos ennemis eux-mêmes ne peuvent pas lui refuser."
    }
-  ]
+  ],
+  [],
+  [],
+  []
  ],
  "iena": [
+  [],
+  [],
+  [],
+  [],
   [
    {
     "passage": 4599,
@@ -299,6 +324,7 @@
     "texte": "Les affaires vont ici tout à fait comme je les avais calculées, il y a deux mois, à Paris, marche par marche, presque événement par événement; je ne me suis trompé en rien."
    }
   ],
+  [],
   [
    {
     "passage": 4622,
@@ -353,9 +379,16 @@
     "niveau": 1,
     "texte": "Mon amie, j'ai fait de belles manœuvres contre les Prussiens. J'ai remporté hier une grande victoire. Ils étaient cent cinquante mille hommes ; j'ai fait vingt mille prisonniers, pris cent pièces de canon et des drapeaux. J'étais en présence et près du roi de Prusse ; j'ai manqué de le prendre ainsi que la reine. Je bivouaque depuis deux jours. Je me porte à merveille. Adieu, mon amie, porte-toi bien et aime-moi."
    }
-  ]
+  ],
+  [],
+  [],
+  []
  ],
  "eylau": [
+  [],
+  [],
+  [],
+  [],
   [
    {
     "passage": 15838,
@@ -401,9 +434,12 @@
     "niveau": 1,
     "texte": "Ce pays est couvert de morts et de blessés. Ce n'est pas la belle partie de la guerre; l'on souffre et l'âme est oppressée de voir tant de victimes."
    }
-  ]
+  ],
+  []
  ],
  "friedland": [
+  [],
+  [],
   [
    {
     "passage": 25220,
@@ -458,9 +494,12 @@
     "niveau": 1,
     "texte": "Mes enfants ont dignement célébré l'anniversaire de la bataille de Marengo; la bataille de Friedland sera aussi célèbre et est aussi glorieuse pour mon peuple. Toute l'armée russe mise en déroute; quatre-vingts pièces de canon, trente mille hommes pris ou tués; vingt-cinq généraux russes tués, blessés ou pris; la garde russe écrasée: c'est une digne sœur de Marengo, Austerlitz, Jena."
    }
-  ]
+  ],
+  [],
+  []
  ],
  "wagram": [
+  [],
   [
    {
     "passage": 25457,
@@ -531,9 +570,20 @@
     "niveau": 1,
     "texte": "L'armée autrichienne est en pleine déroute et poursuivie sur toutes les directions. Je suis si fatigué que je ne vous en écris pas davantage; qu'il me suffise de vous dire que tout marche selon mes désirs."
    }
-  ]
+  ],
+  [],
+  []
  ],
  "moskova": [
+  [],
+  [],
+  [],
+  [],
+  [],
+  [],
+  [],
+  [],
+  [],
   [
    {
     "passage": 25554,
@@ -597,9 +647,13 @@
     "niveau": 1,
     "texte": "Il est deux heures après-midi, toute espérance abandonne l'ennemi : la bataille est finie, la canonnade continue encore, il se bat pour sa retraite et pour son salut, mais non plus pour la victoire. La perte de l'ennemi est énorme ; douze à treize mille hommes et huit à neuf mille chevaux russes ont été comptés sur le champ de bataille ; soixante pièces de canon et cinq mille prisonniers sont restés en notre pouvoir. Nous avons eu deux mille cinq cents hommes tués et le triple de blessés. Notre perte totale peut être évaluée à dix mille hommes. Jamais on n'a vu pareil champ de bataille. Sur six cadavres, il y en avait un Français et cinq Russes."
    }
-  ]
+  ],
+  []
  ],
  "leipzig": [
+  [],
+  [],
+  [],
   [
    {
     "passage": 22648,
@@ -629,7 +683,15 @@
     "niveau": 1,
     "texte": "L'ennemi, qui avait été consterné des batailles du 16 et du 18, a repris, par le désastre du 19, du courage et l'ascendant de la victoire. L'armée française, après de si brillants succès, a perdu son attitude victorieuse."
    }
-  ]
+  ],
+  [],
+  [],
+  [],
+  [],
+  [],
+  [],
+  [],
+  []
  ],
  "arcole": [
   [
@@ -670,7 +732,9 @@
     "niveau": 1,
     "texte": "Muiron est mort à mes côtés, sur le champ de bataille d'Arcole. Vous avez perdu un mari qui vous était cher, j'ai perdu un ami auquel j'étais depuis longtemps attaché; mais la patrie perd plus que nous deux en perdant un officier distingué autant par ses talents que par son rare courage."
    }
-  ]
+  ],
+  [],
+  []
  ],
  "rivoli": [
   [
@@ -702,9 +766,11 @@
     "niveau": 1,
     "texte": "Les légions romaines faisaient, dit-on, vingt-quatre mille par jour; nos brigades en font trente, et se battent dans l'intervalle."
    }
-  ]
+  ],
+  []
  ],
  "pyramides": [
+  [],
   [
    {
     "passage": 9546,
@@ -727,6 +793,8 @@
     "niveau": 1,
     "texte": "Après le grand nombre de combats et de batailles que les troupes que je commande ont livrés contre des forces supérieures, je ne m'aviserais pas de louer leur contenance et leur sang-froid dans cette occasion, si véritablement ce genre de guerre tout nouveau n'avait exigé de leur part une patience qui contraste avec une impétuosité française; s'ils se fussent livrés à leur ardeur, ils n'auraient point eu la victoire, qui ne pouvait s'obtenir que par un grand sang-froid et une grande patience."
    }
-  ]
+  ],
+  [],
+  []
  ]
 }

@@ -19751,5 +19751,9231 @@
 ],
 "wikipedias": 39
 }
+],
+"institution|cavalerie": [
+{
+"qid": "Q47315",
+"type": "institution",
+"nom": "cavalerie",
+"notice": "corps militaire composé de soldats combattant à cheval",
+"naissance": null,
+"mort": null,
+"lat": null,
+"lon": null,
+"alias": [
+"The Cavalry",
+"cavalerie",
+"cavalier",
+"cavalry",
+"cavalry, trooper",
+"horsemen"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 90
+},
+{
+"qid": "Q63759625",
+"type": "institution",
+"nom": "Cavalerie",
+"notice": "nom de famille",
+"naissance": null,
+"mort": null,
+"lat": null,
+"lon": null,
+"alias": [
+"Cavalerie"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 0
+},
+{
+"qid": "Q5054754",
+"type": "institution",
+"nom": "Cavalerie",
+"notice": "song",
+"naissance": null,
+"mort": null,
+"lat": null,
+"lon": null,
+"alias": [
+"Cavalerie"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 1
+},
+{
+"qid": "Q11737524",
+"type": "institution",
+"nom": "cavalerie polonaise sous la IIe République",
+"notice": "unité militaire",
+"naissance": null,
+"mort": null,
+"lat": null,
+"lon": null,
+"alias": [
+"cavalerie polonaise sous la IIe République",
+"cavalry of Second Polish Republic"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 1
+},
+{
+"qid": "Q912949",
+"type": "institution",
+"nom": "cavalerie légère",
+"notice": "soldiers who are highly mobile engaging in both direct and indirect combat on horseback",
+"naissance": null,
+"mort": null,
+"lat": null,
+"lon": null,
+"alias": [
+"cavalerie légère",
+"light cavalry"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 25
+},
+{
+"qid": "Q6600858",
+"type": "institution",
+"nom": "régiment de cavalerie blindée américain",
+"notice": "military unit organization of the US Army",
+"naissance": null,
+"mort": null,
+"lat": null,
+"lon": null,
+"alias": [
+"Armored Cavalry",
+"Cavalerie Blindee Americaine",
+"Cavalerie Blindée Américaine",
+"List of U.S. Army armored cavalry regiments",
+"U.S. Army armored cavalry regiment",
+"régiment de cavalerie blindée américain"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 4
+}
+],
+"lieu|hodonin (gœding)": [],
+"evenement|couronnement de napoleon ier": [],
+"personne|jean-jacques-regis de cambaceres": [
+{
+"qid": "Q290045",
+"type": "personne",
+"nom": "Jean-Jacques-Régis de Cambacérès",
+"notice": "homme politique français",
+"naissance": 1753,
+"mort": 1824,
+"lat": null,
+"lon": null,
+"alias": [
+"Cambacérès",
+"Cambacérès, Jean-Jacques Régis de",
+"Jean Jacques Regis de Cambaceres",
+"Jean Jacques Régis de Cambacérès",
+"Jean-Jacques-Regis de Cambaceres",
+"Jean-Jacques-Régis de Cambacérès",
+"Régis de Cambacérès"
+],
+"titres": [
+{
+"qid": "Q166886",
+"debut": null,
+"fin": null
+}
+],
+"fonctions": [
+{
+"qid": "Q61702515",
+"debut": "1796-10-22",
+"fin": "1796-11-20"
+},
+{
+"qid": "Q61912925",
+"debut": null,
+"fin": null
+},
+{
+"qid": "Q66010928",
+"debut": "1815-06-02",
+"fin": "1815-07-07"
+},
+{
+"qid": "Q20722965",
+"debut": "1806",
+"fin": "1814"
+},
+{
+"qid": "Q11916439",
+"debut": "1799-12-13",
+"fin": "1804-05-18"
+},
+{
+"qid": "Q17553783",
+"debut": "1799-06-14",
+"fin": "1799-11-09"
+},
+{
+"qid": "Q17553783",
+"debut": "1815-03-20",
+"fin": "1815-06-22"
+},
+{
+"qid": "Q3409181",
+"debut": "1794-10-07",
+"fin": "1794-10-22"
+},
+{
+"qid": "Q479702",
+"debut": "1804",
+"fin": null
+},
+{
+"qid": "Q18705668",
+"debut": "1803-01-28",
+"fin": "1816-03-21"
+},
+{
+"qid": "Q20808382",
+"debut": "1792-09-06",
+"fin": "1795-10-26"
+}
+],
+"wikipedias": 28
+}
+],
+"personne|jean-baptiste bessieres": [
+{
+"qid": "Q345551",
+"type": "personne",
+"nom": "Jean-Baptiste Bessières",
+"notice": "maréchal d'Empire",
+"naissance": 1768,
+"mort": 1813,
+"lat": null,
+"lon": null,
+"alias": [
+"Jean Baptiste Bessières",
+"Jean-Baptiste Bessieres",
+"Jean-Baptiste Bessières",
+"Maréchal Bessières"
+],
+"titres": [
+{
+"qid": "Q166886",
+"debut": null,
+"fin": null
+}
+],
+"fonctions": [],
+"wikipedias": 37
+}
+],
+"personne|marie-louise d'autriche": [
+{
+"qid": "Q157491",
+"type": "personne",
+"nom": "Marie-Louise d'Autriche",
+"notice": "impératrice consort des Français de 1810 à 1814 et du 20 mars au 22 juin 1815, et duchesse de Parme, Plaisance et Guastalla de 1814 à 1847",
+"naissance": 1791,
+"mort": 1847,
+"lat": null,
+"lon": null,
+"alias": [
+"Archduchess Maria Ludovica Leopoldina Franziska Therese Josepha Lucia von Habsburg-Lothringen",
+"Archduchess of Austria Marie Louise",
+"Duchess of Parma Maria Luigia",
+"Duchess of Parma Marie Louise",
+"Empress Marie Louise",
+"Empress Marie-Louise",
+"Empress of France Marie-Louise",
+"Empress, consort of Napoleon I Marie Louise",
+"Empress, consort of Napoleon I, Emperor of the French Maria Luigia",
+"Empress, consort of Napoleon I, Emperor of the French Maria Luisa",
+"Empress, consort of Napoleon I, Emperor of the French Marie Louise",
+"Impératrice Marie-Louise",
+"Maria Louisa",
+"Maria Ludovica Leopoldina Franziska Therese Josepha Lucia",
+"Marie Louise",
+"Marie Louise I",
+"Marie Louise I, Duchess of Parma",
+"Marie Louise d'Autriche",
+"Marie Louise, Duchess of Parma",
+"Marie-Louise d'Autriche",
+"Marie-Louise d’Autriche"
+],
+"titres": [
+{
+"qid": "Q100149091",
+"debut": null,
+"fin": null
+},
+{
+"qid": "Q112174428",
+"debut": null,
+"fin": null
+},
+{
+"qid": "Q112174975",
+"debut": null,
+"fin": null
+}
+],
+"fonctions": [],
+"wikipedias": 68
+}
+],
+"personne|marie-rose larruy": [],
+"evenement|bataille de lutzen": [
+{
+"qid": "Q329534",
+"type": "evenement",
+"nom": "bataille de Lützen",
+"notice": "bataille opposant la France à la Prusse et à la Russie",
+"naissance": null,
+"mort": null,
+"lat": 51.2167,
+"lon": 12.1833,
+"alias": [
+"Bataille de Lutzen",
+"Battle of Lützen",
+"LÜTZEN 1813",
+"bataille de Lützen"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 30
+},
+{
+"qid": "Q167259",
+"type": "evenement",
+"nom": "bataille de Lützen",
+"notice": "bataille durant la guerre de Trente Ans",
+"naissance": null,
+"mort": null,
+"lat": 51.26777777777778,
+"lon": 12.156666666666666,
+"alias": [
+"Bataille de Lutzen",
+"Battle of Lützen",
+"bataille de Lützen"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 38
+},
+{
+"qid": "Q18573550",
+"type": "evenement",
+"nom": "Bataille de Lützen (1632)",
+"notice": "peinture de Carl Wahlbom",
+"naissance": null,
+"mort": null,
+"lat": null,
+"lon": null,
+"alias": [
+"Bataille de Lützen (1632)",
+"Death of King Gustav II Adolf of Sweden at the Battle of Lützen"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 3
+}
+],
+"personne|jozef antoni poniatowski": [
+{
+"qid": "Q154382",
+"type": "personne",
+"nom": "Joseph-Antoine Poniatowski",
+"notice": "général polonais et maréchal d'empire",
+"naissance": 1763,
+"mort": 1813,
+"lat": null,
+"lon": null,
+"alias": [
+"Joseph Antoine Poniatowski",
+"Joseph-Antoine Poniatowski",
+"Jozef Antoni Poniatowski",
+"Józef Poniatowski",
+"Maréchal Poniatowski",
+"Prince Joseph Poniatowski"
+],
+"titres": [],
+"fonctions": [
+{
+"qid": "Q66201009",
+"debut": null,
+"fin": null
+}
+],
+"wikipedias": 49
+}
+],
+"evenement|jonction des deux armees": [],
+"evenement|combats de weissenfels": [],
+"evenement|combats de lutzen": [],
+"evenement|mort de jean-baptiste bessieres": [],
+"institution|contingent autrichien": [],
+"personne|karl philipp schwarzenberg": [
+{
+"qid": "Q163755",
+"type": "personne",
+"nom": "Charles Philippe de Schwarzenberg",
+"notice": "feld-maréchal autrichien (1771–1820)",
+"naissance": 1771,
+"mort": 1820,
+"lat": null,
+"lon": null,
+"alias": [
+"Charles Philippe Schwarzenberg",
+"Charles Philippe de Schwarzenberg",
+"Karl Philipp Fuerst zu Schwarzenberg",
+"Karl Philipp Fürst zu Schwarzenberg",
+"Karl Philipp zu Schwarzenberg",
+"Karl Philipp, Prince of Schwarzenberg",
+"Karl Philipp, prince zu Schwarzenberg",
+"Karl philipp de schwarzenberg"
+],
+"titres": [
+{
+"qid": "Q1411354",
+"debut": null,
+"fin": null
+}
+],
+"fonctions": [
+{
+"qid": "Q121998",
+"debut": null,
+"fin": null
+}
+],
+"wikipedias": 36
+}
+],
+"lieu|provinces du duche de varsovie": [],
+"lieu|lutzen": [
+{
+"qid": "Q517174",
+"type": "lieu",
+"nom": "Lützen",
+"notice": "commune allemande",
+"naissance": null,
+"mort": null,
+"lat": 51.25972222222222,
+"lon": 12.141666666666667,
+"alias": [
+"Lytzen",
+"Lützen"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 47
+},
+{
+"qid": "Q67178",
+"type": "lieu",
+"nom": "Lutzenberg",
+"notice": "municipalité dans le canton d'Appenzell Rhodes-Extérieures, Suisse",
+"naissance": null,
+"mort": null,
+"lat": 47.458055555556,
+"lon": 9.5836111111111,
+"alias": [
+"Lutzenberg",
+"Lutzenberg AR"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 30
+},
+{
+"qid": "Q33459069",
+"type": "lieu",
+"nom": "Lützen",
+"notice": "établissement humain en Allemagne",
+"naissance": null,
+"mort": null,
+"lat": 51.25671,
+"lon": 12.14164,
+"alias": [
+"Lützen"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 1
+},
+{
+"qid": "Q1316721",
+"type": "lieu",
+"nom": "cimetière de Lytchakiv",
+"notice": "cimetière à Lviv, en Ukraine",
+"naissance": null,
+"mort": null,
+"lat": 49.8325,
+"lon": 24.056111111111,
+"alias": [
+"Lychakiv Cemetery",
+"Lychakivs’kyi tsvyntar",
+"cimetière Lytchakivsky",
+"cimetière de Lytchakiv",
+"cimetière de Lytchakov"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 22
+}
+],
+"institution|armee russe et prussienne": [],
+"evenement|bataille d'iena": [
+{
+"qid": "Q154426",
+"type": "evenement",
+"nom": "bataille d'Iéna",
+"notice": "bataille décisive des guerres napoléoniennes, permettant à la Grande Armée française d'occuper la Prusse (14 octobre 1806)",
+"naissance": null,
+"mort": null,
+"lat": 50.95,
+"lon": 11.575,
+"alias": [
+"Battle of Auerstedt",
+"Battle of Auerstädt",
+"Battle of Jena",
+"Battle of Jena -Auerstadt",
+"Battle of Jena-Auerstädt",
+"Battle of Jena–Auerstedt",
+"bataille d'Auerstedt",
+"bataille d'Auerstädt",
+"bataille d'Iena",
+"bataille d'Iéna",
+"bataille d'Iéna et Auerstedt",
+"bataille d'Iéna–Auerstedt",
+"bataille de Iéna"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 49
+},
+{
+"qid": "Q2887998",
+"type": "evenement",
+"nom": "Bataille d'Iéna, 14 octobre 1806",
+"notice": "peinture d'Horace Vernet",
+"naissance": null,
+"mort": null,
+"lat": null,
+"lon": null,
+"alias": [
+"Bataille d'Iéna, 14 octobre 1806",
+"The Battle of Iena, 14th October 1806",
+"The battle of Jena, October 14, 1806"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 5
+}
+],
+"evenement|bataille de friedland": [
+{
+"qid": "Q241108",
+"type": "evenement",
+"nom": "bataille de Friedland",
+"notice": "bataille de la guerre de la Quatrième Coalition",
+"naissance": null,
+"mort": null,
+"lat": 54.45,
+"lon": 21.016666666667,
+"alias": [
+"Battle of Friedland",
+"bataille de Friedland"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 43
+},
+{
+"qid": "Q2888572",
+"type": "evenement",
+"nom": "Bataille de Friedland, 14 juin 1807",
+"notice": "peinture d'Horace Vernet",
+"naissance": null,
+"mort": null,
+"lat": null,
+"lon": null,
+"alias": [
+"Bataille de Friedland, 14 juin 1807",
+"Napoleon at the Battle of Friedland"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 3
+}
+],
+"evenement|bataille de la moskova": [
+{
+"qid": "Q184320",
+"type": "evenement",
+"nom": "bataille de la Moskova",
+"notice": "bataille de la guerre de la Sixième Coalition",
+"naissance": null,
+"mort": null,
+"lat": 55.516666666667,
+"lon": 35.816666666667,
+"alias": [
+"Bataille De La Moskowa",
+"Bataille de Borodino",
+"Bataille de Borodino-la Moskova",
+"Battle of Borodino",
+"La Moskowa",
+"bataille de la Moskova"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 64
+},
+{
+"qid": "Q131627509",
+"type": "evenement",
+"nom": "Bataille de la Moskova, 7 septembre 1812",
+"notice": "tableau de Louis-François Lejeune",
+"naissance": null,
+"mort": null,
+"lat": null,
+"lon": null,
+"alias": [
+"Bataille de la Moskova, 7 septembre 1812",
+"Battle of Moscow, 7th September 1812"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 1
+}
+],
+"institution|tartares": [
+{
+"qid": "Q35565",
+"type": "institution",
+"nom": "Tatars",
+"notice": "peuple turc d'Eurasie",
+"naissance": null,
+"mort": null,
+"lat": null,
+"lon": null,
+"alias": [
+"Ethnie Tartare",
+"Tartares",
+"Tartars",
+"Tatar",
+"Tatares",
+"Tatars"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 127
+},
+{
+"qid": "Q689831",
+"type": "institution",
+"nom": "Oïrats",
+"notice": "nom collectif de plusieurs tribus mongoles occidentales",
+"naissance": null,
+"mort": null,
+"lat": null,
+"lon": null,
+"alias": [
+"Dzungars",
+"Eleuths",
+"Elut",
+"Elut Mongols",
+"Elut Tartars",
+"Eluths",
+"Eluts",
+"Oirat Mongols",
+"Oiratia",
+"Oiratian",
+"Oiratistan",
+"Oirats",
+"Oyirad",
+"Oyrots",
+"Oïrat",
+"Oïratie",
+"Oïratien",
+"Oïratienne",
+"Oïratistan",
+"Oïrats",
+"Tartares Eluts",
+"Ölöte"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 45
+},
+{
+"qid": "Q836076",
+"type": "institution",
+"nom": "Tatars baltiques",
+"notice": "Tatars slavophones installés sur le territoire du grand-duché de Lituanie (actuelle Biélorussie) au 14e siècle.",
+"naissance": null,
+"mort": null,
+"lat": null,
+"lon": null,
+"alias": [
+"Belarusian Tatars",
+"Belarusian-Lithuanian Tatars",
+"Lipka Tatars",
+"Lithuanian Tatars",
+"Tartares baltiques",
+"Tartares lituaniens",
+"Tartares polonais",
+"Tatars baltiques",
+"Tatars biélorusses",
+"Tatars biélorussiens",
+"Tatars biélorusso-lituaniens",
+"Tatars lituaniens",
+"Tatars polonais"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 38
+},
+{
+"qid": "Q7768139",
+"type": "institution",
+"nom": "Les Tartares",
+"notice": "film de Ferdinando Baldi et Richard Thorpe, sorti en 1961",
+"naissance": null,
+"mort": null,
+"lat": null,
+"lon": null,
+"alias": [
+"Les Tartares",
+"Tartares",
+"Tartars",
+"The Tartars"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 8
+},
+{
+"qid": "Q3515839",
+"type": "institution",
+"nom": "Tartares lituaniens",
+"notice": "unité de cavalerie rattachée à la Garde impériale de Napoléon (1812-1815)",
+"naissance": null,
+"mort": null,
+"lat": null,
+"lon": null,
+"alias": [
+"Lithuanian Tartars of the Imperial Guard",
+"Tartares lituaniens",
+"Tartares lituaniens de la Garde impériale"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 10
+},
+{
+"qid": "Q159437",
+"type": "institution",
+"nom": "Rhinanthus alectorolophus",
+"notice": "espèce de plantes",
+"naissance": null,
+"mort": null,
+"lat": null,
+"lon": null,
+"alias": [
+"European yellow rattle",
+"European yellowrattle",
+"Grand Rhinanthe",
+"Rhinanthe Crête-de-coq",
+"Rhinanthus alectorolophus",
+"rhinanthe velu"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 20
+}
+],
+"evenement|bataille de la moskowa": [
+{
+"qid": "Q184320",
+"type": "evenement",
+"nom": "bataille de la Moskova",
+"notice": "bataille de la guerre de la Sixième Coalition",
+"naissance": null,
+"mort": null,
+"lat": 55.516666666667,
+"lon": 35.816666666667,
+"alias": [
+"Bataille De La Moskowa",
+"Bataille de Borodino",
+"Bataille de Borodino-la Moskova",
+"Battle of Borodino",
+"La Moskowa",
+"bataille de la Moskova"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 64
+}
+],
+"lieu|zvenigorod": [
+{
+"qid": "Q136834",
+"type": "lieu",
+"nom": "Zvenigorod",
+"notice": "ville de Russie",
+"naissance": null,
+"mort": null,
+"lat": 55.733333333333,
+"lon": 36.85,
+"alias": [
+"Zvenigorod",
+"Звенигород"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 61
+},
+{
+"qid": "Q103812430",
+"type": "lieu",
+"nom": "Raïon de Zvenyhorodka",
+"notice": "raion in Cherkasy Oblast, Ukraine (established in 2020)",
+"naissance": null,
+"mort": null,
+"lat": 49.102626,
+"lon": 31.080514,
+"alias": [
+"Raïon de Zvenyhorodka",
+"Zvenigorodsky District",
+"Zvenigorodsky Raion",
+"Zvenyhorodka District",
+"Zvenyhorodka Raion",
+"Zvenyhorodskyi District",
+"Zvenyhorodskyi Raion"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 17
+},
+{
+"qid": "Q2459293",
+"type": "lieu",
+"nom": "raïon d'Odintsovo",
+"notice": "raïon de Russie",
+"naissance": null,
+"mort": null,
+"lat": 55.66666667,
+"lon": 37.26666667,
+"alias": [
+"Odintsovsky District",
+"raïon d'Odintsovo"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 20
+}
+],
+"personne|joachim murat": [
+{
+"qid": "Q151173",
+"type": "personne",
+"nom": "Joachim Murat",
+"notice": "maréchal d'Empire français devenu roi de Naples",
+"naissance": 1767,
+"mort": 1815,
+"lat": null,
+"lon": null,
+"alias": [
+"Joachim Ier",
+"Joachim Murat",
+"Joachim Murat-Jordy",
+"Joachim-Napoléon Murat",
+"Maréchal Murat",
+"Murat"
+],
+"titres": [
+{
+"qid": "Q166886",
+"debut": null,
+"fin": null
+}
+],
+"fonctions": [
+{
+"qid": "Q28226953",
+"debut": "1804-08-20",
+"fin": "1805-02-04"
+},
+{
+"qid": "Q21032677",
+"debut": "1805-02-04",
+"fin": null
+}
+],
+"wikipedias": 76
+}
+],
+"lieu|kubinskoye": [
+{
+"qid": "Q4243628",
+"type": "lieu",
+"nom": "Kubinskoye rural settlement",
+"notice": "peuplement rural municipal russe",
+"naissance": null,
+"mort": null,
+"lat": 44.05777778,
+"lon": 41.94777778,
+"alias": [
+"Kubina",
+"Kubinskoye rural settlement",
+"Kubinskoye selskoye poseleniye"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 1
+}
+],
+"lieu|ruza": [
+{
+"qid": "Q615132",
+"type": "lieu",
+"nom": "Roujany",
+"notice": "urban-type settlement in Belarus",
+"naissance": null,
+"mort": null,
+"lat": 52.864444444444445,
+"lon": 24.890833333333333,
+"alias": [
+"Roujany",
+"Rozhana",
+"Rozhanoy",
+"Rozhinoi",
+"Rozhinoy",
+"Rozshinoi",
+"Ruz'inoi",
+"Ruzhana",
+"Ruzhany",
+"Ruzhyn",
+"Ružany",
+"Różana"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 23
+},
+{
+"qid": "Q24065223",
+"type": "lieu",
+"nom": "Ruza",
+"notice": "cratère de Mars",
+"naissance": null,
+"mort": null,
+"lat": -34,
+"lon": 307.28,
+"alias": [
+"Ruza"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 2
+},
+{
+"qid": "Q193396",
+"type": "lieu",
+"nom": "Rouza",
+"notice": "ville de Russie",
+"naissance": null,
+"mort": null,
+"lat": 55.698888888889,
+"lon": 36.195277777778,
+"alias": [
+"Rouza",
+"Ruza"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 47
+},
+{
+"qid": "Q2088218",
+"type": "lieu",
+"nom": "Rouza",
+"notice": "river in Moscow Oblast, Russia",
+"naissance": null,
+"mort": null,
+"lat": 55.62825,
+"lon": 36.281306,
+"alias": [
+"Rouza",
+"Ruza",
+"Ruza River"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 27
+}
+],
+"personne|jozef poniatowski": [
+{
+"qid": "Q154382",
+"type": "personne",
+"nom": "Joseph-Antoine Poniatowski",
+"notice": "général polonais et maréchal d'empire",
+"naissance": 1763,
+"mort": 1813,
+"lat": null,
+"lon": null,
+"alias": [
+"Joseph Antoine Poniatowski",
+"Joseph-Antoine Poniatowski",
+"Jozef Antoni Poniatowski",
+"Józef Poniatowski",
+"Maréchal Poniatowski",
+"Prince Joseph Poniatowski"
+],
+"titres": [],
+"fonctions": [
+{
+"qid": "Q66201009",
+"debut": null,
+"fin": null
+}
+],
+"wikipedias": 49
+},
+{
+"qid": "Q11731173",
+"type": "personne",
+"nom": "Józef Poniatowski",
+"notice": "(1809-1855)",
+"naissance": 1809,
+"mort": 1855,
+"lat": null,
+"lon": null,
+"alias": [
+"Józef Poniatowski"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 1
+},
+{
+"qid": "Q598388",
+"type": "personne",
+"nom": "Joseph Poniatowski",
+"notice": "compositeur et ténor",
+"naissance": 1796,
+"mort": 1873,
+"lat": null,
+"lon": null,
+"alias": [
+"Giuseppe Poniatowski",
+"Joseph Poniatowski",
+"Jozef Michal Poniatowski",
+"Józef Michał Ksawery Franciszek Jan Poniatowski",
+"Józef Michał Poniatowski",
+"Józef Poniatowski"
+],
+"titres": [
+{
+"qid": "Q166886",
+"debut": null,
+"fin": null
+}
+],
+"fonctions": [
+{
+"qid": "Q21032519",
+"debut": null,
+"fin": null
+}
+],
+"wikipedias": 10
+},
+{
+"qid": "Q11731174",
+"type": "personne",
+"nom": "Józef Poniatowski",
+"notice": "(1762-1845)",
+"naissance": 1762,
+"mort": 1845,
+"lat": null,
+"lon": null,
+"alias": [
+"Józef Poniatowski"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 2
+}
+],
+"lieu|fominskoye": [
+{
+"qid": "Q4491573",
+"type": "lieu",
+"nom": "Fominskoye",
+"notice": "hameau russe",
+"naissance": null,
+"mort": null,
+"lat": 59.978328,
+"lon": 40.193121,
+"alias": [
+"Fominskoye"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 6
+},
+{
+"qid": "Q4491571",
+"type": "lieu",
+"nom": "Fominskoye, Totemsky District, Vologda Oblast",
+"notice": "hameau russe",
+"naissance": null,
+"mort": null,
+"lat": 59.7175,
+"lon": 42.08,
+"alias": [
+"Fominskoye",
+"Fominskoye, Totemsky District, Vologda Oblast"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 6
+},
+{
+"qid": "Q4491577",
+"type": "lieu",
+"nom": "Fominskoye rural settlement",
+"notice": "peuplement rural municipal russe",
+"naissance": null,
+"mort": null,
+"lat": 55.96361111,
+"lon": 42.36861111,
+"alias": [
+"Fominskoye rural settlement"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 2
+},
+{
+"qid": "Q13640888",
+"type": "lieu",
+"nom": "Fominskoye",
+"notice": "commune urbaine de Russie",
+"naissance": null,
+"mort": null,
+"lat": 57.840319,
+"lon": 39.577389,
+"alias": [
+"Fominskoye"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 3
+},
+{
+"qid": "Q18805346",
+"type": "lieu",
+"nom": "Fominskoïé",
+"notice": "hameau russe (oblast de Moscou)",
+"naissance": null,
+"mort": null,
+"lat": 56.1025,
+"lon": 37.585555555556,
+"alias": [
+"Fominskoe",
+"Fominskoye",
+"Fominskoïé"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 3
+},
+{
+"qid": "Q15276689",
+"type": "lieu",
+"nom": "Fominskoye",
+"notice": "village en Russie",
+"naissance": null,
+"mort": null,
+"lat": 57.28972,
+"lon": 64.35028,
+"alias": [
+"Fominskoye"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 5
+}
+],
+"lieu|peselina": [],
+"lieu|berwska": [],
+"lieu|montagne des moineaux": [],
+"personne|henri-jacques-guillaume clarke": [
+{
+"qid": "Q1351083",
+"type": "personne",
+"nom": "Henri-Jacques-Guillaume Clarke",
+"notice": "homme politique et diplomate français",
+"naissance": 1765,
+"mort": 1818,
+"lat": null,
+"lon": null,
+"alias": [
+"Henri Clarke",
+"Henri Jacques Guillaume Clarke",
+"Henri Jacques Guillaume Clarke de Feltre",
+"Henri-Jacques-Guillaume Clarke",
+"Henry Jacques Guillaume Clarke",
+"Maréchal Clarke"
+],
+"titres": [
+{
+"qid": "Q166886",
+"debut": null,
+"fin": null
+}
+],
+"fonctions": [
+{
+"qid": "Q121998",
+"debut": null,
+"fin": null
+},
+{
+"qid": "Q19018174",
+"debut": null,
+"fin": null
+},
+{
+"qid": "Q21032621",
+"debut": null,
+"fin": null
+}
+],
+"wikipedias": 12
+}
+],
+"personne|freville": [],
+"institution|espagnols": [
+{
+"qid": "Q160894",
+"type": "institution",
+"nom": "Espagnols",
+"notice": "citoyens de l'Espagne actuelle",
+"naissance": null,
+"mort": null,
+"lat": null,
+"lon": null,
+"alias": [
+"Espagnoles",
+"Espagnols",
+"People from Spain",
+"People of Spain",
+"Spain citizens",
+"Spain residents",
+"Spaniard",
+"Spaniards",
+"Spanish",
+"Spanish people",
+"the Spanish"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 90
+},
+{
+"qid": "Q66107741",
+"type": "institution",
+"nom": "Espagnols",
+"notice": "tableau de Louis Antoine Capdevielle",
+"naissance": null,
+"mort": null,
+"lat": null,
+"lon": null,
+"alias": [
+"Espagnols",
+"Spaniards"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 0
+},
+{
+"qid": "Q29862388",
+"type": "institution",
+"nom": "Espagnols jouant aux cartes",
+"notice": "peinture d'Alexandre-Gabriel Decamps",
+"naissance": null,
+"mort": null,
+"lat": null,
+"lon": null,
+"alias": [
+"Espagnols jouant aux cartes",
+"Les Catalans"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 0
+},
+{
+"qid": "Q16578781",
+"type": "institution",
+"nom": "Espagnols boliviens",
+"notice": "ethnic group; Spaniards of Bolivian ancestry",
+"naissance": null,
+"mort": null,
+"lat": null,
+"lon": null,
+"alias": [
+"Bolivian Spaniard",
+"Bolivian Spaniards",
+"Espagnols boliviens"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 4
+}
+],
+"institution|commission des biens": [
+{
+"qid": "Q2993886",
+"type": "institution",
+"nom": "Conseil du patrimoine culturel du Québec",
+"notice": "advisory body to the minister of Culture et des Communications du Québec",
+"naissance": null,
+"mort": null,
+"lat": null,
+"lon": null,
+"alias": [
+"CPCQ",
+"Commission des biens culturels du Québec",
+"Commission des monuments et des sites historiques et artistiques",
+"Conseil du patrimoine culturel du Québec"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 1
+}
+],
+"institution|division saint-hilaire": [],
+"personne|saint-hilaire": [],
+"institution|division de grosse cavalerie de nansouty": [],
+"institution|sept regiments de cavalerie legere de la division montbrun": [],
+"institution|division du general dupas": [],
+"institution|cour de stuttgart": [],
+"institution|armee saxonne": [
+{
+"qid": "Q320847",
+"type": "institution",
+"nom": "Armée saxonne",
+"notice": "military unit",
+"naissance": null,
+"mort": null,
+"lat": null,
+"lon": null,
+"alias": [
+"Armée saxonne",
+"Royal Saxon Army"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 13
+}
+],
+"institution|armee bavaroise": [
+{
+"qid": "Q533265",
+"type": "institution",
+"nom": "Armée bavaroise",
+"notice": "army",
+"naissance": null,
+"mort": null,
+"lat": null,
+"lon": null,
+"alias": [
+"Armee bavaroise",
+"Armée bavaroise",
+"Bavarian Army"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 17
+}
+],
+"lieu|donauworth": [
+{
+"qid": "Q53742",
+"type": "lieu",
+"nom": "Donauwörth",
+"notice": "commune allemande",
+"naissance": null,
+"mort": null,
+"lat": 48.71843055555556,
+"lon": 10.776988888888889,
+"alias": [
+"Donauwoerth",
+"Donauwörth"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 64
+},
+{
+"qid": "Q49277407",
+"type": "lieu",
+"nom": "Donauwörth",
+"notice": "district capital",
+"naissance": null,
+"mort": null,
+"lat": 48.71804,
+"lon": 10.7793,
+"alias": [
+"Donauwörth"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 1
+},
+{
+"qid": "Q1207655",
+"type": "lieu",
+"nom": "arrondissement de Donauwörth",
+"notice": "former district of Germany",
+"naissance": null,
+"mort": null,
+"lat": 48.7599,
+"lon": 10.821,
+"alias": [
+"Donauwörth",
+"Donauwörth district",
+"Landkreis Donauwörth",
+"arrondissement de Donauwörth"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 1
+},
+{
+"qid": "Q12692468",
+"type": "lieu",
+"nom": "Donauworth-Genderkingen airfield",
+"notice": "aérodrome en Allemagne",
+"naissance": null,
+"mort": null,
+"lat": 48.70283333333333,
+"lon": 10.851,
+"alias": [
+"Donauworth-Genderkingen airfield",
+"EDMQ"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 3
+},
+{
+"qid": "Q760524",
+"type": "lieu",
+"nom": "Augsburger Allgemeine",
+"notice": "quotidien régional allemand",
+"naissance": null,
+"mort": null,
+"lat": 48.3959,
+"lon": 10.9209,
+"alias": [
+"Augsburger Allgemeine"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 8
+}
+],
+"personne|andre massena": [
+{
+"qid": "Q242609",
+"type": "personne",
+"nom": "André Masséna",
+"notice": "général français",
+"naissance": 1758,
+"mort": 1817,
+"lat": null,
+"lon": null,
+"alias": [
+"Andre Massena",
+"André Masséna",
+"Général Masséna",
+"Maréchal Masséna",
+"Masséna"
+],
+"titres": [
+{
+"qid": "Q166886",
+"debut": null,
+"fin": null
+}
+],
+"fonctions": [
+{
+"qid": "Q28226953",
+"debut": "1803-07-28",
+"fin": "1807-12-31"
+},
+{
+"qid": "Q62083686",
+"debut": null,
+"fin": null
+},
+{
+"qid": "Q21034738",
+"debut": null,
+"fin": null
+}
+],
+"wikipedias": 50
+}
+],
+"institution|contingent de bade": [],
+"lieu|grand-duche de hesse": [
+{
+"qid": "Q20135",
+"type": "lieu",
+"nom": "grand-duché de Hesse",
+"notice": "ancien État germanique, de 1806 à 1918",
+"naissance": null,
+"mort": null,
+"lat": 49.8667,
+"lon": 8.65,
+"alias": [
+"Grand Duchy of Hesse",
+"Grand Duchy of Hesse and by Rhine",
+"Großherzogtum Hessen",
+"Hesse",
+"Hesse and by Rhine",
+"Hesse-Darmstadt",
+"grand-duché de Hesse",
+"grand-duché de Hesse-Darmstadt"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 43
+}
+],
+"lieu|bad mergentheim": [
+{
+"qid": "Q61942",
+"type": "lieu",
+"nom": "Bad Mergentheim",
+"notice": "commune allemande",
+"naissance": null,
+"mort": null,
+"lat": 49.490833333333335,
+"lon": 9.773055555555555,
+"alias": [
+"Bad Mergentheim",
+"Mariendal",
+"Mergentheim"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 54
+},
+{
+"qid": "Q31897574",
+"type": "lieu",
+"nom": "Bad Mergentheim",
+"notice": "établissement humain en Allemagne",
+"naissance": null,
+"mort": null,
+"lat": 49.490829,
+"lon": 9.773167,
+"alias": [
+"Bad Mergentheim"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 3
+},
+{
+"qid": "Q95455573",
+"type": "lieu",
+"nom": "Bad Mergentheim Kurpark",
+"notice": "ancienne gare ferroviaire allemande",
+"naissance": null,
+"mort": null,
+"lat": 49.49354,
+"lon": 9.79129,
+"alias": [
+"Bad Mergentheim Kurpark",
+"gare de Bad Mergentheim Kurpark"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 1
+},
+{
+"qid": "Q9378494",
+"type": "lieu",
+"nom": "Bad Mergentheim VVG",
+"notice": "agreed administrative community in the district Main-Tauber-Kreis, Baden-Württemberg, Germany",
+"naissance": null,
+"mort": null,
+"lat": 49.490404,
+"lon": 9.773054,
+"alias": [
+"Bad Mergentheim VVG"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 3
+},
+{
+"qid": "Q2570800",
+"type": "lieu",
+"nom": "Bad Mergentheim Wildlife Park",
+"notice": "German zoo",
+"naissance": null,
+"mort": null,
+"lat": 49.4683,
+"lon": 9.79694,
+"alias": [
+"Bad Mergentheim Wildlife Park"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 4
+},
+{
+"qid": "Q30134223",
+"type": "lieu",
+"nom": "Bad Mergentheim",
+"notice": "protected landscape area in Baden-Württemberg, Germany",
+"naissance": null,
+"mort": null,
+"lat": 49.455977261,
+"lon": 9.7763407075069,
+"alias": [
+"Bad Mergentheim"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 2
+}
+],
+"lieu|riviere lech": [
+{
+"qid": "Q22426960",
+"type": "lieu",
+"nom": "Rivière Lechasseur",
+"notice": "watercourse in Quebec, Canada",
+"naissance": null,
+"mort": null,
+"lat": 50.30015,
+"lon": -63.83194,
+"alias": [
+"Rivière Lechasseur"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 1
+}
+],
+"lieu|plzen": [
+{
+"qid": "Q43453",
+"type": "lieu",
+"nom": "Pilsen",
+"notice": "ville tchèque en Bohême occidentale",
+"naissance": null,
+"mort": null,
+"lat": 49.741388888889,
+"lon": 13.3825,
+"alias": [
+"Pilsen",
+"Plzeň"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 120
+},
+{
+"qid": "Q46070",
+"type": "lieu",
+"nom": "région de Pilsen",
+"notice": "kraj (région) de la République tchèque",
+"naissance": null,
+"mort": null,
+"lat": 49.7,
+"lon": 13.2,
+"alias": [
+"Pilsen",
+"Plzen",
+"Plzensky Kraj",
+"Plzeň",
+"Plzeň Region",
+"Plzeňský kraj",
+"Région de Plzen",
+"Région de Plzeň",
+"région de Pilsen"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 75
+},
+{
+"qid": "Q948831",
+"type": "lieu",
+"nom": "Plzeňský Prazdroj",
+"notice": "Czech brewery company",
+"naissance": null,
+"mort": null,
+"lat": 49.7476944,
+"lon": 13.387356,
+"alias": [
+"Měšťanský pivovar Plzeň",
+"Pilsner Urquell Brewery",
+"Plzensky Prazdroj as",
+"Plzeňský Prazdroj",
+"Plzeňský prazdroj"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 12
+},
+{
+"qid": "Q110186317",
+"type": "lieu",
+"nom": "Plzeň",
+"notice": "cadastral area in Plzeň-City District",
+"naissance": null,
+"mort": null,
+"lat": 49.73823702569839,
+"lon": 13.374496430668255,
+"alias": [
+"Plzeň"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 0
+},
+{
+"qid": "Q12045685",
+"type": "lieu",
+"nom": "Plzeňské Předměstí",
+"notice": "neighborhood of Rokycany",
+"naissance": null,
+"mort": null,
+"lat": 49.7389,
+"lon": 13.5786,
+"alias": [
+"Plzeňské Předměstí"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 2
+},
+{
+"qid": "Q266036",
+"type": "lieu",
+"nom": "District de Plzeň-sever",
+"notice": "district of the Czech Republic",
+"naissance": null,
+"mort": null,
+"lat": 49.7475,
+"lon": 13.3775,
+"alias": [
+"District de Plzeň-sever",
+"Plzeň-North District"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 42
+}
+],
+"lieu|cham": [
+{
+"qid": "Q257859",
+"type": "lieu",
+"nom": "Cham",
+"notice": "ville d'Allemagne",
+"naissance": null,
+"mort": null,
+"lat": 49.218333333333334,
+"lon": 12.665833333333333,
+"alias": [
+"Cham",
+"Cham (Oberpfalz)",
+"Cham, Germany"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 50
+},
+{
+"qid": "Q69235",
+"type": "lieu",
+"nom": "Cham",
+"notice": "commune suisse du canton de Zoug",
+"naissance": null,
+"mort": null,
+"lat": 47.180277777778,
+"lon": 8.4594444444444,
+"alias": [
+"Cham",
+"Cham (Switzerland)",
+"Cham ZG",
+"Cham, Switzerland"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 47
+},
+{
+"qid": "Q165090",
+"type": "lieu",
+"nom": "Chambéry",
+"notice": "ville et commune française (chef-lieu du département de la Savoie)",
+"naissance": null,
+"mort": null,
+"lat": 45.566388888889,
+"lon": 5.9208333333333,
+"alias": [
+"Chambéry"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 90
+},
+{
+"qid": "Q192378",
+"type": "lieu",
+"nom": "Champigny-sur-Marne",
+"notice": "commune française du département du Val-de-Marne",
+"naissance": null,
+"mort": null,
+"lat": 48.817222222222,
+"lon": 2.5155555555556,
+"alias": [
+"Champigny-la-Bataille",
+"Champigny-sur-Marne"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 67
+},
+{
+"qid": "Q83236",
+"type": "lieu",
+"nom": "Chamonix-Mont-Blanc",
+"notice": "commune française du département de la Haute-Savoie",
+"naissance": null,
+"mort": null,
+"lat": 45.922222222222,
+"lon": 6.8688888888889,
+"alias": [
+"Argentières",
+"Chamonix",
+"Chamonix-Mont-Blanc",
+"Chamouni",
+"Chamouny"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 104
+}
+],
+"lieu|innsbruck": [
+{
+"qid": "Q1735",
+"type": "lieu",
+"nom": "Innsbruck",
+"notice": "capitale du Land du Tyrol, Autriche",
+"naissance": null,
+"mort": null,
+"lat": 47.268333333333,
+"lon": 11.393333333333,
+"alias": [
+"Innsbruck",
+"Innsbruck Stadt",
+"Landeshauptstadt Innsbruck"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 150
+},
+{
+"qid": "Q18412690",
+"type": "lieu",
+"nom": "Innsbruck",
+"notice": "établissement humain en Autriche",
+"naissance": null,
+"mort": null,
+"lat": 47.26694444,
+"lon": 11.39472222,
+"alias": [
+"Innsbruck"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 2
+},
+{
+"qid": "Q24064968",
+"type": "lieu",
+"nom": "Innsbruck",
+"notice": "cratère de Mars",
+"naissance": null,
+"mort": null,
+"lat": -6.39,
+"lon": 320.04,
+"alias": [
+"Innsbruck"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 2
+},
+{
+"qid": "Q9636",
+"type": "lieu",
+"nom": "Jeux olympiques d'hiver de 1964",
+"notice": "édition des JO d'hiver à Innsbruck (Autriche)",
+"naissance": null,
+"mort": null,
+"lat": 47.246667,
+"lon": 11.399722,
+"alias": [
+"1964 Winter Olympics",
+"Innsbruck 1964",
+"Jeux olympiques d'hiver de 1964"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 74
+},
+{
+"qid": "Q699582",
+"type": "lieu",
+"nom": "district d'Innsbruck-Land",
+"notice": "district d'Autriche",
+"naissance": null,
+"mort": null,
+"lat": 47.2,
+"lon": 11.4,
+"alias": [
+"Innsbruck-Land District",
+"district d'Innsbruck-Land"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 41
+}
+],
+"lieu|cheb": [
+{
+"qid": "Q193719",
+"type": "lieu",
+"nom": "Egra",
+"notice": "ville tchèque",
+"naissance": null,
+"mort": null,
+"lat": 50.079759165169,
+"lon": 12.373995588434,
+"alias": [
+"Cheb",
+"Cheb/Egra",
+"Eger",
+"Egra",
+"Egra/Cheb"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 64
+},
+{
+"qid": "Q56413729",
+"type": "lieu",
+"nom": "Egra",
+"notice": "core part of Cheb",
+"naissance": null,
+"mort": null,
+"lat": 50.079759165,
+"lon": 12.373995588,
+"alias": [
+"Cheb",
+"Eger",
+"Egra"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 1
+},
+{
+"qid": "Q628280",
+"type": "lieu",
+"nom": "Cheb",
+"notice": "okres (district) de Karlovy Vary, République tchèque",
+"naissance": null,
+"mort": null,
+"lat": 50.077777777778,
+"lon": 12.375833333333,
+"alias": [
+"Cheb",
+"Cheb District",
+"District de Cheb"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 42
+},
+{
+"qid": "Q14600429",
+"type": "lieu",
+"nom": "Cheb",
+"notice": "cratère de Mars",
+"naissance": null,
+"mort": null,
+"lat": -24.2,
+"lon": 340.56,
+"alias": [
+"Cheb"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 3
+}
+],
+"lieu|riviere regen": [],
+"personne|dominique joseph rene vandamme": [
+{
+"qid": "Q506328",
+"type": "personne",
+"nom": "Dominique-Joseph René Vandamme",
+"notice": "général français",
+"naissance": 1770,
+"mort": 1830,
+"lat": null,
+"lon": null,
+"alias": [
+"Dominique René d'Unebourg Vandamme",
+"Dominique Vandamme",
+"Dominique-Joseph Rene Vandamme",
+"Dominique-Joseph René Vandamme",
+"Général Vandamme"
+],
+"titres": [
+{
+"qid": "Q3519259",
+"debut": null,
+"fin": null
+}
+],
+"fonctions": [
+{
+"qid": "Q21034738",
+"debut": null,
+"fin": null
+}
+],
+"wikipedias": 24
+}
+],
+"personne|francois joseph lefebvre": [
+{
+"qid": "Q83808",
+"type": "personne",
+"nom": "François-Joseph Lefebvre",
+"notice": "général français",
+"naissance": 1755,
+"mort": 1820,
+"lat": null,
+"lon": null,
+"alias": [
+"Duc de Dantzig",
+"Francois Joseph Lefebvre",
+"François Joseph Lefebvre",
+"François Joseph Lefèbvre",
+"François-Joseph Lefebvre",
+"François-Joseph Lefèbvre",
+"Maréchal Lefebvre"
+],
+"titres": [
+{
+"qid": "Q166886",
+"debut": null,
+"fin": null
+}
+],
+"fonctions": [
+{
+"qid": "Q65738751",
+"debut": null,
+"fin": null
+},
+{
+"qid": "Q21032621",
+"debut": null,
+"fin": null
+},
+{
+"qid": "Q21032677",
+"debut": null,
+"fin": null
+},
+{
+"qid": "Q21034738",
+"debut": null,
+"fin": null
+},
+{
+"qid": "Q907444",
+"debut": "1799",
+"fin": "1800"
+}
+],
+"wikipedias": 33
+},
+{
+"qid": "Q3083461",
+"type": "personne",
+"nom": "François-Joseph Lefebvre-Cayet",
+"notice": "personnalité politique française",
+"naissance": 1748,
+"mort": 1811,
+"lat": null,
+"lon": null,
+"alias": [
+"François-Joseph Lefebvre-Cayet"
+],
+"titres": [],
+"fonctions": [
+{
+"qid": "Q28226953",
+"debut": "1799-12-25",
+"fin": "1804-07-01"
+},
+{
+"qid": "Q21032611",
+"debut": null,
+"fin": null
+}
+],
+"wikipedias": 1
+}
+],
+"lieu|dachau": [
+{
+"qid": "Q7077",
+"type": "lieu",
+"nom": "Dachau",
+"notice": "ville d'Allemagne",
+"naissance": null,
+"mort": null,
+"lat": 48.260277777778,
+"lon": 11.434166666667,
+"alias": [
+"Dachau"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 81
+},
+{
+"qid": "Q151198",
+"type": "lieu",
+"nom": "camp de concentration de Dachau",
+"notice": "camp de concentration nazi en Bavière (1933-1945)",
+"naissance": null,
+"mort": null,
+"lat": 48.2699,
+"lon": 11.4683,
+"alias": [
+"Camp de Dachau",
+"Da.",
+"Dachau",
+"Dachau concentration camp",
+"KL Dachau",
+"KZ Dachau",
+"camp de concentration de Dachau"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 66
+},
+{
+"qid": "Q33216123",
+"type": "lieu",
+"nom": "Dachau-Schleißheimer Kanal",
+"notice": "",
+"naissance": null,
+"mort": null,
+"lat": 48.2506,
+"lon": 11.5548,
+"alias": [
+"Dachau-Schleißheimer Kanal"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 1
+},
+{
+"qid": "Q52185393",
+"type": "lieu",
+"nom": "Dachau Stadt",
+"notice": "gare ferroviaire allemande",
+"naissance": null,
+"mort": null,
+"lat": 48.260277777778,
+"lon": 11.434166666667,
+"alias": [
+"Dachau Stadt",
+"Dachau Stadt railway stop",
+"Dachau Stadt station",
+"gare de Dachau Stadt"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 4
+},
+{
+"qid": "Q565682",
+"type": "lieu",
+"nom": "tribunal militaire de Dachau",
+"notice": "series of war crimes trials by U.S. military tribunal",
+"naissance": null,
+"mort": null,
+"lat": 48.2699,
+"lon": 11.4683,
+"alias": [
+"Dachau Trials",
+"Tribunal militaire international de dachau",
+"tribunal militaire de Dachau"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 14
+}
+],
+"evenement|insurrection tyrolienne de 1809": [],
+"lieu|dillingen an der donau": [
+{
+"qid": "Q494702",
+"type": "lieu",
+"nom": "Dillingen",
+"notice": "ville d'Allemagne",
+"naissance": null,
+"mort": null,
+"lat": 48.57694444444444,
+"lon": 10.49388888888889,
+"alias": [
+"Dillingen",
+"Dillingen an der Donau",
+"Dillingen/Donau"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 54
+},
+{
+"qid": "Q31954161",
+"type": "lieu",
+"nom": "Dillingen an der Donau",
+"notice": "",
+"naissance": null,
+"mort": null,
+"lat": 48.58153,
+"lon": 10.49527,
+"alias": [
+"Dillingen an der Donau"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 1
+},
+{
+"qid": "Q10417",
+"type": "lieu",
+"nom": "Landkreis Dillingen an der Donau",
+"notice": "division administrative de Bavière, en Allemagne",
+"naissance": null,
+"mort": null,
+"lat": 48.58,
+"lon": 10.42,
+"alias": [
+"Dillingen",
+"Dillingen (district)",
+"Dillingen District",
+"Dillingen on the Danube District",
+"Landkreis Dillingen an der Donau"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 47
+}
+],
+"lieu|braunau am inn": [
+{
+"qid": "Q131128",
+"type": "lieu",
+"nom": "Braunau am Inn",
+"notice": "commune autrichienne",
+"naissance": null,
+"mort": null,
+"lat": 48.258333333333,
+"lon": 13.033333333333,
+"alias": [
+"Braunau am Inn",
+"Braunau sur Inn"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 85
+},
+{
+"qid": "Q255626",
+"type": "lieu",
+"nom": "district de Braunau am Inn",
+"notice": "district d'Autriche",
+"naissance": null,
+"mort": null,
+"lat": 48.131,
+"lon": 13.109,
+"alias": [
+"Braunau District",
+"district de Braunau am Inn"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 38
+},
+{
+"qid": "Q21880244",
+"type": "lieu",
+"nom": "Braunau am Inn",
+"notice": "locality in Braunau District",
+"naissance": null,
+"mort": null,
+"lat": 48.258,
+"lon": 13.04111,
+"alias": [
+"Braunau am Inn"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 1
+},
+{
+"qid": "Q360607",
+"type": "lieu",
+"nom": "Monument contre la guerre et le fascisme",
+"notice": "building in Braunau am Inn, Upper Austria, Austria",
+"naissance": null,
+"mort": null,
+"lat": 48.256388888889,
+"lon": 13.036111111111,
+"alias": [
+"Adolf Hitler's Geburtshaus",
+"Adolf Hitler's birth house",
+"Adolf Hitler's birthplace",
+"Adolf-Hitler-Geburtshaus",
+"Birth House of Adolf Hitler",
+"Le monument contre la guerre et le fascisme",
+"Monument contre la guerre et le fascisme"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 8
+},
+{
+"qid": "Q118399186",
+"type": "lieu",
+"nom": "Braunau am Inn",
+"notice": "cadastral community in Braunau District",
+"naissance": null,
+"mort": null,
+"lat": 48.258,
+"lon": 13.049,
+"alias": [
+"Braunau am Inn"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 0
+}
+],
+"institution|empire d'autriche": [
+{
+"qid": "Q131964",
+"type": "institution",
+"nom": "empire d'Autriche",
+"notice": "État historique en Europe centrale, de 1804 à 1867",
+"naissance": null,
+"mort": null,
+"lat": 48.2,
+"lon": 16.35,
+"alias": [
+"Austria",
+"Austrian Empire",
+"Autriche",
+"Empire autrichien",
+"empire d'Autriche",
+"empire d’Autriche"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 105
+},
+{
+"qid": "Q28513",
+"type": "institution",
+"nom": "Autriche-Hongrie",
+"notice": "ancien État d'Europe centrale, de 1867 à 1918",
+"naissance": null,
+"mort": null,
+"lat": 48.2075,
+"lon": 16.365,
+"alias": [
+"Austria",
+"Austria Hungary",
+"Austria-Hungary",
+"Austria–Hungary",
+"Austro-Hungarian Empire",
+"Austro-Hungarian Monarchy",
+"Autriche-Hongrie",
+"Dual Monarchy",
+"Empire austro-hongrois",
+"Empire autrichien",
+"Monarchy of Austria-Hungary",
+"Monarchy of Austria–Hungary",
+"The Kingdoms and Lands Represented in the Imperial Council and the Lands of the Holy Hungarian Crown of St. Stephen",
+"austro-hongrois",
+"austro-hongroise",
+"empire d'Autriche-Hongrie",
+"empire d’Autriche-Hongrie",
+"monarchie danubienne"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 148
+}
+],
+"lieu|lobau": [
+{
+"qid": "Q987188",
+"type": "lieu",
+"nom": "Lubawa",
+"notice": "commune polonaise",
+"naissance": null,
+"mort": null,
+"lat": 53.505,
+"lon": 19.751666666666665,
+"alias": [
+"Lubawa",
+"Löbau",
+"Löbau an der Welle",
+"Löbau in Westpreußen"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 38
+},
+{
+"qid": "Q156768",
+"type": "lieu",
+"nom": "Löbau",
+"notice": "commune allemande",
+"naissance": null,
+"mort": null,
+"lat": 51.094444444444,
+"lon": 14.666666666667,
+"alias": [
+"Loebau",
+"Löbau"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 47
+},
+{
+"qid": "Q263630",
+"type": "lieu",
+"nom": "Lobau",
+"notice": "zone marécageuse du Danube en Autriche",
+"naissance": null,
+"mort": null,
+"lat": 48.1833,
+"lon": 16.5167,
+"alias": [
+"Lobau"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 16
+},
+{
+"qid": "Q1879591",
+"type": "lieu",
+"nom": "Löbauer Berg",
+"notice": "montagne allemande",
+"naissance": null,
+"mort": null,
+"lat": 51.090833333333,
+"lon": 14.6925,
+"alias": [
+"Löbauer Berg"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 7
+},
+{
+"qid": "Q160147",
+"type": "lieu",
+"nom": "Löbauer Wasser",
+"notice": "rivière d’Allemagne",
+"naissance": null,
+"mort": null,
+"lat": 51.2792,
+"lon": 14.5644,
+"alias": [
+"Löbauer Wasser"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 5
+}
+],
+"lieu|aspern": [
+{
+"qid": "Q93854",
+"type": "lieu",
+"nom": "Aspern",
+"notice": "Part of Donaustadt, Vienna, Austria",
+"naissance": null,
+"mort": null,
+"lat": 48.217778,
+"lon": 16.483333,
+"alias": [
+"Aspern"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 17
+},
+{
+"qid": "Q1773103",
+"type": "lieu",
+"nom": null,
+"notice": "lac en Norvège",
+"naissance": null,
+"mort": null,
+"lat": 59.16722222,
+"lon": 11.70638889,
+"alias": [],
+"titres": [],
+"fonctions": [],
+"wikipedias": 9
+},
+{
+"qid": "Q736650",
+"type": "lieu",
+"nom": "Asperner Friedhof",
+"notice": "cemetery",
+"naissance": null,
+"mort": null,
+"lat": 48.216388888889,
+"lon": 16.48,
+"alias": [
+"Asperner Friedhof"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 2
+}
+],
+"personne|jean lannes": [
+{
+"qid": "Q273032",
+"type": "personne",
+"nom": "Jean Lannes",
+"notice": "maréchal d'Empire",
+"naissance": 1769,
+"mort": 1809,
+"lat": null,
+"lon": null,
+"alias": [
+"Jean Lannes",
+"Jean Lannes, 1st Duke of Montebello",
+"Jean Lannes, Duc de Montebello",
+"Maréchal Lannes"
+],
+"titres": [
+{
+"qid": "Q166886",
+"debut": null,
+"fin": null
+}
+],
+"fonctions": [
+{
+"qid": "Q26262089",
+"debut": null,
+"fin": null
+}
+],
+"wikipedias": 51
+}
+],
+"personne|jean-marie-pierre-francois dorsenne": [],
+"personne|franz xaver weber": [],
+"lieu|villach": [
+{
+"qid": "Q483522",
+"type": "lieu",
+"nom": "Villach",
+"notice": "commune autrichienne",
+"naissance": null,
+"mort": null,
+"lat": 46.616666666667,
+"lon": 13.833333333333,
+"alias": [
+"Villach"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 88
+},
+{
+"qid": "Q112203",
+"type": "lieu",
+"nom": "Villachiara",
+"notice": "commune italienne",
+"naissance": null,
+"mort": null,
+"lat": 45.35,
+"lon": 9.9333333333333,
+"alias": [
+"Villachiara"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 48
+},
+{
+"qid": "Q660264",
+"type": "lieu",
+"nom": "district de Villach-Land",
+"notice": "district d'Autriche",
+"naissance": null,
+"mort": null,
+"lat": 46.624,
+"lon": 13.724,
+"alias": [
+"Bezirk Villach-Land",
+"Okrože Beljak",
+"Villach-Land District",
+"district de Villach-Land"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 39
+},
+{
+"qid": "Q21863743",
+"type": "lieu",
+"nom": "Villach",
+"notice": "settlement and capital of Villach Munipality in Austria",
+"naissance": null,
+"mort": null,
+"lat": 46.610277777778,
+"lon": 13.855833333333,
+"alias": [
+"Villach"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 1
+},
+{
+"qid": "Q663743",
+"type": "lieu",
+"nom": "Stadthalle Villach",
+"notice": "indoor sporting arena/hockey stadium in Villach, Austria",
+"naissance": null,
+"mort": null,
+"lat": 46.6139,
+"lon": 13.8314,
+"alias": [
+"Stadthalle Villach",
+"Villacher Stadthalle"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 5
+}
+],
+"lieu|bruck an der mur": [
+{
+"qid": "Q259893",
+"type": "lieu",
+"nom": "Bruck an der Mur",
+"notice": "commune autrichienne",
+"naissance": null,
+"mort": null,
+"lat": 47.410555555556,
+"lon": 15.268611111111,
+"alias": [
+"Bruck an der Mur"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 61
+},
+{
+"qid": "Q31892983",
+"type": "lieu",
+"nom": "Bruck an der Mur",
+"notice": "quarter in Bruck-Mürzzuschlag District",
+"naissance": null,
+"mort": null,
+"lat": 47.41026,
+"lon": 15.26276,
+"alias": [
+"Bruck an der Mur"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 1
+},
+{
+"qid": "Q660351",
+"type": "lieu",
+"nom": "district de Bruck an der Mur",
+"notice": "ancien district d'Autriche",
+"naissance": null,
+"mort": null,
+"lat": 47.5,
+"lon": 15.289,
+"alias": [
+"Bezirk Bruck an der Mur",
+"Bruck an der Mur District",
+"district de Bruck an der Mur"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 25
+},
+{
+"qid": "Q137002111",
+"type": "lieu",
+"nom": null,
+"notice": "cadastral municipality in Bruck-Mürzzuschlag District",
+"naissance": null,
+"mort": null,
+"lat": 47.39823,
+"lon": 15.26782,
+"alias": [],
+"titres": [],
+"fonctions": [],
+"wikipedias": 0
+}
+],
+"lieu|celje": [
+{
+"qid": "Q1012",
+"type": "lieu",
+"nom": "Celje",
+"notice": "ville de Slovénie",
+"naissance": null,
+"mort": null,
+"lat": 46.22909194,
+"lon": 15.264128741,
+"alias": [
+"Celje"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 83
+},
+{
+"qid": "Q3441823",
+"type": "lieu",
+"nom": "Celje",
+"notice": "Municipalité urbaine",
+"naissance": null,
+"mort": null,
+"lat": 46.23333333,
+"lon": 15.26666667,
+"alias": [
+"Celje",
+"Celje city municipality",
+"City Municipality of Celje"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 28
+},
+{
+"qid": "Q1890342",
+"type": "lieu",
+"nom": "Čelje",
+"notice": "village in southwestern Slovenia",
+"naissance": null,
+"mort": null,
+"lat": 45.580186,
+"lon": 14.167442,
+"alias": [
+"Čelje"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 14
+}
+],
+"lieu|maribor": [
+{
+"qid": "Q1010",
+"type": "lieu",
+"nom": "Maribor",
+"notice": "ville de Slovénie",
+"naissance": null,
+"mort": null,
+"lat": 46.55,
+"lon": 15.633333333333,
+"alias": [
+"Maribor"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 105
+},
+{
+"qid": "Q3435104",
+"type": "lieu",
+"nom": "Maribor",
+"notice": "city municipality of Slovenia",
+"naissance": null,
+"mort": null,
+"lat": 46.55,
+"lon": 15.65,
+"alias": [
+"City Municipality of Maribor",
+"Marburg",
+"Maribor",
+"Maribor City Municipality",
+"Mesta občina Maribor"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 30
+},
+{
+"qid": "Q12798937",
+"type": "lieu",
+"nom": "Maribor Cemetery",
+"notice": "cemetery in Maribor, Slovenia",
+"naissance": null,
+"mort": null,
+"lat": 46.55005528,
+"lon": 15.66464443,
+"alias": [
+"Maribor Cemetery",
+"Pobrežje Cemetery"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 3
+}
+],
+"institution|armee autrichienne de l'archiduc charles": [],
+"lieu|danube, grand bras pres d'ebersdorf": [],
+"institution|ministere des relations exterieures de france": [],
+"personne|steube, ministre de wurtemberg": [],
+"lieu|wurtemberg": [
+{
+"qid": "Q159626",
+"type": "lieu",
+"nom": "Wurtemberg",
+"notice": "ancien territoire germanique",
+"naissance": null,
+"mort": null,
+"lat": 48.7786,
+"lon": 9.17944,
+"alias": [
+"Wurtemberg",
+"Wurttemberg",
+"Würtemberg",
+"Württemberg"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 57
+},
+{
+"qid": "Q159631",
+"type": "lieu",
+"nom": "royaume du Wurtemberg",
+"notice": "royaume d'Europe centrale de 1806 à 1918, partie de l'Empire allemand après janvier 1871",
+"naissance": null,
+"mort": null,
+"lat": 48.7775,
+"lon": 9.18,
+"alias": [
+"Kingdom of Württemberg",
+"Royaume de Wurtemberg",
+"Royaume du Württemberg",
+"Wurtemberg",
+"Württemberg",
+"royaume du Wurtemberg"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 54
+},
+{
+"qid": "Q985",
+"type": "lieu",
+"nom": "Bade-Wurtemberg",
+"notice": "land (État fédéré) d'Allemagne",
+"naissance": null,
+"mort": null,
+"lat": 48.537777777778,
+"lon": 9.0411111111111,
+"alias": [
+"BaWü",
+"Bade-Wurtemberg",
+"Baden-Württemberg",
+"Land Baden-Württemberg",
+"The Länd"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 183
+},
+{
+"qid": "Q262733",
+"type": "lieu",
+"nom": "Wurtemberg-Hohenzollern",
+"notice": "ancien Land allemand",
+"naissance": null,
+"mort": null,
+"lat": 48.51666667,
+"lon": 9.05,
+"alias": [
+"Wurtemberg-Hohenzollern",
+"Württemberg-Hohenzollern"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 30
+}
+],
+"personne|de souza": [],
+"personne|ministre du portugal a berlin en 1804": [],
+"personne|ahmed al-jazzar": [],
+"lieu|al-arish": [
+{
+"qid": "Q238452",
+"type": "lieu",
+"nom": "El-Arich",
+"notice": "ville du Gouvernorat du Sinaï Nord, Égypte",
+"naissance": null,
+"mort": null,
+"lat": 31.133333333333,
+"lon": 33.8,
+"alias": [
+"Al Arish",
+"Arish",
+"El Arich",
+"El-Arich",
+"El-Arisch",
+"El-Arish",
+"al-ʿArīš",
+"el-ʻArīsh",
+"ʻArish"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 53
+},
+{
+"qid": "Q4705028",
+"type": "lieu",
+"nom": "Al-ʽArish",
+"notice": "human settlement in Qatar",
+"naissance": null,
+"mort": null,
+"lat": 26.0551,
+"lon": 51.0891,
+"alias": [
+"Al 'Arish",
+"Al Areesh",
+"Al Arish",
+"Al `Arish",
+"Al-ʽArish"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 9
+},
+{
+"qid": "Q12247075",
+"type": "lieu",
+"nom": "Al-Arishah Subdistrict",
+"notice": "Al-Arishah Subdistrict article",
+"naissance": null,
+"mort": null,
+"lat": 36.224166666667,
+"lon": 40.489722222222,
+"alias": [
+"Al-Arishah Subdistrict"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 10
+},
+{
+"qid": "Q19903219",
+"type": "lieu",
+"nom": "Al-Arishah",
+"notice": "village in Syria",
+"naissance": null,
+"mort": null,
+"lat": 36.2475,
+"lon": 40.761944444444,
+"alias": [
+"Al-Arishah"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 7
+},
+{
+"qid": "Q28714434",
+"type": "lieu",
+"nom": "Al-Arish Mosque, Medina",
+"notice": "A historic mosque in Medina",
+"naissance": null,
+"mort": null,
+"lat": 23.775,
+"lon": 38.7933,
+"alias": [
+"Al-Arish Mosque",
+"Al-Arish Mosque, Medina"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 6
+},
+{
+"qid": "Q138181465",
+"type": "lieu",
+"nom": "Al Arish University Mosque",
+"notice": "Mosque in Egypt",
+"naissance": null,
+"mort": null,
+"lat": 31.1341887,
+"lon": 33.8260729,
+"alias": [
+"Al Arish University Mosque"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 0
+}
+],
+"institution|mamelouks": [
+{
+"qid": "Q248786",
+"type": "institution",
+"nom": "Baharites",
+"notice": "Dynasty of Egyptian monarchs",
+"naissance": null,
+"mort": null,
+"lat": null,
+"lon": null,
+"alias": [
+"Baharites",
+"Bahri dynasty",
+"Bahrite",
+"Bahriți",
+"Mamelouks du fleuve"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 33
+},
+{
+"qid": "Q3284973",
+"type": "institution",
+"nom": "Mamelouks de la Garde impériale",
+"notice": "military unit",
+"naissance": null,
+"mort": null,
+"lat": null,
+"lon": null,
+"alias": [
+"Mamelouks de la Garde impériale",
+"Mamelukes of the Imperial Guard"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 8
+}
+],
+"lieu|qatiya": [
+{
+"qid": "Q16888144",
+"type": "lieu",
+"nom": "Katia",
+"notice": "établissement humain en Égypte",
+"naissance": null,
+"mort": null,
+"lat": 30.9667,
+"lon": 32.75,
+"alias": [
+"Katia"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 4
+},
+{
+"qid": "Q5625711",
+"type": "lieu",
+"nom": "Qateat",
+"notice": "village iranien",
+"naissance": null,
+"mort": null,
+"lat": 37.40527778,
+"lon": 46.80277778,
+"alias": [
+"Qateat"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 5
+}
+],
+"personne|jean-baptiste lagrange": [],
+"personne|samson (figure biblique)": [],
+"lieu|asie": [
+{
+"qid": "Q48",
+"type": "lieu",
+"nom": "Asie",
+"notice": "continent terrestre, principalement dans le quadrant nord-est",
+"naissance": null,
+"mort": null,
+"lat": 43.681111111111115,
+"lon": 87.33111111111111,
+"alias": [
+"Asia",
+"Asian continent",
+"Asie",
+"Asie continentale",
+"Continental Asia",
+"continent asiatique"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 365
+},
+{
+"qid": "Q27275",
+"type": "lieu",
+"nom": "Asie centrale",
+"notice": "région d'Asie",
+"naissance": null,
+"mort": null,
+"lat": 45.3,
+"lon": 63.9,
+"alias": [
+"Asie centrale",
+"Central Asia"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 189
+},
+{
+"qid": "Q11708",
+"type": "lieu",
+"nom": "Asie du Sud-Est",
+"notice": "région située à l'est de l'Inde et au sud de la Chine",
+"naissance": null,
+"mort": null,
+"lat": 12,
+"lon": 105.1,
+"alias": [
+"Asia, Southeastern",
+"Asie du Sud-Est",
+"Asie sud-orientale",
+"SE Asia",
+"SEA",
+"South East Asia",
+"South-east Asia",
+"Southeast Asia",
+"Southeastern Asia",
+"Sud-Est asiatique"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 185
+},
+{
+"qid": "Q8206694",
+"type": "lieu",
+"nom": "Asientos",
+"notice": "municipalité de l'État d'Aguascalientes, Mexique",
+"naissance": null,
+"mort": null,
+"lat": 22.11,
+"lon": -102.04,
+"alias": [
+"Asientos",
+"Asientos Municipality"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 26
+},
+{
+"qid": "Q210718",
+"type": "lieu",
+"nom": "Asie",
+"notice": "province romaine",
+"naissance": null,
+"mort": null,
+"lat": 38.4,
+"lon": 28.3,
+"alias": [
+"Asia",
+"Asia (Roman province)",
+"Asie"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 52
+},
+{
+"qid": "Q48214",
+"type": "lieu",
+"nom": "Proche-Orient",
+"notice": "région géographique",
+"naissance": null,
+"mort": null,
+"lat": 32.8,
+"lon": 35.6,
+"alias": [
+"Asie Antérieure",
+"Near East",
+"Proche Orient",
+"Proche-Orient"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 116
+}
+],
+"evenement|combat d'el-arish": [],
+"evenement|combat de gaza (1799)": [],
+"evenement|siege de jaffa (1799)": [],
+"personne|jean-francois moulin": [
+{
+"qid": "Q535515",
+"type": "personne",
+"nom": "Jean-François Moulin",
+"notice": "général français",
+"naissance": 1752,
+"mort": 1810,
+"lat": null,
+"lon": null,
+"alias": [
+"Jean-Francois Moulin",
+"Jean-François Moulin",
+"Jean-François-Auguste Moulin"
+],
+"titres": [
+{
+"qid": "Q165503",
+"debut": null,
+"fin": null
+}
+],
+"fonctions": [
+{
+"qid": "Q100715823",
+"debut": null,
+"fin": null
+}
+],
+"wikipedias": 12
+},
+{
+"qid": "Q1450819",
+"type": "personne",
+"nom": "Jean-François Moulinié",
+"notice": "politicien suisse",
+"naissance": 1796,
+"mort": 1857,
+"lat": null,
+"lon": null,
+"alias": [
+"Jean-François Moulinié"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 1
+}
+],
+"personne|louis gohier": [
+{
+"qid": "Q1355402",
+"type": "personne",
+"nom": "Louis-Jérôme Gohier",
+"notice": "homme politique français",
+"naissance": 1746,
+"mort": 1830,
+"lat": null,
+"lon": null,
+"alias": [
+"Louis Gohier",
+"Louis-Jerome Gohier",
+"Louis-Jérôme Gohier"
+],
+"titres": [],
+"fonctions": [
+{
+"qid": "Q28218611",
+"debut": null,
+"fin": null
+},
+{
+"qid": "Q73192657",
+"debut": "1791-09-01",
+"fin": "1792-09-20"
+}
+],
+"wikipedias": 16
+}
+],
+"institution|division bon (armee d'orient)": [],
+"personne|sanson, chef de brigade du genie": [],
+"personne|netherwood": [],
+"personne|rambeaud": [],
+"lieu|el-a'ych (el-arich)": [],
+"lieu|makri, turquie": [],
+"lieu|yanbu": [
+{
+"qid": "Q466027",
+"type": "lieu",
+"nom": "Yanbu",
+"notice": "ville d'Arabie saoudite, terminal pétrolier",
+"naissance": null,
+"mort": null,
+"lat": 24.089444444444446,
+"lon": 38.06194444444444,
+"alias": [
+"Yambo",
+"Yambu",
+"Yanbo",
+"Yanbou",
+"Yanbu",
+"Yanbu'",
+"Yanbu' al Bahr",
+"Yenbo"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 45
+},
+{
+"qid": "Q12246916",
+"type": "lieu",
+"nom": "King Fahad Industrial Port Yanbu",
+"notice": "port in Saudi Arabia",
+"naissance": null,
+"mort": null,
+"lat": 23.950833333333,
+"lon": 38.2225,
+"alias": [
+"King Fahad Industrial Port (Yanbu)",
+"King Fahad Industrial Port Yanbu",
+"Mīnā' al Malik Fahd",
+"Yanbu Industrial Port"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 6
+},
+{
+"qid": "Q708030",
+"type": "lieu",
+"nom": "Yenpu Township",
+"notice": "canton rural taïwanais",
+"naissance": null,
+"mort": null,
+"lat": 22.7544271,
+"lon": 120.572408,
+"alias": [
+"Iâm-poo",
+"Iâm-po͘",
+"Yanpu",
+"Yenpu",
+"Yenpu Township",
+"Yâm-phû"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 10
+},
+{
+"qid": "Q2875998",
+"type": "lieu",
+"nom": "aéroport de Yanbu",
+"notice": "aéroport desservant Yanbu, Saudi Arabia (Kingdom of Saudi Arabia)",
+"naissance": null,
+"mort": null,
+"lat": 24.144166666667,
+"lon": 38.063611111111,
+"alias": [
+"OEYN",
+"YNB",
+"Yanbu Airport",
+"Yanbu, Prince Abdulmohsin",
+"aéroport de Yanbu"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 17
+},
+{
+"qid": "Q11466286",
+"type": "lieu",
+"nom": "Yanbushi Pass",
+"notice": "",
+"naissance": null,
+"mort": null,
+"lat": 35.305,
+"lon": 138.28166666666667,
+"alias": [
+"Yanbushi Pass",
+"Ōzasa Pass"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 1
+}
+],
+"lieu|arabie": [
+{
+"qid": "Q851",
+"type": "lieu",
+"nom": "Arabie saoudite",
+"notice": "pays du Moyen-Orient, monarchie arabe créée en 1932",
+"naissance": null,
+"mort": null,
+"lat": 23.716667,
+"lon": 44.116667,
+"alias": [
+"Arabie Saoudite",
+"Arabie Séoudite",
+"Arabie saoudite",
+"Arabie séoudite",
+"Kingdom of Saudi Arabia",
+"Royaume d’Arabie saoudite",
+"Royaume d’Arabie séoudite",
+"Saudi",
+"Saudi Arabia"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 351
+},
+{
+"qid": "Q31945",
+"type": "lieu",
+"nom": "Arabie",
+"notice": "péninsule d'Asie de l'Ouest",
+"naissance": null,
+"mort": null,
+"lat": 23,
+"lon": 46,
+"alias": [
+"Arabia",
+"Arabian Peninsula",
+"Arabie",
+"Arabie méridionale",
+"péninsule Arabe",
+"péninsule arabique"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 150
+},
+{
+"qid": "Q221353",
+"type": "lieu",
+"nom": "Arabie",
+"notice": "province romaine",
+"naissance": null,
+"mort": null,
+"lat": 30.07,
+"lon": 35.35,
+"alias": [
+"Arabia",
+"Arabia Petraea",
+"Arabie",
+"Arabie Pétrée",
+"Arabie petree",
+"Petran Arabia",
+"Province romaine d'Arabie"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 52
+},
+{
+"qid": "Q878",
+"type": "lieu",
+"nom": "Émirats arabes unis",
+"notice": "État fédéral du golfe Persique",
+"naissance": null,
+"mort": null,
+"lat": 24.4,
+"lon": 54.3,
+"alias": [
+"Emirates",
+"U.A.E.",
+"United Arab Emirates",
+"ae",
+"les Émirats arabes unis",
+"the Emirates",
+"the U.A.E.",
+"the UAE",
+"the United Arab Emirates",
+"É.A.U.",
+"Émir. ar. unis",
+"Émirats",
+"Émirats Arabes Unis",
+"Émirats arabes unis"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 320
+}
+],
+"lieu|el-arich": [
+{
+"qid": "Q238452",
+"type": "lieu",
+"nom": "El-Arich",
+"notice": "ville du Gouvernorat du Sinaï Nord, Égypte",
+"naissance": null,
+"mort": null,
+"lat": 31.133333333333,
+"lon": 33.8,
+"alias": [
+"Al Arish",
+"Arish",
+"El Arich",
+"El-Arich",
+"El-Arisch",
+"El-Arish",
+"al-ʿArīš",
+"el-ʻArīsh",
+"ʻArish"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 53
+},
+{
+"qid": "Q3049715",
+"type": "lieu",
+"nom": "El Aricha",
+"notice": "commune d'Algérie",
+"naissance": null,
+"mort": null,
+"lat": 34.22277778,
+"lon": -1.25583333,
+"alias": [
+"Aricha",
+"El Aricha"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 14
+},
+{
+"qid": "Q27520538",
+"type": "lieu",
+"nom": "El Arich",
+"notice": "montagne du Maroc",
+"naissance": null,
+"mort": null,
+"lat": 33.149166666667,
+"lon": -7.3841666666667,
+"alias": [
+"El Arich"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 1
+},
+{
+"qid": "Q23814461",
+"type": "lieu",
+"nom": "El Arich",
+"notice": "colline d'Algérie",
+"naissance": null,
+"mort": null,
+"lat": 30.7278,
+"lon": -0.04,
+"alias": [
+"El Arich"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 1
+},
+{
+"qid": "Q139936248",
+"type": "lieu",
+"nom": "wilaya d'El Aricha",
+"notice": "wilaya d'Algérie",
+"naissance": null,
+"mort": null,
+"lat": 34.222661,
+"lon": -1.255703,
+"alias": [
+"El Aricha Province",
+"wilaya d'El Aricha"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 4
+},
+{
+"qid": "Q23814463",
+"type": "lieu",
+"nom": "El Aricha",
+"notice": "",
+"naissance": null,
+"mort": null,
+"lat": 30.191944444444,
+"lon": 2.0122222222222,
+"alias": [
+"El Aricha"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 1
+}
+],
+"lieu|qalqilya (qaqoun)": [],
+"lieu|haifa": [
+{
+"qid": "Q41621",
+"type": "lieu",
+"nom": "Haïfa",
+"notice": "ville israélienne",
+"naissance": null,
+"mort": null,
+"lat": 32.81916666666667,
+"lon": 34.99916666666667,
+"alias": [
+"Haifa",
+"Hayfa",
+"Haïfa",
+"Hefa",
+"H̱aifa",
+"Kaïffa"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 135
+},
+{
+"qid": "Q591115",
+"type": "lieu",
+"nom": "université de Haïfa",
+"notice": "université israélienne",
+"naissance": null,
+"mort": null,
+"lat": 32.761601,
+"lon": 35.019304,
+"alias": [
+"Haifa University",
+"University of Haifa",
+"Universiṭat Ḥefah",
+"université de Haïfa"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 41
+},
+{
+"qid": "Q185845",
+"type": "lieu",
+"nom": "district de Haïfa",
+"notice": "administrative district of Israel, centered on Haifa",
+"naissance": null,
+"mort": null,
+"lat": 32.583333333333,
+"lon": 35,
+"alias": [
+"District d'Haïfa",
+"Haifa District",
+"district de Haïfa"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 67
+}
+],
+"institution|escadre britannique": [],
+"personne|lambert, chef d'escadron": [],
+"lieu|safed": [
+{
+"qid": "Q188336",
+"type": "lieu",
+"nom": "Safed",
+"notice": "ville du nord d'Israël située en Haute Galilée",
+"naissance": null,
+"mort": null,
+"lat": 32.965833333333,
+"lon": 35.498333333333,
+"alias": [
+"Safed",
+"Saphet",
+"Tzefat",
+"Tzfat",
+"Zefat",
+"Zfat",
+"tsfat",
+"צפת"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 66
+},
+{
+"qid": "Q12409416",
+"type": "lieu",
+"nom": "Safed",
+"notice": "archaeological site in Israel",
+"naissance": null,
+"mort": null,
+"lat": 32.9678,
+"lon": 35.4953,
+"alias": [
+"Safed",
+"Safed Fortress",
+"Safet"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 8
+},
+{
+"qid": "Q2367275",
+"type": "lieu",
+"nom": "Safed Koh",
+"notice": "mountain range in eastern Afghanistan",
+"naissance": null,
+"mort": null,
+"lat": 33.9875,
+"lon": 70.373056,
+"alias": [
+"Indian Caucasus",
+"Koh-i-Safed",
+"Morga Range",
+"Safed Koh",
+"Safid Mountain Range",
+"Safēd Kōh",
+"Spin Ghar"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 27
+},
+{
+"qid": "Q7061378",
+"type": "lieu",
+"nom": "ancien cimetière de Safed",
+"notice": "",
+"naissance": null,
+"mort": null,
+"lat": 32.9686,
+"lon": 35.4867,
+"alias": [
+"Safed old cemetery",
+"ancien cimetière de Safed"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 5
+},
+{
+"qid": "Q5423089",
+"type": "lieu",
+"nom": "Sous-district de Safed",
+"notice": "subdistrict in Northern Israel",
+"naissance": null,
+"mort": null,
+"lat": 32.9667,
+"lon": 35.5,
+"alias": [
+"Safed Subdistrict",
+"Sous-district de Safed"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 4
+},
+{
+"qid": "Q6409352",
+"type": "lieu",
+"nom": "Safedshashma",
+"notice": "town and Jamoat in Districts of Republican Subordination, Tajikistan",
+"naissance": null,
+"mort": null,
+"lat": 38.916666666666664,
+"lon": 70.05,
+"alias": [
+"Safedshashma"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 4
+}
+],
+"lieu|cana de galilee": [],
+"lieu|mont thabor": [
+{
+"qid": "Q1290356",
+"type": "lieu",
+"nom": "mont Thabor",
+"notice": "montagne des Alpes",
+"naissance": null,
+"mort": null,
+"lat": 45.114166666667,
+"lon": 6.5638888888889,
+"alias": [
+"Mont Thabor",
+"mont Thabor"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 12
+},
+{
+"qid": "Q193785",
+"type": "lieu",
+"nom": "mont Thabor",
+"notice": "montagne israélienne",
+"naissance": null,
+"mort": null,
+"lat": 32.68625,
+"lon": 35.392916666667,
+"alias": [
+"Itabyrion",
+"Itabyrium",
+"Jabal at Tur",
+"Jabal at-Tur",
+"Jebel el-Tor",
+"Jebel el-Tôr",
+"Mont Thabor",
+"Mont de la Tranfiguration",
+"Mount Itabyrion",
+"Mount Itabyrium",
+"Mount Tabor",
+"Mount Tabur",
+"Mount Tavor",
+"Mount Tur",
+"Mount of Transfiguration",
+"Mount of the Transfiguration",
+"Tabor",
+"Tabur",
+"Tavor",
+"Thabor",
+"Tur",
+"mont Tabor",
+"mont Thabor"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 59
+}
+],
+"lieu|vallee de jezreel": [
+{
+"qid": "Q763829",
+"type": "lieu",
+"nom": "vallée de Jezreel",
+"notice": "valley in Israel",
+"naissance": null,
+"mort": null,
+"lat": 32.596388888889,
+"lon": 35.241944444444,
+"alias": [
+"Esdraelon Valley",
+"Esdraëlon",
+"Jezreel Valley",
+"Vallee de Jezreel",
+"Valley of Esdraelon",
+"Valley of Jezreel",
+"Valley of Yizrael",
+"Vallée de Jezréel",
+"Vallée de la Jezréel",
+"Yizrael Valley",
+"vallée de Jezreel"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 40
+}
+],
+"personne|louis andre bon": [
+{
+"qid": "Q3261048",
+"type": "personne",
+"nom": "Louis André Bon",
+"notice": "général français",
+"naissance": 1758,
+"mort": 1799,
+"lat": null,
+"lon": null,
+"alias": [
+"Louis Andre Bon",
+"Louis André Bon"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 9
+}
+],
+"lieu|jenin": [
+{
+"qid": "Q374748",
+"type": "lieu",
+"nom": "Jénine",
+"notice": "ville palestinienne en Cisjordanie occupée",
+"naissance": null,
+"mort": null,
+"lat": 32.461111111111116,
+"lon": 35.3,
+"alias": [
+"Djénine",
+"Gema",
+"Ginai",
+"Ginaia",
+"Janin",
+"Janine",
+"Jenin",
+"Jenine",
+"Jénine"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 59
+},
+{
+"qid": "Q6177522",
+"type": "lieu",
+"nom": "Jenin",
+"notice": "village de Pologne",
+"naissance": null,
+"mort": null,
+"lat": 52.68333333,
+"lon": 15.08333333,
+"alias": [
+"Jenin"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 9
+},
+{
+"qid": "Q19400739",
+"type": "lieu",
+"nom": "Jenín",
+"notice": "former railway stop in Czech Republic",
+"naissance": null,
+"mort": null,
+"lat": 48.6290384,
+"lon": 14.4077268,
+"alias": [
+"Jenín"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 2
+},
+{
+"qid": "Q27645237",
+"type": "lieu",
+"nom": "Jenín",
+"notice": "village in Český Krumlov District, South Bohemian Region",
+"naissance": null,
+"mort": null,
+"lat": 48.6408,
+"lon": 14.405,
+"alias": [
+"Jenín"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 4
+},
+{
+"qid": "Q65404",
+"type": "lieu",
+"nom": "Jenins",
+"notice": "commune suisse",
+"naissance": null,
+"mort": null,
+"lat": 46.999722222222,
+"lon": 9.55,
+"alias": [
+"Jenins",
+"Jenins GR"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 29
+},
+{
+"qid": "Q22341443",
+"type": "lieu",
+"nom": "Jénine",
+"notice": "village de Syrie",
+"naissance": null,
+"mort": null,
+"lat": 34.893611,
+"lon": 36.2525,
+"alias": [
+"Jenin",
+"Jénine"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 5
+}
+],
+"lieu|noures": [
+{
+"qid": "Q167485",
+"type": "lieu",
+"nom": "Nourestân",
+"notice": "velayat (province) d'Afghanistan",
+"naissance": null,
+"mort": null,
+"lat": 35.25,
+"lon": 70.75,
+"alias": [
+"Kafiristan",
+"Kaféristan",
+"Nooristan Province",
+"Nourestan",
+"Nourestân",
+"Nouristan",
+"Nouristân",
+"Nurestan Province",
+"Nuristan Province"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 80
+}
+],
+"lieu|sulam": [
+{
+"qid": "Q4193555",
+"type": "lieu",
+"nom": "Sulamu",
+"notice": "district in Kupang Regency, East Nusa Tenggara Province, Indonesia",
+"naissance": null,
+"mort": null,
+"lat": -10.01563189693965,
+"lon": 123.6057808357299,
+"alias": [
+"Sulamu",
+"Sulamu District"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 5
+}
+],
+"lieu|tiberiade": [
+{
+"qid": "Q151920",
+"type": "lieu",
+"nom": "Tibériade",
+"notice": "ville israélienne en Galilée",
+"naissance": null,
+"mort": null,
+"lat": 32.789722222222,
+"lon": 35.524722222222,
+"alias": [
+"Mint of Tiberias",
+"Tiberias",
+"Tiberius",
+"Tibériade",
+"Tibérias",
+"Tiveria",
+"Tverya"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 82
+},
+{
+"qid": "Q126982",
+"type": "lieu",
+"nom": "lac de Tibériade",
+"notice": "plus grand lac d'eau douce d'Israël",
+"naissance": null,
+"mort": null,
+"lat": 32.818906,
+"lon": 35.590033,
+"alias": [
+"Kinneret",
+"Kinnereth",
+"Lac Kinneret",
+"Lac de Galilée",
+"Lac de Tiberiade",
+"Lake Kinneret",
+"Lake Tiberias",
+"Lake of Gennesaret",
+"Lake of Tiberias",
+"Mer de Galilée",
+"Mer de Génésareth",
+"Sea of Galilee",
+"lac de Tibériade"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 97
+}
+],
+"personne|jean-baptiste rambeaud": [],
+"institution|armee ottomane de syrie": [],
+"institution|mamelouks d'egypte": [],
+"institution|premiere republique francaise": [
+{
+"qid": "Q58296",
+"type": "institution",
+"nom": "Première République française",
+"notice": "nom donné à l'ensemble des régimes parlementaires de la France entre septembre 1792 et mai 1804",
+"naissance": null,
+"mort": null,
+"lat": 48.86527777777778,
+"lon": 2.3272222222222223,
+"alias": [
+"1re république française",
+"1ère république",
+"First French Republic",
+"First Republic",
+"French First Republic",
+"French Republic",
+"La première république (1792-1804)",
+"Première République française",
+"Première republique"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 72
+}
+],
+"institution|directoire executif francais": [],
+"lieu|tantura": [
+{
+"qid": "Q2100836",
+"type": "lieu",
+"nom": "Al-Tantoura",
+"notice": "ancien village palestinien vidé de ses habitants",
+"naissance": null,
+"mort": null,
+"lat": 32.6094,
+"lon": 34.917675,
+"alias": [
+"Al-Tantoura",
+"Tantur",
+"Tantura"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 12
+}
+],
+"lieu|cesaree maritime": [
+{
+"qid": "Q319242",
+"type": "lieu",
+"nom": "Césarée",
+"notice": "site archéologique israélien",
+"naissance": null,
+"mort": null,
+"lat": 32.5011,
+"lon": 34.8923,
+"alias": [
+"Caesarea Maritima",
+"Caesarea National Park",
+"Caesarea in Palaestina",
+"Cesarea",
+"Cesaree",
+"Césarée",
+"Césarée de Palestine",
+"Césarée maritime",
+"Tour de Straton"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 57
+}
+],
+"personne|flavius josephe": [],
+"evenement|bataille de somosierra": [
+{
+"qid": "Q155676",
+"type": "evenement",
+"nom": "bataille de Somosierra",
+"notice": "bataille de la guerre d'indépendance espagnole",
+"naissance": null,
+"mort": null,
+"lat": 41.1325,
+"lon": -3.58167,
+"alias": [
+"Battle of Somosierra",
+"bataille de Somosierra"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 21
+},
+{
+"qid": "Q4871152",
+"type": "evenement",
+"nom": "Bataille de Guadarrama",
+"notice": "bataille de la Guerre d’Espagne en 1936",
+"naissance": null,
+"mort": null,
+"lat": 41.1574,
+"lon": -3.58508,
+"alias": [
+"Bataille de Guadarrama",
+"Bataille de Somosierra",
+"Battle of Guadarrama"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 9
+},
+{
+"qid": "Q23000058",
+"type": "evenement",
+"nom": "Bataille de Somosierra.",
+"notice": "tableau de Horace Vernet",
+"naissance": null,
+"mort": null,
+"lat": null,
+"lon": null,
+"alias": [
+"Bataille de Somosierra.",
+"Battle of Somosierra."
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 1
+},
+{
+"qid": "Q59248192",
+"type": "evenement",
+"nom": "Bataille de Somosierra, 30 novembre 1808",
+"notice": "tableau de Louis-François Lejeune",
+"naissance": null,
+"mort": null,
+"lat": null,
+"lon": null,
+"alias": [
+"Bataille de Somosierra, 30 novembre 1808",
+"Battle of Somosierra, November 30, 1808"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 0
+},
+{
+"qid": "Q24292336",
+"type": "evenement",
+"nom": "Bataille de Somosierra.",
+"notice": "tableau de Janvier Suchodolski",
+"naissance": null,
+"mort": null,
+"lat": null,
+"lon": null,
+"alias": [
+"Bataille de Somosierra.",
+"Battle of Somosierra."
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 1
+}
+],
+"lieu|buitrago de lozoya": [
+{
+"qid": "Q1648730",
+"type": "lieu",
+"nom": "Buitrago del Lozoya",
+"notice": "commune espagnole",
+"naissance": null,
+"mort": null,
+"lat": 40.99194444444444,
+"lon": -3.638888888888889,
+"alias": [
+"Buitrago del Lozoya"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 44
+}
+],
+"lieu|san agustin del guadalix": [
+{
+"qid": "Q985045",
+"type": "lieu",
+"nom": "San Agustín del Guadalix",
+"notice": "commune espagnole",
+"naissance": null,
+"mort": null,
+"lat": 40.67805555555555,
+"lon": -3.615,
+"alias": [
+"San Agustin del Guadalix",
+"San Agustín",
+"San Agustín del Guadalix"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 43
+},
+{
+"qid": "Q24012692",
+"type": "lieu",
+"nom": "San Agustín del Guadalix",
+"notice": "municipal capital of the homonymous municipality of Comunidad de Madrid, Spain",
+"naissance": null,
+"mort": null,
+"lat": 40.67893914,
+"lon": -3.61743114,
+"alias": [
+"San Agustín del Guadalix"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 1
+},
+{
+"qid": "Q126830203",
+"type": "lieu",
+"nom": "San Agustín del Guadalix town hall",
+"notice": "municipal building in San Agustín del Guadalix, Spain",
+"naissance": null,
+"mort": null,
+"lat": 40.6783817,
+"lon": -3.6157909,
+"alias": [
+"San Agustín del Guadalix town hall"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 1
+}
+],
+"lieu|segovie": [
+{
+"qid": "Q15684",
+"type": "lieu",
+"nom": "Ségovie",
+"notice": "commune espagnole, en Castilla y León, capitale de la province du même nom",
+"naissance": null,
+"mort": null,
+"lat": 40.948055555556,
+"lon": -4.1183333333333,
+"alias": [
+"Segovia",
+"Ségovie"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 103
+},
+{
+"qid": "Q55283",
+"type": "lieu",
+"nom": "province de Ségovie",
+"notice": "province espagnole",
+"naissance": null,
+"mort": null,
+"lat": 41.166666666667,
+"lon": -4,
+"alias": [
+"Segovia",
+"Segovia Province",
+"Ségovie",
+"province de Ségovie",
+"province of Segovia"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 85
+},
+{
+"qid": "Q107173751",
+"type": "lieu",
+"nom": "Ségovie",
+"notice": "ville d'Espagne en Castilla y León, capitale de la commune du même nom",
+"naissance": null,
+"mort": null,
+"lat": 40.9498703,
+"lon": -4.12524116,
+"alias": [
+"City of Segovia",
+"Segovia City",
+"Ségovie"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 1
+},
+{
+"qid": "Q19842598",
+"type": "lieu",
+"nom": "Segoviela",
+"notice": "établissement humain en Espagne",
+"naissance": null,
+"mort": null,
+"lat": 41.9247,
+"lon": -2.416388,
+"alias": [
+"Segoviela"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 1
+}
+],
+"institution|regiment des chevau-legers polonais de la garde imperiale": [],
+"institution|gazette de madrid": [],
+"personne|general lery": [],
+"institution|armee d'espagne": [
+{
+"qid": "Q2862868",
+"type": "institution",
+"nom": "Armée d'Espagne",
+"notice": "",
+"naissance": null,
+"mort": null,
+"lat": null,
+"lon": null,
+"alias": [
+"Armee d'Espagne",
+"Armée d'Espagne",
+"Armée d’Espagne"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 2
+}
+],
+"lieu|col de somosierra": [
+{
+"qid": "Q1989399",
+"type": "lieu",
+"nom": "col de Somosierra",
+"notice": "col de montagne espagnol",
+"naissance": null,
+"mort": null,
+"lat": 41.1295,
+"lon": -3.5842,
+"alias": [
+"Puerto de Somosierra",
+"Somosierra",
+"col de Somosierra"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 14
+}
+],
+"lieu|chamartin, madrid": [],
+"lieu|somosierra": [
+{
+"qid": "Q1016225",
+"type": "lieu",
+"nom": "Somosierra",
+"notice": "commune espagnole",
+"naissance": null,
+"mort": null,
+"lat": 41.1325,
+"lon": -3.5816666666666666,
+"alias": [
+"Somosierra"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 41
+},
+{
+"qid": "Q1989399",
+"type": "lieu",
+"nom": "col de Somosierra",
+"notice": "col de montagne espagnol",
+"naissance": null,
+"mort": null,
+"lat": 41.1295,
+"lon": -3.5842,
+"alias": [
+"Puerto de Somosierra",
+"Somosierra",
+"col de Somosierra"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 14
+},
+{
+"qid": "Q120172091",
+"type": "lieu",
+"nom": "Somosierra",
+"notice": "municipal capital of the homonymous municipality of Comunidad de Madrid, Spain",
+"naissance": null,
+"mort": null,
+"lat": 41.13287915,
+"lon": -3.58084404,
+"alias": [
+"Somosierra"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 0
+},
+{
+"qid": "Q115510150",
+"type": "lieu",
+"nom": "Somosierra",
+"notice": "triangulation station in Valdepeñas de la Sierra, Spain",
+"naissance": null,
+"mort": null,
+"lat": 40.959539,
+"lon": -3.428353,
+"alias": [
+"Somosierra"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 0
+},
+{
+"qid": "Q655622",
+"type": "lieu",
+"nom": "Sierra de Somosierra",
+"notice": "mountain in Spain",
+"naissance": null,
+"mort": null,
+"lat": 41.11666667,
+"lon": -3.63333333,
+"alias": [
+"Sierra de Somosierra"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 6
+},
+{
+"qid": "Q6154718",
+"type": "lieu",
+"nom": "Somosierra rail tunnel",
+"notice": "",
+"naissance": null,
+"mort": null,
+"lat": 41.1325198,
+"lon": -3.5803751,
+"alias": [
+"Somosierra rail tunnel"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 3
+}
+],
+"lieu|real fabrica de porcelana del buen retiro": [
+{
+"qid": "Q7300920",
+"type": "lieu",
+"nom": "fabrique royale de porcelaine du Buen Retiro",
+"notice": "Spansh porcelain manufacturing company",
+"naissance": null,
+"mort": null,
+"lat": 40.4061,
+"lon": -3.68248,
+"alias": [
+"Real Fabrica del Buen Retiro",
+"Real Fábrica del Buen Retiro",
+"fabrique royale de porcelaine du Buen Retiro"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 7
+}
+],
+"lieu|observatoire astronomique de madrid": [],
+"personne|castellar, general espagnol": [],
+"personne|tomas de morla": [
+{
+"qid": "Q55946715",
+"type": "personne",
+"nom": "Tomás de Morla",
+"notice": "",
+"naissance": 1747,
+"mort": 1811,
+"lat": null,
+"lon": null,
+"alias": [
+"Tomás de Morla"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 0
+},
+{
+"qid": "Q7002526",
+"type": "personne",
+"nom": "Tomás de Morla y Pacheco",
+"notice": "militaire espagnol",
+"naissance": 1747,
+"mort": 1820,
+"lat": null,
+"lon": null,
+"alias": [
+"Tomas de Morla y Pacheco",
+"Tomás de Morla y Pacheco"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 4
+},
+{
+"qid": "Q42906787",
+"type": "personne",
+"nom": "José de Urbina y Urbina",
+"notice": "militaire espagnol",
+"naissance": 1761,
+"mort": 1833,
+"lat": null,
+"lon": null,
+"alias": [
+"José de Urbina y Urbina",
+"Tomás de Morla y Pacheco, 3rd Conde de Cartaojal"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 4
+}
+],
+"lieu|estremadure": [
+{
+"qid": "Q5777",
+"type": "lieu",
+"nom": "Estrémadure",
+"notice": "une des 17 communautés autonomes d'Espagne",
+"naissance": null,
+"mort": null,
+"lat": 39.2,
+"lon": -6.15,
+"alias": [
+"ES-EX",
+"Estremadura",
+"Estrémadure",
+"Extremadura"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 130
+},
+{
+"qid": "Q742117",
+"type": "lieu",
+"nom": "Estrémadure",
+"notice": "historique province portugaise",
+"naissance": null,
+"mort": null,
+"lat": 38.708042,
+"lon": -9.139016,
+"alias": [
+"Estremadura",
+"Estrémadure"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 33
+},
+{
+"qid": "Q30007",
+"type": "lieu",
+"nom": "estrémègne",
+"notice": "langue",
+"naissance": null,
+"mort": null,
+"lat": 40.81666666666667,
+"lon": -6,
+"alias": [
+"Estremeñu",
+"Extremaduran",
+"Extremaduran language",
+"Extremeño",
+"estrémègne"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 63
+}
+],
+"lieu|roussillon": [
+{
+"qid": "Q321139",
+"type": "lieu",
+"nom": "Roussillon",
+"notice": "commune française du département de Vaucluse",
+"naissance": null,
+"mort": null,
+"lat": 43.902222222222,
+"lon": 5.2927777777778,
+"alias": [
+"Rossilhon",
+"Roussillon"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 45
+},
+{
+"qid": "Q632191",
+"type": "lieu",
+"nom": "Roussillon",
+"notice": "commune française du département de l'Isère",
+"naissance": null,
+"mort": null,
+"lat": 45.371944444444,
+"lon": 4.8116666666667,
+"alias": [
+"Roussillon",
+"Roussillon en Dauphiné",
+"Roussillon-en-Dauphiné"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 38
+},
+{
+"qid": "Q1626112",
+"type": "lieu",
+"nom": "Roussillon-en-Morvan",
+"notice": "commune française du département de Saône-et-Loire",
+"naissance": null,
+"mort": null,
+"lat": 47.026388888889,
+"lon": 4.1197222222222,
+"alias": [
+"Roussillon",
+"Roussillon-en-Morvan"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 33
+},
+{
+"qid": "Q1810607",
+"type": "lieu",
+"nom": "Roussillon",
+"notice": "municipalité régionale de comté de la Montérégie, au Québec (Canada)",
+"naissance": null,
+"mort": null,
+"lat": 45.3667,
+"lon": -73.5667,
+"alias": [
+"MRC de Roussillon",
+"Roussillon",
+"Roussillon Regional County Municipality"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 13
+},
+{
+"qid": "Q15476",
+"type": "lieu",
+"nom": "Roussillon",
+"notice": "région naturelle et historique des Pyrénées-Orientales",
+"naissance": null,
+"mort": null,
+"lat": 42.666666666667,
+"lon": 2.8166666666667,
+"alias": [
+"Rossello",
+"Rosselló",
+"Roussillon"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 17
+},
+{
+"qid": "Q13522657",
+"type": "lieu",
+"nom": "Province du Roussillon",
+"notice": "ancienne province de France",
+"naissance": null,
+"mort": null,
+"lat": 42.5,
+"lon": 2.75,
+"alias": [
+"Province du Roussillon",
+"Rosellón",
+"Roussillon"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 33
+}
+],
+"evenement|bataille de bailen": [
+{
+"qid": "Q1364346",
+"type": "evenement",
+"nom": "bataille de Bailén",
+"notice": "1808 battle during the Peninsular War",
+"naissance": null,
+"mort": null,
+"lat": 38.1,
+"lon": -3.8,
+"alias": [
+"Bataille de Bailen",
+"Bataille de Baylen",
+"Batalla de Bailén",
+"Battle of Bailén",
+"Capitulation de Baylen",
+"bataille de Bailén"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 25
+}
+],
+"personne|claude-victor perrin": [
+{
+"qid": "Q372750",
+"type": "personne",
+"nom": "Claude-Victor Perrin",
+"notice": "général français",
+"naissance": 1764,
+"mort": 1841,
+"lat": null,
+"lon": null,
+"alias": [
+"Claude Perrin Victor",
+"Claude Victor Perrin",
+"Claude Victor-Perrin",
+"Claude Victor-Perrin, Duc de Belluno",
+"Claude-Victor Perrin",
+"Duc de Bellune",
+"Général Victor",
+"Maréchal Victor"
+],
+"titres": [
+{
+"qid": "Q166886",
+"debut": "1808-09",
+"fin": null
+}
+],
+"fonctions": [
+{
+"qid": "Q19018174",
+"debut": null,
+"fin": null
+},
+{
+"qid": "Q21032621",
+"debut": null,
+"fin": null
+}
+],
+"wikipedias": 36
+}
+],
+"institution|division lapisse": [],
+"personne|nicolas-joseph maison": [
+{
+"qid": "Q704188",
+"type": "personne",
+"nom": "Nicolas-Joseph Maison",
+"notice": "maréchal, homme politique et diplomate français",
+"naissance": 1771,
+"mort": 1840,
+"lat": null,
+"lon": null,
+"alias": [
+"General Maison",
+"Général Maison",
+"Joseph Maison",
+"Marshal Maison",
+"Maréchal Maison",
+"Nicolas Joseph Maison",
+"Nicolas Maison",
+"Nicolas-Joseph Maison"
+],
+"titres": [
+{
+"qid": "Q165503",
+"debut": null,
+"fin": null
+},
+{
+"qid": "Q209726",
+"debut": null,
+"fin": null
+}
+],
+"fonctions": [
+{
+"qid": "Q20203208",
+"debut": "1830-11-04",
+"fin": "1830-11-17"
+},
+{
+"qid": "Q25295636",
+"debut": null,
+"fin": null
+},
+{
+"qid": "Q19018174",
+"debut": "1835-04-30",
+"fin": "1836-09-06"
+},
+{
+"qid": "Q21032621",
+"debut": null,
+"fin": null
+},
+{
+"qid": "Q21032625",
+"debut": null,
+"fin": null
+},
+{
+"qid": "Q121998",
+"debut": null,
+"fin": null
+}
+],
+"wikipedias": 14
+}
+],
+"institution|16e regiment d'infanterie legere": [
+{
+"qid": "Q2818683",
+"type": "institution",
+"nom": "91e régiment d'infanterie de ligne",
+"notice": "",
+"naissance": null,
+"mort": null,
+"lat": null,
+"lon": null,
+"alias": [
+"16e Régiment d’Infanterie Légère",
+"16e demi-brigade d’infanterie légère",
+"16e léger",
+"16e régiment d'infanterie légère",
+"16e régiment d’infanterie légère",
+"91e RI",
+"91e regiment d'infanterie de ligne",
+"91e régiment d'infanterie",
+"91e régiment d'infanterie de ligne",
+"91e régiment d’infanterie"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 2
+},
+{
+"qid": "Q109016580",
+"type": "institution",
+"nom": "16e régiment d'infanterie légère",
+"notice": "French Army regiment",
+"naissance": null,
+"mort": null,
+"lat": null,
+"lon": null,
+"alias": [
+"16e régiment d'infanterie légère",
+"16th Light Infantry Regiment"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 2
+}
+],
+"lieu|puerto de somosierra": [
+{
+"qid": "Q1989399",
+"type": "lieu",
+"nom": "col de Somosierra",
+"notice": "col de montagne espagnol",
+"naissance": null,
+"mort": null,
+"lat": 41.1295,
+"lon": -3.5842,
+"alias": [
+"Puerto de Somosierra",
+"Somosierra",
+"col de Somosierra"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 14
+}
+],
+"institution|division villatte": [],
+"personne|claude-jacques lecourbe": [
+{
+"qid": "Q1096347",
+"type": "personne",
+"nom": "Claude Jacques Lecourbe",
+"notice": "général français",
+"naissance": 1759,
+"mort": 1815,
+"lat": null,
+"lon": null,
+"alias": [
+"Claude Jacques Lecourbe",
+"Claude Lecourbe",
+"Claude-Jacques Lecourbe",
+"Claude-Joseph Lecourbe"
+],
+"titres": [
+{
+"qid": "Q3519259",
+"debut": null,
+"fin": null
+}
+],
+"fonctions": [
+{
+"qid": "Q21034738",
+"debut": null,
+"fin": null
+}
+],
+"wikipedias": 11
+}
+],
+"personne|frederic-guillaume-charles de wurtemberg, futur frederic ier": [],
+"personne|frederic ii de wurtemberg, futur frederic ier de wurtemberg": [],
+"institution|legion d'honneur": [
+{
+"qid": "Q163700",
+"type": "institution",
+"nom": "ordre national de la Légion d'honneur",
+"notice": "plus haute décoration honorifique française",
+"naissance": null,
+"mort": null,
+"lat": null,
+"lon": null,
+"alias": [
+"French Legion of Honor",
+"L'ordre national de la légion d'honneur",
+"Legion of Honor",
+"Legion of Honour",
+"Ordre national de la Légion d'honneur",
+"croix de la légion d'honneur",
+"ordre de la Légion d'honneur",
+"ordre national de la Légion d'honneur"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 73
+},
+{
+"qid": "Q2480017",
+"type": "institution",
+"nom": "Légion d'honneur",
+"notice": "Légion d'honneur (Philippines)",
+"naissance": null,
+"mort": null,
+"lat": null,
+"lon": null,
+"alias": [
+"Legion d'honneur",
+"Légion d'honneur",
+"Philippine Legion of Honor"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 10
+},
+{
+"qid": "Q3270199",
+"type": "institution",
+"nom": "Légion d'honneur D.P.L.V.",
+"notice": "organization",
+"naissance": null,
+"mort": null,
+"lat": null,
+"lon": null,
+"alias": [
+"Association des membres de la Légion d'honneur décorés au péril de leur vie",
+"Légion d'honneur D.P.L.V."
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 1
+},
+{
+"qid": "Q29162367",
+"type": "institution",
+"nom": "Légion d'Honneur",
+"notice": "décoration ou insigne civil ou militaire monument historique (PM36001836), château de Valençay (Indre, France)",
+"naissance": null,
+"mort": null,
+"lat": null,
+"lon": null,
+"alias": [
+"Légion d'Honneur"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 0
+},
+{
+"qid": "Q29162348",
+"type": "institution",
+"nom": "Légion d'Honneur",
+"notice": "décoration ou insigne civil ou militaire monument historique (PM36001854), château de Valençay (Indre, France)",
+"naissance": null,
+"mort": null,
+"lat": null,
+"lon": null,
+"alias": [
+"Légion d'Honneur"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 0
+},
+{
+"qid": "Q3829897",
+"type": "institution",
+"nom": "Légion d'honneur",
+"notice": "figure héraldique",
+"naissance": null,
+"mort": null,
+"lat": null,
+"lon": null,
+"alias": [
+"Legion of Honour",
+"Légion d'honneur"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 2
+}
+],
+"lieu|electorat de wurtemberg": [],
+"lieu|stuttgart": [
+{
+"qid": "Q1022",
+"type": "lieu",
+"nom": "Stuttgart",
+"notice": "capitale du Land de Bade-Wurtemberg, Allemagne",
+"naissance": null,
+"mort": null,
+"lat": 48.7775,
+"lon": 9.18,
+"alias": [
+"Stuttgart"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 183
+},
+{
+"qid": "Q79844",
+"type": "lieu",
+"nom": "Stuttgart",
+"notice": "commune américaine",
+"naissance": null,
+"mort": null,
+"lat": 34.496944444444,
+"lon": -91.550833333333,
+"alias": [
+"Stuttgart",
+"Stuttgart, AR",
+"Stuttgart, Arkansas"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 45
+},
+{
+"qid": "Q8172",
+"type": "lieu",
+"nom": "Stuttgart",
+"notice": "district du Bade-Wurtemberg, Allemagne",
+"naissance": null,
+"mort": null,
+"lat": 49,
+"lon": 9.67,
+"alias": [
+"Stuttgart",
+"Stuttgart Government Region",
+"district de Stuttgart"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 44
+},
+{
+"qid": "Q158732",
+"type": "lieu",
+"nom": "aéroport de Stuttgart",
+"notice": "aéroport desservant Stuttgart, en Allemagne",
+"naissance": null,
+"mort": null,
+"lat": 48.68987777777778,
+"lon": 9.221963888888888,
+"alias": [
+"Aeroport de Stuttgart",
+"EDDS",
+"STR",
+"Stuttgart",
+"Stuttgart Airport",
+"aérodrome de Allemagne",
+"aéroport de Stuttgart"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 48
+},
+{
+"qid": "Q727750",
+"type": "lieu",
+"nom": "Stuttgart-Mitte",
+"notice": "établissement humain en Allemagne",
+"naissance": null,
+"mort": null,
+"lat": 48.7767,
+"lon": 9.1775,
+"alias": [
+"Stuttgart-Center",
+"Stuttgart-Mitte"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 9
+}
+],
+"institution|saint-empire romain germanique": [
+{
+"qid": "Q12548",
+"type": "institution",
+"nom": "Saint-Empire romain germanique",
+"notice": "regroupement politique de terres d’Europe occidentale et centrale, de 962 à 1806",
+"naissance": null,
+"mort": null,
+"lat": 50,
+"lon": 10,
+"alias": [
+"First Reich",
+"HRE",
+"Holy Roman Empire",
+"Holy Roman Empire of the German Nation",
+"Old Empire",
+"Premier Reich",
+"Reich",
+"Roman-German Empire",
+"S.E.R.G.",
+"SERG",
+"Saint-Empire romain",
+"Saint-Empire romain de la nation germanique",
+"Saint-Empire romain germanique",
+"Vieil Empire"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 181
+}
+],
+"institution|manifeste projete": [],
+"institution|forces armees autrichiennes": [
+{
+"qid": "Q248710",
+"type": "institution",
+"nom": "forces armées autrichiennes",
+"notice": "forces militaires combinées de l'Autriche",
+"naissance": null,
+"mort": null,
+"lat": null,
+"lon": null,
+"alias": [
+"AAF",
+"Armed forces of Austria",
+"Austrian Armed Forces",
+"Austrian Bundesheer",
+"Austrian Federal Army",
+"Bundesheer",
+"Bundesheer autrichienne",
+"armée autrichienne",
+"armée d'Autriche",
+"armée de l'Autriche",
+"armée de la République d'Autriche",
+"armée fédérale autrichienne",
+"armée fédérale de l'Autriche",
+"forces armées autrichiennes",
+"forces armées d'Autriche",
+"forces armées de l'Autriche",
+"forces armées de la République d'Autriche",
+"forces armées fédérales autrichiennes",
+"military of Austria",
+"Österreichisches Bundesheer",
+"Österreichs Bundesheer"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 33
+}
+],
+"personne|joseph fesch": [
+{
+"qid": "Q450181",
+"type": "personne",
+"nom": "Joseph Fesch",
+"notice": "cardinal de l'Église catholique romaine",
+"naissance": 1763,
+"mort": 1839,
+"lat": null,
+"lon": null,
+"alias": [
+"Cardinal",
+"Cardinal Fesch",
+"Cardinal Joseph Fesch",
+"Fesch",
+"Freche",
+"Joseph Fesch",
+"Joseph, cardinal Fesch"
+],
+"titres": [
+{
+"qid": "Q3519259",
+"debut": null,
+"fin": null
+}
+],
+"fonctions": [
+{
+"qid": "Q1477945",
+"debut": "1805",
+"fin": "1814"
+},
+{
+"qid": "Q48629921",
+"debut": "1802-08-15",
+"fin": null
+},
+{
+"qid": "Q121998",
+"debut": null,
+"fin": null
+},
+{
+"qid": "Q21032677",
+"debut": null,
+"fin": null
+},
+{
+"qid": "Q21034738",
+"debut": null,
+"fin": null
+},
+{
+"qid": "Q45722",
+"debut": "1803-01-17",
+"fin": null
+}
+],
+"wikipedias": 24
+}
+],
+"personne|baron de caraccioli": [],
+"personne|m. thiard": [],
+"lieu|bade (baden)": [],
+"evenement|alliance offensive et defensive entre la france et bade": [],
+"personne|charles-frederic de bade": [],
+"lieu|camp de boulogne, pres de boulogne-sur-mer": [],
+"personne|beaumont (identite d'emprunt)": [],
+"lieu|offenbach-sur-le-main": [
+{
+"qid": "Q3042",
+"type": "lieu",
+"nom": "Offenbach-sur-le-Main",
+"notice": "ville d'Allemagne",
+"naissance": null,
+"mort": null,
+"lat": 50.1,
+"lon": 8.7666666666667,
+"alias": [
+"Offenbach",
+"Offenbach am Main",
+"Offenbach-sur-le-Main",
+"Offenbach/Main"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 108
+}
+],
+"lieu|regnitz": [
+{
+"qid": "Q643525",
+"type": "lieu",
+"nom": "Regnitz",
+"notice": "rivière allemande",
+"naissance": null,
+"mort": null,
+"lat": 49.4867,
+"lon": 10.9867,
+"alias": [
+"Regnitz"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 35
+},
+{
+"qid": "Q504343",
+"type": "lieu",
+"nom": "Regnitzlosau",
+"notice": "commune allemande",
+"naissance": null,
+"mort": null,
+"lat": 50.283333333333,
+"lon": 12.05,
+"alias": [
+"Regnitzlosau"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 42
+},
+{
+"qid": "Q1349026",
+"type": "lieu",
+"nom": "Regnitzer Weiher",
+"notice": "espace naturel protégé allemand",
+"naissance": null,
+"mort": null,
+"lat": 47.63972222,
+"lon": 9.73888889,
+"alias": [
+"Regnitzer Weiher"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 2
+},
+{
+"qid": "Q32251045",
+"type": "lieu",
+"nom": "Regnitzlosau",
+"notice": "établissement humain en Allemagne",
+"naissance": null,
+"mort": null,
+"lat": 50.3,
+"lon": 12.05,
+"alias": [
+"Regnitzlosau"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 1
+}
+],
+"lieu|empire d'autriche": [
+{
+"qid": "Q131964",
+"type": "lieu",
+"nom": "empire d'Autriche",
+"notice": "État historique en Europe centrale, de 1804 à 1867",
+"naissance": null,
+"mort": null,
+"lat": 48.2,
+"lon": 16.35,
+"alias": [
+"Austria",
+"Austrian Empire",
+"Autriche",
+"Empire autrichien",
+"empire d'Autriche",
+"empire d’Autriche"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 105
+},
+{
+"qid": "Q28513",
+"type": "lieu",
+"nom": "Autriche-Hongrie",
+"notice": "ancien État d'Europe centrale, de 1867 à 1918",
+"naissance": null,
+"mort": null,
+"lat": 48.2075,
+"lon": 16.365,
+"alias": [
+"Austria",
+"Austria Hungary",
+"Austria-Hungary",
+"Austria–Hungary",
+"Austro-Hungarian Empire",
+"Austro-Hungarian Monarchy",
+"Autriche-Hongrie",
+"Dual Monarchy",
+"Empire austro-hongrois",
+"Empire autrichien",
+"Monarchy of Austria-Hungary",
+"Monarchy of Austria–Hungary",
+"The Kingdoms and Lands Represented in the Imperial Council and the Lands of the Holy Hungarian Crown of St. Stephen",
+"austro-hongrois",
+"austro-hongroise",
+"empire d'Autriche-Hongrie",
+"empire d’Autriche-Hongrie",
+"monarchie danubienne"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 148
+}
+],
+"institution|troupes de l'empire d'autriche": [],
+"evenement|campagne du marechal de belle-isle": [],
+"lieu|wornitz": [
+{
+"qid": "Q503908",
+"type": "lieu",
+"nom": "Wörnitz",
+"notice": "commune allemande",
+"naissance": null,
+"mort": null,
+"lat": 49.25,
+"lon": 10.25,
+"alias": [
+"Wörnitz"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 36
+},
+{
+"qid": "Q833846",
+"type": "lieu",
+"nom": "Wörnitz",
+"notice": "rivière allemande",
+"naissance": null,
+"mort": null,
+"lat": 49.2825,
+"lon": 10.256944444444,
+"alias": [
+"Wörnitz"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 23
+},
+{
+"qid": "Q1633767",
+"type": "lieu",
+"nom": "Wörnitzstein",
+"notice": "établissement humain en Allemagne",
+"naissance": null,
+"mort": null,
+"lat": 48.7306,
+"lon": 10.7236,
+"alias": [
+"Wörnitzstein"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 3
+},
+{
+"qid": "Q1677243",
+"type": "lieu",
+"nom": "Wörnitzostheim",
+"notice": "établissement humain en Allemagne",
+"naissance": null,
+"mort": null,
+"lat": 48.8364,
+"lon": 10.6422,
+"alias": [
+"Wörnitzostheim"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 2
+},
+{
+"qid": "Q41317536",
+"type": "lieu",
+"nom": "Wörnitztor",
+"notice": "City gate in Dinkelsbuhl",
+"naissance": null,
+"mort": null,
+"lat": 49.06956,
+"lon": 10.32147,
+"alias": [
+"Wörnitztor"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 1
+},
+{
+"qid": "Q1600782",
+"type": "lieu",
+"nom": "Wörnitzhofen",
+"notice": "établissement humain en Allemagne",
+"naissance": null,
+"mort": null,
+"lat": 49.0456,
+"lon": 10.4514,
+"alias": [
+"Wörnitzhofen"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 1
+}
+],
+"lieu|stockach": [
+{
+"qid": "Q61752",
+"type": "lieu",
+"nom": "Stockach",
+"notice": "commune allemande",
+"naissance": null,
+"mort": null,
+"lat": 47.851388888889,
+"lon": 9.0113888888889,
+"alias": [
+"Stockach"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 47
+},
+{
+"qid": "Q111008868",
+"type": "lieu",
+"nom": "Stockach",
+"notice": "ferme isolée à Franconie Centrale, partie de Allersberg",
+"naissance": null,
+"mort": null,
+"lat": 49.21621,
+"lon": 11.27339,
+"alias": [
+"Stockach"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 1
+},
+{
+"qid": "Q106881106",
+"type": "lieu",
+"nom": "Stökach",
+"notice": "station de métro léger à Stuttgart, en Allemagne",
+"naissance": null,
+"mort": null,
+"lat": 48.789089,
+"lon": 9.195183,
+"alias": [
+"Stöckach",
+"Stökach"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 0
+},
+{
+"qid": "Q69634072",
+"type": "lieu",
+"nom": "Stockach",
+"notice": "locality in Braunau District",
+"naissance": null,
+"mort": null,
+"lat": 48.01888888888889,
+"lon": 13.070555555555556,
+"alias": [
+"Stockach"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 2
+},
+{
+"qid": "Q2350567",
+"type": "lieu",
+"nom": "Stockach",
+"notice": "établissement humain en Allemagne",
+"naissance": null,
+"mort": null,
+"lat": 48.473,
+"lon": 9.086,
+"alias": [
+"Stockach"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 1
+},
+{
+"qid": "Q1620030",
+"type": "lieu",
+"nom": "Stöckach",
+"notice": "établissement humain en Allemagne",
+"naissance": null,
+"mort": null,
+"lat": 50.1875,
+"lon": 10.5475,
+"alias": [
+"Stöckach",
+"Stöckach (Bundorf)"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 2
+}
+],
+"evenement|bataille de messkirch": [
+{
+"qid": "Q475544",
+"type": "evenement",
+"nom": "bataille de Moesskirch",
+"notice": "bataille de la guerre de la Deuxième Coalition",
+"naissance": null,
+"mort": null,
+"lat": 47.993,
+"lon": 9.1127,
+"alias": [
+"Bataille de Meskirch",
+"Bataille de Messkirch",
+"Bataille de Moeskirch",
+"Bataille de Mooskirch",
+"Bataille de Mösskirch",
+"Battle of Messkirch",
+"MOESSKIRCH 1800",
+"bataille de Moesskirch"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 9
+}
+],
+"institution|forces autrichiennes": [],
+"personne|officier parlant allemand (non nomme)": [],
+"personne|secretaire (non nomme)": [],
+"personne|jean-bon saint-andre": [
+{
+"qid": "Q316097",
+"type": "personne",
+"nom": "André Jeanbon Saint André",
+"notice": "homme politique français",
+"naissance": 1749,
+"mort": 1813,
+"lat": null,
+"lon": null,
+"alias": [
+"Andre Jeanbon Saint Andre",
+"André Jeanbon",
+"André Jeanbon Saint André",
+"Jean Bon Saint-Andre",
+"Jean Bon Saint-André",
+"Jeanbon Saint André",
+"Jeanbon Saint-André"
+],
+"titres": [
+{
+"qid": "Q17338001",
+"debut": null,
+"fin": null
+}
+],
+"fonctions": [
+{
+"qid": "Q20808382",
+"debut": "1792-09-05",
+"fin": "1795-10-26"
+},
+{
+"qid": "Q3409181",
+"debut": "1793-07-11",
+"fin": "1793-07-25"
+},
+{
+"qid": "Q75542349",
+"debut": "1801",
+"fin": "1813"
+}
+],
+"wikipedias": 9
+}
+],
+"personne|louis-guillaume otto": [
+{
+"qid": "Q3260566",
+"type": "personne",
+"nom": "Louis-Guillaume Otto",
+"notice": "diplomate français",
+"naissance": 1753,
+"mort": 1817,
+"lat": null,
+"lon": null,
+"alias": [
+"Louis Otto",
+"Louis-Guillaume Otto",
+"Louis-guillaume otto"
+],
+"titres": [
+{
+"qid": "Q3519259",
+"debut": null,
+"fin": null
+}
+],
+"fonctions": [
+{
+"qid": "Q121998",
+"debut": null,
+"fin": null
+}
+],
+"wikipedias": 5
+}
+],
+"lieu|salzach": [
+{
+"qid": "Q152661",
+"type": "lieu",
+"nom": "Salzach",
+"notice": "rivière d’Allemagne et d'Autriche",
+"naissance": null,
+"mort": null,
+"lat": 47.3,
+"lon": 12.1157,
+"alias": [
+"Salzach"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 52
+},
+{
+"qid": "Q2215875",
+"type": "lieu",
+"nom": "Salzach",
+"notice": "rivière allemande",
+"naissance": null,
+"mort": null,
+"lat": 49.0344,
+"lon": 8.70869,
+"alias": [
+"Salzach"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 4
+},
+{
+"qid": "Q1748244",
+"type": "lieu",
+"nom": "Salzachgeier",
+"notice": "montagne autrichienne",
+"naissance": null,
+"mort": null,
+"lat": 47.2936,
+"lon": 12.1033,
+"alias": [
+"Salzachgeier"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 10
+},
+{
+"qid": "Q2215865",
+"type": "lieu",
+"nom": "Salzachkreis",
+"notice": "administrative district of the Kingdom of Bavaria (1808-1817)",
+"naissance": null,
+"mort": null,
+"lat": 48.05655,
+"lon": 12.45887,
+"alias": [
+"Salzachkreis"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 1
+},
+{
+"qid": "Q21036973",
+"type": "lieu",
+"nom": "Salzachbrücke",
+"notice": "pont reliant l'Autriche et l'Allemagne",
+"naissance": null,
+"mort": null,
+"lat": 48.15196228,
+"lon": 12.82365513,
+"alias": [
+"20",
+"Bridge over the Salzach",
+"Salzachbrücke"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 2
+},
+{
+"qid": "Q1681962",
+"type": "lieu",
+"nom": "Salzachöfen",
+"notice": "valley in Salzburg, Austria",
+"naissance": null,
+"mort": null,
+"lat": 47.5764,
+"lon": 13.1922,
+"alias": [
+"Salzachöfen"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 5
+}
+],
+"lieu|isar": [
+{
+"qid": "Q106588",
+"type": "lieu",
+"nom": "Isar",
+"notice": "rivière d’Allemagne",
+"naissance": null,
+"mort": null,
+"lat": 47.375555555556,
+"lon": 11.408055555556,
+"alias": [
+"Isar",
+"Iser"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 73
+},
+{
+"qid": "Q25894718",
+"type": "lieu",
+"nom": "Isar",
+"notice": "village in Asmat Regency, South Papua, Indonesia",
+"naissance": null,
+"mort": null,
+"lat": -5.982647042564473,
+"lon": 138.3244399262688,
+"alias": [
+"Isar"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 1
+},
+{
+"qid": "Q24010480",
+"type": "lieu",
+"nom": "Isar",
+"notice": "capital of Isar Municipality, Spain",
+"naissance": null,
+"mort": null,
+"lat": 42.3614,
+"lon": -3.9304,
+"alias": [
+"Isar"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 1
+},
+{
+"qid": "Q2001258",
+"type": "lieu",
+"nom": "Isar",
+"notice": "commune de Castille-et-León",
+"naissance": null,
+"mort": null,
+"lat": 42.361666666667,
+"lon": -3.9302777777778,
+"alias": [
+"Isar"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 39
+},
+{
+"qid": "Q801",
+"type": "lieu",
+"nom": "Israël",
+"notice": "État du Proche-Orient indépendant depuis 1948",
+"naissance": null,
+"mort": null,
+"lat": 31,
+"lon": 35,
+"alias": [
+"Isr.",
+"Israel",
+"Israël",
+"State of Israel",
+"Yisrael",
+"il",
+"l’État d’Israël",
+"État d'Israël",
+"État hébreu"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 380
+}
+],
+"lieu|fussen": [
+{
+"qid": "Q262684",
+"type": "lieu",
+"nom": "Füssen",
+"notice": "ville d'Allemagne",
+"naissance": null,
+"mort": null,
+"lat": 47.56666666666667,
+"lon": 10.7,
+"alias": [
+"Füssen"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 71
+},
+{
+"qid": "Q136696242",
+"type": "lieu",
+"nom": "Füssen",
+"notice": "principle town of the municipality of Füssen, German",
+"naissance": null,
+"mort": null,
+"lat": 47.56901,
+"lon": 10.70071,
+"alias": [
+"Füssen"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 1
+},
+{
+"qid": "Q1483781",
+"type": "lieu",
+"nom": "Füssenich",
+"notice": "établissement humain en Allemagne",
+"naissance": null,
+"mort": null,
+"lat": 50.701944444444,
+"lon": 6.6186111111111,
+"alias": [
+"Füssenich"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 3
+},
+{
+"qid": "Q111356357",
+"type": "lieu",
+"nom": "Waldfriedhof Füssen",
+"notice": "municipal cemetery in Füssen, Germany",
+"naissance": null,
+"mort": null,
+"lat": 47.5791,
+"lon": 10.7067,
+"alias": [
+"Füssen cemetery",
+"Waldfriedhof Füssen"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 2
+},
+{
+"qid": "Q1735752",
+"type": "lieu",
+"nom": "arrondissement de Füssen",
+"notice": "former district of Germany",
+"naissance": null,
+"mort": null,
+"lat": 47.56666667,
+"lon": 10.7,
+"alias": [
+"Füssen district",
+"Landkreis Füssen",
+"arrondissement de Füssen"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 2
+}
+],
+"lieu|main": [
+{
+"qid": "Q1670",
+"type": "lieu",
+"nom": "Main",
+"notice": "affluent allemand de la rive droite du Rhin",
+"naissance": null,
+"mort": null,
+"lat": 49.994444444444,
+"lon": 8.2933333333333,
+"alias": [
+"Main",
+"Mein"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 90
+},
+{
+"qid": "Q724",
+"type": "lieu",
+"nom": "Maine",
+"notice": "État des États-Unis",
+"naissance": null,
+"mort": null,
+"lat": 45.5,
+"lon": -69,
+"alias": [
+"ME",
+"Maine",
+"Maine, United States",
+"State of Maine",
+"The Pine Tree State",
+"US-ME"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 217
+},
+{
+"qid": "Q148749",
+"type": "lieu",
+"nom": "Mainland",
+"notice": "île britannique des Orcades",
+"naissance": null,
+"mort": null,
+"lat": 59,
+"lon": -3.1,
+"alias": [
+"Hrossey",
+"Isle of Pomona",
+"Mainland",
+"Megenland",
+"Pomona",
+"Pomonia"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 39
+},
+{
+"qid": "Q1720",
+"type": "lieu",
+"nom": "Mayence",
+"notice": "capitale de l'État fédéral de Rhénanie-Palatinat, Allemagne",
+"naissance": null,
+"mort": null,
+"lat": 49.99944444444444,
+"lon": 8.27361111111111,
+"alias": [
+"Maguncia",
+"Mainz",
+"Mayence",
+"Mogontiacum"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 150
+},
+{
+"qid": "Q12584",
+"type": "lieu",
+"nom": "Maine-et-Loire",
+"notice": "département français numéro 49",
+"naissance": null,
+"mort": null,
+"lat": 47.45,
+"lon": -0.6,
+"alias": [
+"FR-49",
+"Maine-et-Loire",
+"Mayenne-et-Loire"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 100
+},
+{
+"qid": "Q304916",
+"type": "lieu",
+"nom": "Mainleus",
+"notice": "commune allemande",
+"naissance": null,
+"mort": null,
+"lat": 50.1,
+"lon": 11.379166666667,
+"alias": [
+"Mainleus"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 42
+}
+],
+"lieu|ilz": [
+{
+"qid": "Q302589",
+"type": "lieu",
+"nom": "Ilz",
+"notice": "commune autrichienne",
+"naissance": null,
+"mort": null,
+"lat": 47.086666666667,
+"lon": 15.926111111111,
+"alias": [
+"Ilz",
+"Ilz, Styria"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 28
+},
+{
+"qid": "Q267911",
+"type": "lieu",
+"nom": "Ilz",
+"notice": "rivière allemande, affluent de la rive gauche du Danube",
+"naissance": null,
+"mort": null,
+"lat": 48.575277777778,
+"lon": 13.475555555556,
+"alias": [
+"Ilz"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 25
+},
+{
+"qid": "Q1355984",
+"type": "lieu",
+"nom": "Iłża",
+"notice": "ville polonaise",
+"naissance": null,
+"mort": null,
+"lat": 51.166666666667,
+"lon": 21.25,
+"alias": [
+"Ilza",
+"Iłża"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 29
+},
+{
+"qid": "Q1659276",
+"type": "lieu",
+"nom": "Ilzbach",
+"notice": "watercourse in Styria, tributary of Feistritz",
+"naissance": null,
+"mort": null,
+"lat": 47.063177,
+"lon": 16.004307,
+"alias": [
+"Ilz",
+"Ilzbach"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 3
+},
+{
+"qid": "Q696084",
+"type": "lieu",
+"nom": "Ilztal",
+"notice": "commune autrichienne",
+"naissance": null,
+"mort": null,
+"lat": 47.145555555556,
+"lon": 15.771111111111,
+"alias": [
+"Ilztal"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 29
+}
+],
+"lieu|ems": [
+{
+"qid": "Q1648",
+"type": "lieu",
+"nom": "Ems",
+"notice": "fleuve d'Allemagne",
+"naissance": null,
+"mort": null,
+"lat": 53.32555556,
+"lon": 7.24472222,
+"alias": [
+"Ems"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 60
+},
+{
+"qid": "Q505214",
+"type": "lieu",
+"nom": "Emskirchen",
+"notice": "commune allemande",
+"naissance": null,
+"mort": null,
+"lat": 49.551388888889,
+"lon": 10.717777777778,
+"alias": [
+"Emskirchen"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 39
+},
+{
+"qid": "Q1339797",
+"type": "lieu",
+"nom": "Emst",
+"notice": "village néerlandais",
+"naissance": null,
+"mort": null,
+"lat": 52.315,
+"lon": 5.9725,
+"alias": [
+"Emst"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 17
+},
+{
+"qid": "Q895958",
+"type": "lieu",
+"nom": "Ems",
+"notice": "rivière allemande",
+"naissance": null,
+"mort": null,
+"lat": 51.1556,
+"lon": 9.43886,
+"alias": [
+"Ems",
+"Ems of the Eder"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 6
+},
+{
+"qid": "Q490670",
+"type": "lieu",
+"nom": "Bad Ems",
+"notice": "commune allemande",
+"naissance": null,
+"mort": null,
+"lat": 50.338055555556,
+"lon": 7.7105555555556,
+"alias": [
+"Bad Ems",
+"Ems"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 63
+}
+],
+"lieu|traisen": [
+{
+"qid": "Q682965",
+"type": "lieu",
+"nom": "Traisen",
+"notice": "commune autrichienne",
+"naissance": null,
+"mort": null,
+"lat": 48.043888888889,
+"lon": 15.608888888889,
+"alias": [
+"Traisen"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 31
+},
+{
+"qid": "Q700692",
+"type": "lieu",
+"nom": "Traisen",
+"notice": "river in Austria",
+"naissance": null,
+"mort": null,
+"lat": 48.3722,
+"lon": 15.8642,
+"alias": [
+"Traisen"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 21
+},
+{
+"qid": "Q680934",
+"type": "lieu",
+"nom": "Traisen",
+"notice": "commune allemande",
+"naissance": null,
+"mort": null,
+"lat": 49.820555555556,
+"lon": 7.8186111111111,
+"alias": [
+"Traisen"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 30
+},
+{
+"qid": "Q110686873",
+"type": "lieu",
+"nom": "Traisenbachrotte",
+"notice": "locality in Lilienfeld District",
+"naissance": null,
+"mort": null,
+"lat": 47.89416666666666,
+"lon": 15.511388888888888,
+"alias": [
+"Traisenbachrotte"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 1
+},
+{
+"qid": "Q2448353",
+"type": "lieu",
+"nom": "Traisenberg",
+"notice": "montagne des Alpes",
+"naissance": null,
+"mort": null,
+"lat": 47.8603,
+"lon": 15.4875,
+"alias": [
+"Traisenberg"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 4
+},
+{
+"qid": "Q63455811",
+"type": "lieu",
+"nom": "Traisenort",
+"notice": "locality in Lilienfeld District",
+"naissance": null,
+"mort": null,
+"lat": 48.0472222222222,
+"lon": 15.6388888888889,
+"alias": [
+"Traisenort"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 1
+}
+],
+"lieu|fribourg-en-brisgau": [
+{
+"qid": "Q2833",
+"type": "lieu",
+"nom": "Fribourg-en-Brisgau",
+"notice": "grande ville du Bade-Wurtemberg, Allemagne",
+"naissance": null,
+"mort": null,
+"lat": 47.995,
+"lon": 7.85,
+"alias": [
+"Freiburg",
+"Freiburg i. B.",
+"Freiburg i. Br.",
+"Freiburg im Breisgau",
+"Freiburg/Breisgau",
+"Fribourg en Brisgau",
+"Fribourg-en-Brisgau",
+"Stadt Freiburg"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 127
+},
+{
+"qid": "Q8167",
+"type": "lieu",
+"nom": "Fribourg-en-Brisgau",
+"notice": "district du Bade-Wurtemberg, Allemagne",
+"naissance": null,
+"mort": null,
+"lat": 48,
+"lon": 8.33,
+"alias": [
+"Freiburg Government Region",
+"Freiburg Region",
+"Fribourg-en-Brisgau",
+"district de Fribourg-en-Brisgau"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 48
+}
+],
+"personne|michel ney": [
+{
+"qid": "Q40756",
+"type": "personne",
+"nom": "Michel Ney",
+"notice": "maréchal d'Empire français",
+"naissance": 1769,
+"mort": 1815,
+"lat": null,
+"lon": null,
+"alias": [
+"Brave des braves",
+"Bravest of the Brave",
+"Marechal Ney",
+"Marshal Ney",
+"Maréchal Ney",
+"Michel Ney"
+],
+"titres": [
+{
+"qid": "Q166886",
+"debut": null,
+"fin": null
+}
+],
+"fonctions": [
+{
+"qid": "Q21032621",
+"debut": null,
+"fin": null
+}
+],
+"wikipedias": 60
+}
+],
+"lieu|lons-le-saunier": [
+{
+"qid": "Q203529",
+"type": "lieu",
+"nom": "Lons-le-Saunier",
+"notice": "commune française du département du Jura (chef-lieu)",
+"naissance": null,
+"mort": null,
+"lat": 46.674444444444,
+"lon": 5.5538888888889,
+"alias": [
+"Franciade",
+"Lons-le-Saulnier",
+"Lons-le-Saunier"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 68
+},
+{
+"qid": "Q1116153",
+"type": "lieu",
+"nom": "arrondissement de Lons-le-Saunier",
+"notice": "arrondissement français",
+"naissance": null,
+"mort": null,
+"lat": 46.6667,
+"lon": 5.55,
+"alias": [
+"arrondissement de Lons-le-Saunier",
+"arrondissement of Lons-le-Saunier"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 29
+},
+{
+"qid": "Q117882377",
+"type": "lieu",
+"nom": "station météorologique de Lons-le-Saunier",
+"notice": "station météorologique située dans le Jura, en France",
+"naissance": null,
+"mort": null,
+"lat": 46.692833,
+"lon": 5.517667,
+"alias": [
+"LONS LE SAUNIER",
+"Lons-le-Saunier weather station",
+"station météorologique de Lons-le-Saunier"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 0
+},
+{
+"qid": "Q2875515",
+"type": "lieu",
+"nom": "aérodrome de Lons-le-Saunier - Courlaoux",
+"notice": "aérodrome français",
+"naissance": null,
+"mort": null,
+"lat": 46.6766,
+"lon": 5.47119,
+"alias": [
+"Aeroport de Lons-le-Saunier - Courlaoux",
+"Aéroport De Lons-le-Saunier - Courlaoux",
+"Aéroport de Lons-le-Saunier - Courlaoux",
+"Aéroport de lons-le-saunier - courlaoux",
+"Lons-le-Saunier - Courlaoux Airport",
+"aérodrome de Lons-le-Saunier - Courlaoux"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 4
+},
+{
+"qid": "Q1725970",
+"type": "lieu",
+"nom": "canton de Lons-le-Saunier-Sud",
+"notice": "ancien canton français",
+"naissance": null,
+"mort": null,
+"lat": 46.64470898,
+"lon": 5.52705079,
+"alias": [
+"Canton De Lons-le-Saunier-Sud",
+"Canton de lons-le-saunier-sud",
+"canton de Lons-le-Saunier-Sud",
+"canton of Lons-le-Saunier-Sud"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 12
+},
+{
+"qid": "Q17622729",
+"type": "lieu",
+"nom": "canton de Lons-le-Saunier-2",
+"notice": "canton français",
+"naissance": null,
+"mort": null,
+"lat": 46.674444444,
+"lon": 5.553888888,
+"alias": [
+"canton de Lons-le-Saunier-2",
+"canton of Lons-le-Saunier-2"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 8
+}
+],
+"lieu|chalon-sur-saone": [
+{
+"qid": "Q203645",
+"type": "lieu",
+"nom": "Chalon-sur-Saône",
+"notice": "commune française du département de Saône-et-Loire",
+"naissance": null,
+"mort": null,
+"lat": 46.781111111111,
+"lon": 4.8538888888889,
+"alias": [
+"Chalon sur Saone",
+"Chalon-sur-Saône",
+"Chalon-sur-Soane",
+"Chalons sur Saône",
+"Champfleury",
+"Châlons-sur-Saône",
+"Côme-la-Montagne",
+"La Montagne",
+"Montagne-lès-Chalon",
+"Port-la-Montagne",
+"Rochefort-la-Vigne (ou Rochefort-des-Vignes)",
+"Saint-Cosme (réunie à Chalon-sur-Saône)",
+"Saint-Jean-des-Vignes (réunie à Chalon-sur-Saône)",
+"Saint-Martin-des-Champs (réunie à Chalon-sur-Saône)"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 78
+},
+{
+"qid": "Q700861",
+"type": "lieu",
+"nom": "arrondissement de Chalon-sur-Saône",
+"notice": "arrondissement de Saône-et-Loire, en France",
+"naissance": null,
+"mort": null,
+"lat": 46.75,
+"lon": 4.75,
+"alias": [
+"arrondissement de Chalon-sur-Saone",
+"arrondissement de Chalon-sur-Saône",
+"arrondissement of Chalon-sur-Saone",
+"arrondissement of Chalon-sur-Saône"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 31
+},
+{
+"qid": "Q22965692",
+"type": "lieu",
+"nom": "obélisque commémoratif de Chalon-sur-Saône",
+"notice": "obélisque à Chalon-sur-Saône (Saône-et-Loire)",
+"naissance": null,
+"mort": null,
+"lat": 46.784458,
+"lon": 4.852773,
+"alias": [
+"Chalon-sur-Saône obelisk",
+"obélisque commémoratif de Chalon-sur-Saône"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 2
+},
+{
+"qid": "Q600091",
+"type": "lieu",
+"nom": "canton de Chalon-sur-Saône-Sud",
+"notice": "ancien canton français",
+"naissance": null,
+"mort": null,
+"lat": 46.7515,
+"lon": 4.875888888888889,
+"alias": [
+"canton de Chalon-sur-Saône-Sud",
+"canton of Chalon-sur-Saone-Sud",
+"canton of Chalon-sur-Saône-Sud"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 11
+},
+{
+"qid": "Q1541013",
+"type": "lieu",
+"nom": "canton de Chalon-sur-Saône-Nord",
+"notice": "ancien canton français",
+"naissance": null,
+"mort": null,
+"lat": 46.82565994,
+"lon": 4.85501596,
+"alias": [
+"Canton de Chalon-sur-Saone-Nord",
+"canton de Chalon-sur-Saône-Nord",
+"canton of Chalon-sur-Saone-Nord",
+"canton of Chalon-sur-Saône-Nord"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 11
+},
+{
+"qid": "Q17175837",
+"type": "lieu",
+"nom": "canton de Chalon-sur-Saône-1",
+"notice": "canton français",
+"naissance": null,
+"mort": null,
+"lat": 46.78111111111111,
+"lon": 4.853888888888889,
+"alias": [
+"canton de Chalon-sur-Saône-1",
+"canton of Chalon-sur-Saône-1"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 7
+}
+],
+"lieu|capraia": [
+{
+"qid": "Q3593349",
+"type": "lieu",
+"nom": "île de Capraia",
+"notice": "île de l'archipel toscan",
+"naissance": null,
+"mort": null,
+"lat": 43.04166667,
+"lon": 9.80833333,
+"alias": [
+"Capraia",
+"Capraia Island",
+"Ile de Capraia",
+"Île de capraia",
+"île de Capraia"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 37
+},
+{
+"qid": "Q30023672",
+"type": "lieu",
+"nom": "Capraia",
+"notice": "chief town of the Italian municipality of Capraia Isola",
+"naissance": null,
+"mort": null,
+"lat": 43.05064,
+"lon": 9.84298,
+"alias": [
+"Capraia"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 2
+},
+{
+"qid": "Q82639",
+"type": "lieu",
+"nom": "Capraia e Limite",
+"notice": "commune italienne",
+"naissance": null,
+"mort": null,
+"lat": 43.75,
+"lon": 10.983333333333,
+"alias": [
+"Capraia e Limite"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 56
+},
+{
+"qid": "Q157733",
+"type": "lieu",
+"nom": "Capraia Isola",
+"notice": "commune italienne",
+"naissance": null,
+"mort": null,
+"lat": 43.0487,
+"lon": 9.8403,
+"alias": [
+"Capraia Isola"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 53
+},
+{
+"qid": "Q18484468",
+"type": "lieu",
+"nom": "Capraia",
+"notice": "établissement humain, Talla, Arezzo, Toscane, Italie",
+"naissance": null,
+"mort": null,
+"lat": 43.60336,
+"lon": 11.7534,
+"alias": [
+"Capraia"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 5
+},
+{
+"qid": "Q2258864",
+"type": "lieu",
+"nom": "Capraia",
+"notice": "île de l'archipel des îles Tremiti, province de Foggia, Pouilles",
+"naissance": null,
+"mort": null,
+"lat": 42.13591,
+"lon": 15.51214,
+"alias": [
+"Capraia",
+"Isola di Capraia"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 8
+}
+],
+"lieu|ile d'elbe": [
+{
+"qid": "Q45328",
+"type": "lieu",
+"nom": "île d'Elbe",
+"notice": "île italienne située en mer Tyrrhénienne",
+"naissance": null,
+"mort": null,
+"lat": 42.78,
+"lon": 10.275,
+"alias": [
+"Elba",
+"Elba Island",
+"Ile d'Elbe",
+"Île d’Elbe",
+"île d'Elbe"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 100
+}
+],
+"personne|chautard": [],
+"personne|andrieux": [],
+"personne|taillade": [],
+"lieu|noli": [
+{
+"qid": "Q270968",
+"type": "lieu",
+"nom": "Noli",
+"notice": "commune italienne",
+"naissance": null,
+"mort": null,
+"lat": 44.205691666667,
+"lon": 8.41615,
+"alias": [
+"Noli"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 60
+},
+{
+"qid": "Q30028230",
+"type": "lieu",
+"nom": "Noli",
+"notice": "chief town of the homonym municipality",
+"naissance": null,
+"mort": null,
+"lat": 44.20608,
+"lon": 8.41458,
+"alias": [
+"Noli"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 1
+}
+],
+"lieu|golfe-juan": [
+{
+"qid": "Q2617965",
+"type": "lieu",
+"nom": "Golfe-Juan",
+"notice": "station balnéaire française",
+"naissance": null,
+"mort": null,
+"lat": 43.56722,
+"lon": 7.07417,
+"alias": [
+"Golfe-Juan"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 12
+},
+{
+"qid": "Q19925407",
+"type": "lieu",
+"nom": "golfe Juan",
+"notice": "golfe de la côte française de la mer Méditerranée",
+"naissance": null,
+"mort": null,
+"lat": 43.558611111111,
+"lon": 7.0933333333333,
+"alias": [
+"Golfe Juan",
+"golfe Juan"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 4
+}
+],
+"lieu|barreme": [
+{
+"qid": "Q840218",
+"type": "lieu",
+"nom": "Barrême",
+"notice": "commune française du département des Alpes-de-Haute-Provence",
+"naissance": null,
+"mort": null,
+"lat": 43.953611111111,
+"lon": 6.3677777777778,
+"alias": [
+"Barrema",
+"Barreme",
+"Barrême",
+"Gévaudan"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 48
+},
+{
+"qid": "Q118246359",
+"type": "lieu",
+"nom": "station météorologique de Barrême",
+"notice": "station météorologique située dans les Alpes-de-Haute-Provence, en France",
+"naissance": null,
+"mort": null,
+"lat": 43.957167,
+"lon": 6.372333,
+"alias": [
+"BARREME",
+"Barrême weather station",
+"station météorologique de Barrême"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 0
+},
+{
+"qid": "Q1724398",
+"type": "lieu",
+"nom": "canton de Barrême",
+"notice": "ancien canton français",
+"naissance": null,
+"mort": null,
+"lat": 43.95416667,
+"lon": 6.36861111,
+"alias": [
+"Canton De Barrême",
+"Canton de Barreme",
+"Canton de barrême",
+"canton de Barrême",
+"canton of Barreme",
+"canton of Barrême"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 15
+}
+],
+"lieu|digne-les-bains": [
+{
+"qid": "Q181306",
+"type": "lieu",
+"nom": "Digne-les-Bains",
+"notice": "commune française du département des Alpes-de-Haute-Provence (chef-lieu)",
+"naissance": null,
+"mort": null,
+"lat": 44.0925,
+"lon": 6.2355555555556,
+"alias": [
+"Courbons",
+"Digne",
+"Digne-les-Bains",
+"Les Dourbes",
+"Les Sieyes"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 80
+},
+{
+"qid": "Q16627318",
+"type": "lieu",
+"nom": "canton de Digne-les-Bains-2",
+"notice": "canton français",
+"naissance": null,
+"mort": null,
+"lat": 44.0925,
+"lon": 6.235556111111111,
+"alias": [
+"Digne-les-Bains-2",
+"canton de Digne-les-Bains-2",
+"canton of Digne-les-Bains-2"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 7
+},
+{
+"qid": "Q701110",
+"type": "lieu",
+"nom": "arrondissement de Digne-les-Bains",
+"notice": "arrondissement français",
+"naissance": null,
+"mort": null,
+"lat": 44.1,
+"lon": 6.23333,
+"alias": [
+"Arrondissement De Digne-les-Bains",
+"Arrondissement de Digne",
+"Arrondissement de digne-les-bains",
+"arrondissement de Digne-les-Bains",
+"arrondissement of Digne-les-Bains"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 32
+},
+{
+"qid": "Q23301866",
+"type": "lieu",
+"nom": "monument aux morts de Digne-les-Bains",
+"notice": "monument de Digne-les-Bains, France",
+"naissance": null,
+"mort": null,
+"lat": 44.0909,
+"lon": 6.231,
+"alias": [
+"Digne-les-Bains War Memorial",
+"monument aux morts de Digne-les-Bains"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 1
+},
+{
+"qid": "Q1725155",
+"type": "lieu",
+"nom": "canton de Digne-les-Bains-Ouest",
+"notice": "ancien canton français",
+"naissance": null,
+"mort": null,
+"lat": 44.09333333,
+"lon": 6.23638889,
+"alias": [
+"Canton De Digne-les-Bains-Ouest",
+"Canton de digne-les-bains-ouest",
+"canton de Digne-les-Bains-Ouest",
+"canton of Digne-les-Bains-Ouest"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 15
+},
+{
+"qid": "Q16627315",
+"type": "lieu",
+"nom": "canton de Digne-les-Bains-1",
+"notice": "canton français",
+"naissance": null,
+"mort": null,
+"lat": 44.0925,
+"lon": 6.235556111111111,
+"alias": [
+"canton de Digne-les-Bains-1",
+"canton of Digne-les-Bains-1"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 7
+}
+],
+"lieu|castellane": [
+{
+"qid": "Q207083",
+"type": "lieu",
+"nom": "Castellane",
+"notice": "commune française du département des Alpes-de-Haute-Provence",
+"naissance": null,
+"mort": null,
+"lat": 43.846666666667,
+"lon": 6.5133333333333,
+"alias": [
+"Castelana",
+"Castellane"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 65
+},
+{
+"qid": "Q110589966",
+"type": "lieu",
+"nom": "Castellane",
+"notice": "station du tramway de Marseille",
+"naissance": null,
+"mort": null,
+"lat": 43.28542138177367,
+"lon": 5.3846640665639125,
+"alias": [
+"Castellane"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 1
+},
+{
+"qid": "Q1048713",
+"type": "lieu",
+"nom": "Castellane",
+"notice": "rivière de France",
+"naissance": null,
+"mort": null,
+"lat": 42.656819,
+"lon": 2.194544,
+"alias": [
+"Castellana",
+"Castellane",
+"Ruisseau la Castillane",
+"ruisseau la Castillane"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 5
+},
+{
+"qid": "Q52009",
+"type": "lieu",
+"nom": "Castellaneta",
+"notice": "commune italienne",
+"naissance": null,
+"mort": null,
+"lat": 40.633333333333,
+"lon": 16.933333333333,
+"alias": [
+"Castellaneta"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 55
+},
+{
+"qid": "Q2941375",
+"type": "lieu",
+"nom": "Castellane",
+"notice": "quartier administratif du 6e arrondissement de Marseille (France)",
+"naissance": null,
+"mort": null,
+"lat": 43.2858501,
+"lon": 5.3835439,
+"alias": [
+"Castellane",
+"Castellane, Marseille"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 2
+}
+],
+"lieu|basses-alpes": [
+{
+"qid": "Q3131",
+"type": "lieu",
+"nom": "Alpes-de-Haute-Provence",
+"notice": "département français numéro 04",
+"naissance": null,
+"mort": null,
+"lat": 44.095277777778,
+"lon": 6.24,
+"alias": [
+"Alpes-de-Haute-Provence",
+"FR-04",
+"Haute-Provence",
+"Nord-de-Provence",
+"département des Alpes-de-Haute-Provence",
+"département des Basses-Alpes"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 101
+}
+],
+"personne|pierre cambronne": [
+{
+"qid": "Q472540",
+"type": "personne",
+"nom": "Pierre Cambronne",
+"notice": "général français",
+"naissance": 1770,
+"mort": 1842,
+"lat": null,
+"lon": null,
+"alias": [
+"Cambronne",
+"Cambronniser",
+"Pierre Cambronne",
+"Pierre Jacques Étienne Cambronne",
+"Pierre-Jacques-Etienne Cambronne",
+"Pierre-Jacques-Étienne Cambronne"
+],
+"titres": [
+{
+"qid": "Q165503",
+"debut": null,
+"fin": null
+}
+],
+"fonctions": [
+{
+"qid": "Q21034738",
+"debut": "1815-06-02",
+"fin": null
+},
+{
+"qid": "Q65521982",
+"debut": "1832",
+"fin": null
+}
+],
+"wikipedias": 21
+}
+],
+"lieu|sisteron": [
+{
+"qid": "Q271085",
+"type": "lieu",
+"nom": "Sisteron",
+"notice": "commune française du département des Alpes-de-Haute-Provence",
+"naissance": null,
+"mort": null,
+"lat": 44.19,
+"lon": 5.9463888888889,
+"alias": [
+"Segustero",
+"Sisteron"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 61
+},
+{
+"qid": "Q117881626",
+"type": "lieu",
+"nom": "station météorologique de Sisteron",
+"notice": "station météorologique située dans les Alpes-de-Haute-Provence, en France",
+"naissance": null,
+"mort": null,
+"lat": 44.2245,
+"lon": 5.916,
+"alias": [
+"SISTERON",
+"Sisteron weather station",
+"station météorologique de Sisteron"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 0
+},
+{
+"qid": "Q2875640",
+"type": "lieu",
+"nom": "aérodrome de Sisteron-Thèze",
+"notice": "aérodrome français",
+"naissance": null,
+"mort": null,
+"lat": 44.28666666666667,
+"lon": 5.929166666666667,
+"alias": [
+"Aérodrome de Sisteron Thèze",
+"Sisteron-Vaumeilh Airfield",
+"aérodrome de Sisteron-Thèze"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 3
+},
+{
+"qid": "Q1523272",
+"type": "lieu",
+"nom": "canton de Sisteron",
+"notice": "canton français",
+"naissance": null,
+"mort": null,
+"lat": 44.19,
+"lon": 5.946388888,
+"alias": [
+"canton de Sisteron",
+"canton of Sisteron"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 14
+}
+],
+"lieu|gap": [
+{
+"qid": "Q175081",
+"type": "lieu",
+"nom": "Gap",
+"notice": "commune française du département des Hautes-Alpes (chef-lieu)",
+"naissance": null,
+"mort": null,
+"lat": 44.558611111111,
+"lon": 6.0777777777778,
+"alias": [
+"Gap"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 82
+},
+{
+"qid": "Q692032",
+"type": "lieu",
+"nom": "Gap",
+"notice": "census-designated place",
+"naissance": null,
+"mort": null,
+"lat": 39.98736,
+"lon": -76.019254,
+"alias": [
+"Gap",
+"Gap, PA",
+"Gap, Pennsylvania"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 23
+},
+{
+"qid": "Q17",
+"type": "lieu",
+"nom": "Japon",
+"notice": "pays d'Asie de l'Est",
+"naissance": null,
+"mort": null,
+"lat": 35,
+"lon": 136,
+"alias": [
+"Iapan",
+"Iapon",
+"Jap.",
+"Japan",
+"Japon",
+"Land of Rising Sun",
+"Land of the Rising Sun",
+"Nihon-koku",
+"Nippon-koku",
+"State of Japan",
+"le Japon",
+"pays du soleil levant",
+"État du Japon"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 419
+},
+{
+"qid": "Q55596",
+"type": "lieu",
+"nom": "Gapan",
+"notice": "ville en Nueva Ecija, Filipijnen",
+"naissance": null,
+"mort": null,
+"lat": 15.312222222222223,
+"lon": 120.94888888888889,
+"alias": [
+"City of Gapan",
+"Gapan",
+"Gapan City",
+"Gapan, Nueva Ecija"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 29
+}
+],
+"lieu|dauphine": [
+{
+"qid": "Q151999",
+"type": "lieu",
+"nom": "Dauphiné",
+"notice": "ancienne province française",
+"naissance": null,
+"mort": null,
+"lat": 45.38333333333333,
+"lon": 5.733333333333333,
+"alias": [
+"Dauphine",
+"Dauphine Viennois",
+"Dauphiné",
+"Dauphiné Viennois",
+"Province de Dauphiné",
+"Province du Dauphiné"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 49
+},
+{
+"qid": "Q102173191",
+"type": "lieu",
+"nom": "Dauphiné",
+"notice": "région historique de France",
+"naissance": null,
+"mort": null,
+"lat": 45,
+"lon": 5.25,
+"alias": [
+"Dauphiné"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 4
+}
+],
+"lieu|saint-bonnet-en-champsaur": [
+{
+"qid": "Q28426196",
+"type": "lieu",
+"nom": "Saint-Bonnet-en-Champsaur",
+"notice": "commune française du département des Hautes-Alpes",
+"naissance": null,
+"mort": null,
+"lat": 44.681944444444,
+"lon": 6.0763888888889,
+"alias": [
+"Bonnet-Libre",
+"Saint-Bonnet",
+"Saint-Bonnet-en-Champsaur",
+"Sant Bonet"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 24
+},
+{
+"qid": "Q1020792",
+"type": "lieu",
+"nom": "Saint-Bonnet-en-Champsaur",
+"notice": "ancienne commune française du département des Hautes-Alpes",
+"naissance": null,
+"mort": null,
+"lat": 44.681944444444,
+"lon": 6.0763888888889,
+"alias": [
+"Saint-Bonnet",
+"Saint-Bonnet-en-Champsaur"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 26
+},
+{
+"qid": "Q950332",
+"type": "lieu",
+"nom": "canton de Saint-Bonnet-en-Champsaur",
+"notice": "canton français",
+"naissance": null,
+"mort": null,
+"lat": 44.68194388888889,
+"lon": 6.076388888888889,
+"alias": [
+"canton de Saint-Bonnet-en-Champsaur",
+"canton of Saint-Bonnet-en-Champsaur"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 16
+},
+{
+"qid": "Q49365231",
+"type": "lieu",
+"nom": null,
+"notice": "",
+"naissance": null,
+"mort": null,
+"lat": 44.68333,
+"lon": 6.08333,
+"alias": [],
+"titres": [],
+"fonctions": [],
+"wikipedias": 1
+},
+{
+"qid": "Q117881649",
+"type": "lieu",
+"nom": "station météorologique de Saint-Bonnet-en-Champsaur",
+"notice": "station météorologique située dans les Hautes-Alpes, en France",
+"naissance": null,
+"mort": null,
+"lat": 44.684167,
+"lon": 6.072778,
+"alias": [
+"ST-BONNET CHAMPSAUR",
+"Saint-Bonnet-en-Champsaur weather station",
+"station météorologique de Saint-Bonnet-en-Champsaur"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 0
+},
+{
+"qid": "Q49465314",
+"type": "lieu",
+"nom": null,
+"notice": "",
+"naissance": null,
+"mort": null,
+"lat": 44.6823,
+"lon": 6.0767,
+"alias": [],
+"titres": [],
+"fonctions": [],
+"wikipedias": 1
+}
+],
+"institution|7e regiment d'infanterie de ligne": [
+{
+"qid": "Q2818408",
+"type": "institution",
+"nom": "7e régiment d'infanterie",
+"notice": "French Army regiment",
+"naissance": null,
+"mort": null,
+"lat": null,
+"lon": null,
+"alias": [
+"7e Régiment d’Infanterie de Ligne",
+"7e regiment d'infanterie",
+"7e régiment d'infanterie",
+"7e régiment d'infanterie de ligne",
+"7e régiment d’infanterie",
+"7th Infantry Regiment",
+"7th Line Infantry Regiment",
+"Champagne-Infanterie",
+"Regiment de Champagne",
+"Régiment de champagne"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 4
+},
+{
+"qid": "Q136207262",
+"type": "institution",
+"nom": "7e régiment d'infanterie de ligne",
+"notice": "",
+"naissance": null,
+"mort": null,
+"lat": null,
+"lon": null,
+"alias": [
+"7e régiment d'infanterie de ligne",
+"7th Line Infantry Regiment"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 2
+}
+],
+"personne|charles de la bedoyere": [
+{
+"qid": "Q660916",
+"type": "personne",
+"nom": "Charles Angélique François Huchet de La Bédoyère",
+"notice": "général français",
+"naissance": 1786,
+"mort": 1815,
+"lat": null,
+"lon": null,
+"alias": [
+"Charles Angélique François Huchet de La Bédoyère",
+"Charles de La Bedoyere",
+"Charles de la Bédoyère"
+],
+"titres": [
+{
+"qid": "Q3519259",
+"debut": null,
+"fin": null
+}
+],
+"fonctions": [
+{
+"qid": "Q21034738",
+"debut": "1815-06-02",
+"fin": "1815"
+},
+{
+"qid": "Q369894",
+"debut": "1815-03-26",
+"fin": "1815-06-18"
+}
+],
+"wikipedias": 14
+}
+],
+"institution|division de grenoble": [],
+"lieu|faubourg saint-joseph, grenoble": [],
+"institution|3e regiment du genie": [
+{
+"qid": "Q2816633",
+"type": "institution",
+"nom": "3e régiment du génie",
+"notice": "régiment de l'armée de terre",
+"naissance": null,
+"mort": null,
+"lat": null,
+"lon": null,
+"alias": [
+"3e Génie",
+"3e Régiment du Génie",
+"3e regiment du genie",
+"3e régiment du génie",
+"GENIE : 3e régiment du génie"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 3
+}
+],
+"institution|4e regiment d'artillerie de ligne": [],
+"institution|5e regiment d'infanterie de ligne": [
+{
+"qid": "Q129682",
+"type": "institution",
+"nom": "5e régiment d'infanterie de ligne",
+"notice": "régiment de français",
+"naissance": null,
+"mort": null,
+"lat": null,
+"lon": null,
+"alias": [
+"5e regiment d'infanterie",
+"5e regiment d'infanterie de ligne",
+"5e régiment d'infanterie",
+"5e régiment d'infanterie de ligne",
+"5e régiment d’infanterie",
+"5e régiment d’infanterie de ligne",
+"Légion de l'Aveyron",
+"Légion de la Drôme",
+"Regiment de Valirault",
+"Regiment des gardes du roi de Navarre",
+"Régiment de Valirault",
+"Régiment des gardes du roi de navarre"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 4
+},
+{
+"qid": "Q118954419",
+"type": "institution",
+"nom": "5e régiment d'infanterie de ligne",
+"notice": "military unit of the Kingdom of Holland",
+"naissance": null,
+"mort": null,
+"lat": null,
+"lon": null,
+"alias": [
+"4e régiment d'infanterie de ligne",
+"4th Line Infantry Regiment",
+"5e régiment d'infanterie de ligne",
+"5e régiment d'infanterie hollandais",
+"5th Infantry Regiment",
+"5th Line Infantry Regiment"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 2
+}
+],
+"institution|11e regiment d'infanterie de ligne": [
+{
+"qid": "Q2807157",
+"type": "institution",
+"nom": "11e régiment d'infanterie",
+"notice": "",
+"naissance": null,
+"mort": null,
+"lat": null,
+"lon": null,
+"alias": [
+"11e Régiment d'Infanterie de Ligne",
+"11e regiment d'infanterie de ligne",
+"11e régiment d'infanterie",
+"11e régiment d'infanterie de ligne",
+"11e régiment d’infanterie",
+"11th Infantry Regiment (France)",
+"Regiment de la Marine",
+"Régiment de la marine",
+"Régiment d’infanterie de la Marine"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 4
+}
+],
+"institution|4e regiment de hussards": [
+{
+"qid": "Q2817056",
+"type": "institution",
+"nom": "4e régiment de hussards",
+"notice": "unité de cavalerie de l'armée française",
+"naissance": null,
+"mort": null,
+"lat": null,
+"lon": null,
+"alias": [
+"4e Régiment de Hussards",
+"4e hussards",
+"4e regiment de hussards",
+"4e régiment de hussard",
+"4e régiment de hussards",
+"4th Hussar Regiment",
+"Conflans-Hussards",
+"Dragons-Chasseurs de Conflans",
+"Régiment Colonel-Général hussards",
+"Régiment de hussards Colonel-Général",
+"Régiment des hussards de Saxe"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 4
+},
+{
+"qid": "Q3143475",
+"type": "institution",
+"nom": "Hussards de Saxe",
+"notice": "régiment français de cavalerie, de 1776 à 1792",
+"naissance": null,
+"mort": null,
+"lat": null,
+"lon": null,
+"alias": [
+"4e regiment de hussards (1791-1793)",
+"4e régiment de hussards (1791-1793)",
+"Hussards de Saxe",
+"Régiment de Conflans-Hussards",
+"Régiment de Saxe-Hussards",
+"Régiment de hussards de Saxe-Conflans",
+"Régiment des Dragons-Chasseurs de Conflans",
+"Régiment des chasseurs de Fischer"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 2
+}
+],
+"institution|municipalite de grenoble": [],
+"evenement|bataille de marengo": [
+{
+"qid": "Q273011",
+"type": "evenement",
+"nom": "bataille de Marengo",
+"notice": "victoire française décisive lors de la deuxième coalition (14 juin 1800)",
+"naissance": null,
+"mort": null,
+"lat": 44.883333333333,
+"lon": 8.6833333333333,
+"alias": [
+"Battle of Marengo",
+"Campagne de Marengo",
+"bataille de Marengo"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 47
+},
+{
+"qid": "Q131580388",
+"type": "evenement",
+"nom": "Bataille de Marengo, 14 juin 1800",
+"notice": "tableau de Louis-François Lejeune",
+"naissance": null,
+"mort": null,
+"lat": null,
+"lon": null,
+"alias": [
+"Bataille de Marengo",
+"Bataille de Marengo, 14 juin 1800",
+"Bataille de Maringo, le 15 prairial an 8",
+"The Battle of Marengo"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 1
+},
+{
+"qid": "Q108797248",
+"type": "evenement",
+"nom": "Bataille de Marengo : charge du 12e Hussards BOYER 776",
+"notice": "document du fonds Boyer",
+"naissance": null,
+"mort": null,
+"lat": null,
+"lon": null,
+"alias": [
+"BOYER 776",
+"Bataille de Marengo : charge du 12e Hussards BOYER 776"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 0
+},
+{
+"qid": "Q108797242",
+"type": "evenement",
+"nom": "Bataille de Marengo BOYER 782",
+"notice": "document du fonds Boyer",
+"naissance": null,
+"mort": null,
+"lat": null,
+"lon": null,
+"alias": [
+"BOYER 782",
+"Bataille de Marengo BOYER 782"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 0
+},
+{
+"qid": "Q108797263",
+"type": "evenement",
+"nom": "Bataille de Marengo : le général Desaix BOYER 763",
+"notice": "document du fonds Boyer",
+"naissance": null,
+"mort": null,
+"lat": null,
+"lon": null,
+"alias": [
+"BOYER 763",
+"Bataille de Marengo : le général Desaix BOYER 763"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 0
+},
+{
+"qid": "Q108797249",
+"type": "evenement",
+"nom": "Bataille de Marengo BOYER 775",
+"notice": "document du fonds Boyer",
+"naissance": null,
+"mort": null,
+"lat": null,
+"lon": null,
+"alias": [
+"BOYER 775",
+"Bataille de Marengo BOYER 775"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 0
+}
+],
+"institution|13e regiment de dragons": [
+{
+"qid": "Q186903",
+"type": "institution",
+"nom": "13e régiment de dragons parachutistes",
+"notice": "unité créée en 1676 et intégré aux forces spéciales de l'armée française",
+"naissance": null,
+"mort": null,
+"lat": null,
+"lon": null,
+"alias": [
+"13e RDP",
+"13e régiment de dragons",
+"13e régiment de dragons parachutistes",
+"13th Parachute Dragoon Regiment",
+"Dragons de Condé",
+"le 13",
+"régiment de dragons de Monsieur",
+"régiment de dragons de l'Impératrice"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 10
+},
+{
+"qid": "Q4114485",
+"type": "institution",
+"nom": "13e régiment de dragons",
+"notice": "13 Pułk Dragonów im. Hrabiego Münnicha",
+"naissance": null,
+"mort": null,
+"lat": null,
+"lon": null,
+"alias": [
+"13e régiment de dragons",
+"13th Dragoon Military Order Regiment"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 3
+},
+{
+"qid": "Q2239317",
+"type": "institution",
+"nom": "13e régiment de dragons schleswigois-holsteinois",
+"notice": "",
+"naissance": null,
+"mort": null,
+"lat": null,
+"lon": null,
+"alias": [
+"13e régiment de dragons schleswigois-holsteinois",
+"Schleswig-Holsteinisches Dragoner-Regiment Nr. 13"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 4
+},
+{
+"qid": "Q663845",
+"type": "institution",
+"nom": "16e régiment de hussards",
+"notice": "unité de cavalerie autrichienne",
+"naissance": null,
+"mort": null,
+"lat": null,
+"lon": null,
+"alias": [
+"10e régiment de ulans",
+"13e régiment de dragons",
+"16e régiment de hussards",
+"6e régiment de chevau-légers",
+"6e régiment de chevaux-légers"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 6
+},
+{
+"qid": "Q667372",
+"type": "institution",
+"nom": "13e régiment de dragons",
+"notice": "unité de cavalerie de l'armée austro-hongroise",
+"naissance": null,
+"mort": null,
+"lat": null,
+"lon": null,
+"alias": [
+"13e régiment de dragons",
+"13e régiment de dragons « Eugène prince de Savoie »",
+"Savoyen Dragoon Regiment",
+"régiment de dragons « Savoie »"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 6
+}
+],
+"personne|charles-philippe de france, comte d'artois": [],
+"institution|directoire executif (france)": [],
+"evenement|campagne d'italie (1796)": [],
+"evenement|bataille de montenotte": [
+{
+"qid": "Q974166",
+"type": "evenement",
+"nom": "bataille de Montenotte",
+"notice": "Victoire Napoléonienne (1796)",
+"naissance": null,
+"mort": null,
+"lat": 44.4,
+"lon": 8.26667,
+"alias": [
+"Battle of Montenotte",
+"bataille de Montenotte"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 20
+}
+],
+"lieu|voltri": [
+{
+"qid": "Q1516072",
+"type": "lieu",
+"nom": "Voltri",
+"notice": "établissement humain, Gênes, Ligurie, Italie",
+"naissance": null,
+"mort": null,
+"lat": 44.42972222,
+"lon": 8.75166667,
+"alias": [
+"Voltri"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 11
+}
+],
+"personne|jean-baptiste cervoni": [
+{
+"qid": "Q3163934",
+"type": "personne",
+"nom": "Jean-Baptiste Cervoni",
+"notice": "général français",
+"naissance": 1765,
+"mort": 1809,
+"lat": null,
+"lon": null,
+"alias": [
+"Jean Baptiste Cervoni",
+"Jean-Baptiste Cervoni"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 7
+}
+],
+"institution|70e demi-brigade d'infanterie de ligne": [],
+"institution|99e demi-brigade d'infanterie de ligne": [],
+"lieu|madonna di savona": [],
+"lieu|monte-legino": [],
+"lieu|altare": [
+{
+"qid": "Q270504",
+"type": "lieu",
+"nom": "Altare",
+"notice": "commune italienne",
+"naissance": null,
+"mort": null,
+"lat": 44.3362,
+"lon": 8.344,
+"alias": [
+"Altare",
+"Altare (Italy)"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 53
+},
+{
+"qid": "Q2450825",
+"type": "lieu",
+"nom": "Altares",
+"notice": "freguesia du Portugal",
+"naissance": null,
+"mort": null,
+"lat": 38.788955555556,
+"lon": -27.29585,
+"alias": [
+"Altares"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 12
+},
+{
+"qid": "Q728066",
+"type": "lieu",
+"nom": "Altarejos",
+"notice": "commune espagnole",
+"naissance": null,
+"mort": null,
+"lat": 39.9128007,
+"lon": -2.3552232,
+"alias": [
+"Altarejos"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 39
+},
+{
+"qid": "Q24011629",
+"type": "lieu",
+"nom": "Altarejos",
+"notice": "établissement humain en Espagne",
+"naissance": null,
+"mort": null,
+"lat": 39.91258,
+"lon": -2.35692,
+"alias": [
+"Altarejos"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 2
+}
+],
+"personne|antoine-christophe saliceti": [
+{
+"qid": "Q772429",
+"type": "personne",
+"nom": "Christophe Saliceti",
+"notice": "avocat, politicien et dignitaire impérial français",
+"naissance": 1757,
+"mort": 1809,
+"lat": null,
+"lon": null,
+"alias": [
+"Antoine Christophe Saliceti",
+"Antoine Salicetti",
+"Christophe Saliceti"
+],
+"titres": [],
+"fonctions": [
+{
+"qid": "Q28218611",
+"debut": "1797-04-10",
+"fin": "1799-12-26"
+},
+{
+"qid": "Q28218485",
+"debut": "1789-06-03",
+"fin": "1791-09-30"
+},
+{
+"qid": "Q59854914",
+"debut": "1792-09-17",
+"fin": "1795-10-26"
+},
+{
+"qid": "Q20808382",
+"debut": "1792-09-17",
+"fin": "1795-10-26"
+}
+],
+"wikipedias": 15
+}
+],
+"personne|philipp pittoni von dannenfeld, comte d'argenteau": [],
+"personne|roccavina": [],
+"lieu|lac de garde": [
+{
+"qid": "Q6414",
+"type": "lieu",
+"nom": "lac de Garde",
+"notice": "lac italien",
+"naissance": null,
+"mort": null,
+"lat": 45.633333333333,
+"lon": 10.666666666667,
+"alias": [
+"(Lago) Benaco",
+"Benaco",
+"Benacus",
+"Lach de Garda",
+"Lago di Garda",
+"Lake Garda",
+"lac de Garde"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 88
+}
+],
+"personne|provediteur general de verone en 1796": [],
+"institution|troupes du provediteur general de verone": [],
+"evenement|combat de borghetto (1796)": [],
+"lieu|borghetto sul mincio": [],
+"evenement|passage du mincio (1796)": [],
+"institution|senat de venise": [],
+"personne|deux sages du conseil de venise": [],
+"personne|louis xviii": [
+{
+"qid": "Q7750",
+"type": "personne",
+"nom": "Louis XVIII",
+"notice": "roi de France et de Navarre de 1814 à 1815 et de 1815 à 1824",
+"naissance": 1755,
+"mort": 1824,
+"lat": null,
+"lon": null,
+"alias": [
+"Louis Stanislas Xavier de France",
+"Louis XVIII",
+"Louis XVIII de France",
+"Louis XVIII of France",
+"Monsieur, frère du Roi",
+"Provence",
+"comte de Provence",
+"le Désiré",
+"the Desired"
+],
+"titres": [
+{
+"qid": "Q166886",
+"debut": null,
+"fin": null
+}
+],
+"fonctions": [
+{
+"qid": "Q3439814",
+"debut": "1814-04-06",
+"fin": "1815-03-20"
+},
+{
+"qid": "Q3439814",
+"debut": "1815-07-08",
+"fin": "1824-09-16"
+},
+{
+"qid": "Q19808845",
+"debut": "1815-07-08",
+"fin": "1824-09-16"
+},
+{
+"qid": "Q19808845",
+"debut": "1814-05-30",
+"fin": "1815-03-20"
+},
+{
+"qid": "Q106505458",
+"debut": "1772",
+"fin": "1791"
+},
+{
+"qid": "Q21095877",
+"debut": "1755",
+"fin": null
+},
+{
+"qid": "Q21095876",
+"debut": null,
+"fin": null
+}
+],
+"wikipedias": 90
+}
+],
+"personne|francesco dona": [
+{
+"qid": "Q113768424",
+"type": "personne",
+"nom": "Francesco Dona",
+"notice": "",
+"naissance": 1744,
+"mort": 1815,
+"lat": null,
+"lon": null,
+"alias": [
+"Francesco Dona",
+"Francesco Donà"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 0
+}
+],
+"personne|leonardo giustiniani": [],
+"institution|armee francaise d'italie": [],
+"institution|grand conseil de la republique de venise": [],
+"institution|inquisiteurs d'etat de la republique de venise": [],
+"institution|venitiens": [],
+"lieu|terraferma venitienne": [],
+"personne|laugier": [],
+"personne|grand amiral de la republique de venise": [],
+"institution|francais": [
+{
+"qid": "Q150",
+"type": "institution",
+"nom": "français",
+"notice": "langue romane",
+"naissance": null,
+"mort": null,
+"lat": 48.85,
+"lon": 2.35,
+"alias": [
+"French",
+"French language",
+"français",
+"langue de Molière",
+"langue française"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 354
+},
+{
+"qid": "Q21482491",
+"type": "institution",
+"nom": "Français",
+"notice": "nom de famille",
+"naissance": null,
+"mort": null,
+"lat": null,
+"lon": null,
+"alias": [
+"Français"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 1
+},
+{
+"qid": "Q121842",
+"type": "institution",
+"nom": "Français",
+"notice": "citoyens ou résidents de France",
+"naissance": null,
+"mort": null,
+"lat": null,
+"lon": null,
+"alias": [
+"France residents",
+"Français",
+"Françaises",
+"French",
+"French people",
+"Frenchman",
+"Frenchmen",
+"Frenchwoman",
+"Frenchwomen",
+"les Français",
+"les Françaises",
+"peuple français",
+"the French"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 112
+},
+{
+"qid": "Q1450506",
+"type": "institution",
+"nom": "français canadien",
+"notice": "dialecte du français",
+"naissance": null,
+"mort": null,
+"lat": null,
+"lon": null,
+"alias": [
+"Canadian French",
+"French (Canadian)",
+"French from Canada",
+"French of Canada",
+"French, Canadian",
+"francais canadien",
+"français Canadien",
+"français canadien",
+"français du Canada",
+"français parlé au Canada",
+"la langue français au Canada",
+"le français au Canada",
+"le français parlé au Canada",
+"parler canadien"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 29
+},
+{
+"qid": "Q3083181",
+"type": "institution",
+"nom": "Français",
+"notice": "album de Michel Sardou, sorti en 2000",
+"naissance": null,
+"mort": null,
+"lat": null,
+"lon": null,
+"alias": [
+"Francais",
+"Français"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 1
+},
+{
+"qid": "Q1473289",
+"type": "institution",
+"nom": "moyen français",
+"notice": "variété historique du français parlée à la fin du Moyen Âge et à la Renaissance",
+"naissance": null,
+"mort": null,
+"lat": null,
+"lon": null,
+"alias": [
+"Middle French",
+"Middle French language",
+"français moyen",
+"frm",
+"moyen français"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 36
+}
+],
+"institution|congregation de milan": [],
+"institution|regiments esclavons de la republique de venise": [],
+"evenement|vepres siciliennes": [
+{
+"qid": "Q207327",
+"type": "evenement",
+"nom": "Vêpres siciliennes",
+"notice": "soulèvement en Sicile",
+"naissance": null,
+"mort": null,
+"lat": 38.09972222222222,
+"lon": 13.363055555555556,
+"alias": [
+"Sicilian Vespers",
+"Vepres siciliennes",
+"Vêpres siciliennes"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 55
+}
+],
+"institution|lion de saint-marc": [
+{
+"qid": "Q1861098",
+"type": "institution",
+"nom": "lion de saint Marc",
+"notice": "représentation de l'évangéliste saint Marc",
+"naissance": null,
+"mort": null,
+"lat": null,
+"lon": null,
+"alias": [
+"Lion of Saint Mark",
+"lion de saint Marc"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 26
+},
+{
+"qid": "Q3830575",
+"type": "institution",
+"nom": "Lion de saint Marc",
+"notice": "peinture de Vittore Carpaccio",
+"naissance": null,
+"mort": null,
+"lat": null,
+"lon": null,
+"alias": [
+"Lion de saint Marc",
+"Lion of Saint Mark"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 3
+},
+{
+"qid": "Q22075456",
+"type": "institution",
+"nom": "Lion de Saint-Marc",
+"notice": "sculpture d'Anne Marie Carl-Nielsen",
+"naissance": null,
+"mort": null,
+"lat": null,
+"lon": null,
+"alias": [
+"Lion de Saint-Marc",
+"Lion of Saint Mark"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 0
+},
+{
+"qid": "Q28319846",
+"type": "institution",
+"nom": "lion de saint Marc de l'église Saint-Sauveur de Casesnoves",
+"notice": "fragment de peinture romane déposée",
+"naissance": null,
+"mort": null,
+"lat": null,
+"lon": null,
+"alias": [
+"lion de saint Marc de l'église Saint-Sauveur de Casesnoves"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 0
+}
+],
+"institution|armee de la republique de venise": [],
+"lieu|chateaux de verone": [],
+"personne|consul francais de zante": [],
+"institution|convoi de guerre venitien": [],
+"institution|convoi autrichien": [],
+"evenement|combat de durrenstein": [
+{
+"qid": "Q699665",
+"type": "evenement",
+"nom": "bataille de Dürenstein",
+"notice": "1805 battle during the War of the Third Coalition",
+"naissance": null,
+"mort": null,
+"lat": 48.38722222,
+"lon": 15.52027778,
+"alias": [
+"Bataille de Durenstein",
+"Bataille de Durrenstein",
+"Bataille de Dürnstein",
+"Battle of Diernstein",
+"Battle of Dürenstein",
+"Combat de Dürrenstein",
+"bataille de Dürenstein"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 18
+}
+],
+"lieu|abbaye de melk": [],
+"evenement|combat de durnstein": [],
+"institution|tribunat": [
+{
+"qid": "Q11704729",
+"type": "institution",
+"nom": "tribun de la plèbe",
+"notice": "charge publique dans la Rome antique",
+"naissance": null,
+"mort": null,
+"lat": null,
+"lon": null,
+"alias": [
+"Tribun de la plèbe",
+"plebeian tribune",
+"tribun de la plèbe",
+"tribun plébéien",
+"tribunat",
+"tribune of the people",
+"tribune of the plebs",
+"tribunes",
+"tribunus plebis"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 36
+},
+{
+"qid": "Q1688120",
+"type": "institution",
+"nom": "Tribunat",
+"notice": "l'une des quatre assemblées sous le Consulat puis le Premier Empire",
+"naissance": null,
+"mort": null,
+"lat": null,
+"lon": null,
+"alias": [
+"Tribunat"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 12
+},
+{
+"qid": "Q23854261",
+"type": "institution",
+"nom": "Tribunát",
+"notice": "article in Otto's encyclopedia",
+"naissance": null,
+"mort": null,
+"lat": null,
+"lon": null,
+"alias": [
+"Tribunát"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 1
+},
+{
+"qid": "Q190401",
+"type": "institution",
+"nom": "tribun",
+"notice": "titre de divers magistrats dans la Rome antique",
+"naissance": null,
+"mort": null,
+"lat": null,
+"lon": null,
+"alias": [
+"tribun",
+"tribune",
+"tribunus"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 39
+},
+{
+"qid": "Q3110276",
+"type": "institution",
+"nom": "Goliardicus Ordo Solis Orientis",
+"notice": "",
+"naissance": null,
+"mort": null,
+"lat": null,
+"lon": null,
+"alias": [
+"Goliardicus Ordo Solis Orientis"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 1
+}
+],
+"institution|senat conservateur": [
+{
+"qid": "Q590176",
+"type": "institution",
+"nom": "Sénat conservateur",
+"notice": "assemblée constitutionnelle française du Consulat et de l'Empire (1800-1815)",
+"naissance": null,
+"mort": null,
+"lat": null,
+"lon": null,
+"alias": [
+"Senat conservateur",
+"Sénat conservateur"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 13
+}
+],
+"institution|corps legislatif (consulat)": [],
+"institution|conseil d'etat (consulat)": [],
+"institution|grand conseil d'administration": [],
+"institution|garde nationale francaise": [
+{
+"qid": "Q19955986",
+"type": "institution",
+"nom": "Garde nationale",
+"notice": "milice citoyenne française 1789-1799",
+"naissance": null,
+"mort": null,
+"lat": null,
+"lon": null,
+"alias": [
+"French national guard 1789-1799",
+"Garde nationale",
+"Garde nationale 1789-1799",
+"Garde nationale française sous la Révolution",
+"National guard (French revolution)"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 2
+},
+{
+"qid": "Q19945058",
+"type": "institution",
+"nom": "Garde nationale française en 1870-1871",
+"notice": "milice citoyenne",
+"naissance": null,
+"mort": null,
+"lat": null,
+"lon": null,
+"alias": [
+"French national guard (1870–1871)",
+"Garde nationale française en 1870-1871",
+"Garde nationale of France in the years 1870-1871",
+"National Guard (France, 1870–1871)"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 3
+}
+],
+"institution|cohortes de la legion d'honneur": [],
+"institution|grand conseil d'administration de la legion d'honneur": [],
+"personne|grand chancelier de la legion d'honneur (titulaire non nomme)": [],
+"personne|grand tresorier general de la legion d'honneur (titulaire non nomme)": [],
+"evenement|loi du 29 floreal an x": [],
+"lieu|wesel": [
+{
+"qid": "Q4011",
+"type": "lieu",
+"nom": "Wesel",
+"notice": "ville d'Allemagne",
+"naissance": null,
+"mort": null,
+"lat": 51.658611111111,
+"lon": 6.6177777777778,
+"alias": [
+"Wesel"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 65
+},
+{
+"qid": "Q6245",
+"type": "lieu",
+"nom": "arrondissement de Wesel",
+"notice": "arrondissement de Rhénanie-du-Nord-Westphalie",
+"naissance": null,
+"mort": null,
+"lat": 51.67,
+"lon": 6.67,
+"alias": [
+"Wesel",
+"Wesel (district)",
+"arrondissement de Wesel"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 43
+},
+{
+"qid": "Q565369",
+"type": "lieu",
+"nom": "Weselberg",
+"notice": "commune allemande",
+"naissance": null,
+"mort": null,
+"lat": 49.335277777778,
+"lon": 7.6075,
+"alias": [
+"Weselberg"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 33
+},
+{
+"qid": "Q4930731",
+"type": "lieu",
+"nom": "Wesel-Blumenkamp",
+"notice": "gare ferroviaire allemande",
+"naissance": null,
+"mort": null,
+"lat": 51.694167,
+"lon": 6.613333,
+"alias": [
+"Blumenkamp",
+"Blumenkamp railway station",
+"Wesel-Blumenkamp",
+"Wesel-Blumenkamp railway station"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 4
+},
+{
+"qid": "Q883467",
+"type": "lieu",
+"nom": "canal Wesel-Datteln",
+"notice": "canal allemand",
+"naissance": null,
+"mort": null,
+"lat": 51.634694444444,
+"lon": 6.6685722222222,
+"alias": [
+"Wesel-Datteln-Kanal",
+"Wesel–Datteln Canal",
+"canal Wesel-Datteln"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 9
+}
+],
+"institution|6e, 8e et 9e divisions de l'armee de davout": [],
+"institution|armee de davout": [],
+"institution|polonais": [
+{
+"qid": "Q809",
+"type": "institution",
+"nom": "polonais",
+"notice": "langue slave occidentale parlée principalement en Pologne",
+"naissance": null,
+"mort": null,
+"lat": 52,
+"lon": 19,
+"alias": [
+"Polish",
+"Polish language",
+"polonais"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 253
+},
+{
+"qid": "Q1026",
+"type": "institution",
+"nom": "Polonais",
+"notice": "groupe ethnique slave occidental, de Pologne, ou originaire de Pologne",
+"naissance": null,
+"mort": null,
+"lat": null,
+"lon": null,
+"alias": [
+"Polacy",
+"Pole",
+"Poles",
+"Polish people",
+"Polonais"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 102
+},
+{
+"qid": "Q30319",
+"type": "institution",
+"nom": "silésien",
+"notice": "langue slave régionale de Haute-Silésie proche du polonais",
+"naissance": null,
+"mort": null,
+"lat": 50.5,
+"lon": 18.5,
+"alias": [
+"Silesian",
+"Silesian dialect",
+"Silesian language",
+"Upper Silesian",
+"dialecte silésien",
+"haut-silésien",
+"patois silésien",
+"polonais silésien",
+"silésien",
+"silésien polonais"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 127
+},
+{
+"qid": "Q203478",
+"type": "institution",
+"nom": "polonaise",
+"notice": "danse d'origine polonaise",
+"naissance": null,
+"mort": null,
+"lat": null,
+"lon": null,
+"alias": [
+"polacco",
+"polonaise",
+"polonez"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 56
+},
+{
+"qid": "Q11821942",
+"type": "institution",
+"nom": "polonaise",
+"notice": "pièce musicale d'une certaine forme",
+"naissance": null,
+"mort": null,
+"lat": null,
+"lon": null,
+"alias": [
+"polonaise",
+"polonaise (dance music)"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 3
+},
+{
+"qid": "Q1613509",
+"type": "institution",
+"nom": "Hermine",
+"notice": "race de lapin",
+"naissance": null,
+"mort": null,
+"lat": null,
+"lon": null,
+"alias": [
+"Hermine",
+"Lapin polonais",
+"Polish rabbit",
+"Polonais"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 18
+}
+],
+"institution|forces saxonnes": [],
+"institution|corps d'observation du rhin": [],
+"institution|corps d'observation d'italie": [],
+"institution|corps d'observation de l'elbe": [],
+"institution|regiment d'infanterie francaise non precise": [],
+"institution|46e regiment": [
+{
+"qid": "Q2816886",
+"type": "institution",
+"nom": "46e régiment d'infanterie",
+"notice": "unité militaire française",
+"naissance": null,
+"mort": null,
+"lat": null,
+"lon": null,
+"alias": [
+"46 IR",
+"46e Régiment d’Infanterie de Ligne",
+"46e de ligne",
+"46e regiment d'infanterie de ligne",
+"46e régiment",
+"46e régiment d'infanterie",
+"46e régiment d'infanterie de ligne",
+"46e régiment de ligne",
+"46e régiment d’infanterie de ligne",
+"46th Infantry Regiment",
+"46th Infantry Regiment (France)",
+"46th Line Infantry Regiment",
+"46th Regiment, French Infantry",
+"Regiment Mazarin-Francais",
+"Régiment Mazarin-Français",
+"Régiment mazarin-français"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 4
+},
+{
+"qid": "Q632284",
+"type": "institution",
+"nom": "588e régiment d'aviation de bombardement de nuit",
+"notice": "unité militaire soviétique",
+"naissance": null,
+"mort": null,
+"lat": null,
+"lon": null,
+"alias": [
+"46 GNBAP",
+"46 Gv NBAP",
+"46e régiment d'aviation de bombardement de nuit de la Garde",
+"46e régiment d'aviation de bombardement nocturne de la Garde",
+"46th Guards Night Bomber Aviation Regiment",
+"588 NBAP",
+"588e régiment d'aviation de bombardement de nuit",
+"588e régiment d'aviation de bombardement nocturne",
+"588e régiment d'aviation de bombardiers nocturnes",
+"588e régiment de bombardement de nuit",
+"588th Night Bomber Regiment",
+"Night Witches",
+"Sorcières de la nuit"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 35
+},
+{
+"qid": "Q106520005",
+"type": "institution",
+"nom": "46e régiment d'infanterie « comte Kirchbach » (1er régiment d'infanterie bas-silésien)",
+"notice": "infantry unit of the Prussian Army",
+"naissance": null,
+"mort": null,
+"lat": null,
+"lon": null,
+"alias": [
+"46e régiment d'infanterie « comte Kirchbach » (1er régiment d'infanterie bas-silésien)",
+"Infanterie-Regiment „Graf Kirchbach“ (1. Niederschlesisches) Nr. 46"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 4
+},
+{
+"qid": "Q121816767",
+"type": "institution",
+"nom": "46e régiment de marche",
+"notice": "",
+"naissance": null,
+"mort": null,
+"lat": null,
+"lon": null,
+"alias": [
+"46e régiment de marche"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 1
+},
+{
+"qid": "Q17354713",
+"type": "institution",
+"nom": "46e régiment d'infanterie territoriale",
+"notice": "",
+"naissance": null,
+"mort": null,
+"lat": null,
+"lon": null,
+"alias": [
+"46e régiment d'infanterie territoriale"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 1
+}
+],
+"institution|19e regiment": [
+{
+"qid": "Q2813445",
+"type": "institution",
+"nom": "19e régiment d'infanterie",
+"notice": "ancienne unité militaire française (1597-1998)",
+"naissance": null,
+"mort": null,
+"lat": null,
+"lon": null,
+"alias": [
+"19e RI",
+"19e Régiment d’Infanterie de Ligne",
+"19e regiment d'infanterie de ligne",
+"19e régiment d'infanterie",
+"19e régiment d'infanterie (France)",
+"19e régiment d'infanterie de ligne",
+"19e régiment d'infanterie ligne",
+"19e régiment d’infanterie",
+"19ème RI",
+"19ème régiment d'infanterie",
+"Regiment de Belsunce",
+"Regiment de Monaco",
+"Regiment de Rouge",
+"Regiment de Tallard",
+"Régiment de Belsunce",
+"Régiment de Monaco",
+"Régiment de Rougé",
+"Régiment de Tallard",
+"Régiment de belsunce",
+"Régiment de monaco",
+"Régiment de rougé",
+"Régiment de tallard"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 4
+},
+{
+"qid": "Q2813447",
+"type": "institution",
+"nom": "19e régiment de chasseurs à cheval",
+"notice": "",
+"naissance": null,
+"mort": null,
+"lat": null,
+"lon": null,
+"alias": [
+"19e Régiment de Chasseurs à Cheval",
+"19e régiment de chasseurs",
+"19e régiment de chasseurs à cheval"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 2
+},
+{
+"qid": "Q2913539",
+"type": "institution",
+"nom": "Green Howards",
+"notice": "former infantry regiment of the British Army",
+"naissance": null,
+"mort": null,
+"lat": null,
+"lon": null,
+"alias": [
+"19e régiment d'infanterie",
+"19th Regiment of Foot",
+"Alexandra, Princess of Wales's Own Yorkshire Regiment",
+"Green Howards",
+"Yorkshire Regiment"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 8
+},
+{
+"qid": "Q2813456",
+"type": "institution",
+"nom": "19e régiment du génie",
+"notice": "régiment de l'armée de terre française",
+"naissance": null,
+"mort": null,
+"lat": null,
+"lon": null,
+"alias": [
+"19e RG",
+"19e regiment du genie",
+"19e régiment du génie"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 4
+},
+{
+"qid": "Q9129974",
+"type": "institution",
+"nom": "19e régiment d'infanterie « von Courbière » (2e régiment d'infanterie posnanien)",
+"notice": "military unit",
+"naissance": null,
+"mort": null,
+"lat": null,
+"lon": null,
+"alias": [
+"19e régiment d'infanterie « von Courbière » (2e régiment d'infanterie posnanien)",
+"19th Infantry Regiment",
+"Infanterie-Regiment von Courbière (2. Posensches) Nr. 19"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 3
+},
+{
+"qid": "Q2018722",
+"type": "institution",
+"nom": "19e régiment de dragons oldenbourgeois",
+"notice": "",
+"naissance": null,
+"mort": null,
+"lat": null,
+"lon": null,
+"alias": [
+"19e régiment de dragons oldenbourgeois",
+"Oldenburgisches Dragoner-Regiment Nr. 19"
+],
+"titres": [],
+"fonctions": [],
+"wikipedias": 4
+}
 ]
 }

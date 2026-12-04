@@ -10,6 +10,9 @@ v2_evaluer_nettoyage.py.
     python scripts/v2_corrections.py estimer
     python scripts/v2_corrections.py essai --modele gpt-4.1-mini --oui [--plafond 5.5]
     python scripts/v2_corrections.py appliquer --modele gpt-4.1-mini     # gratuit : réapplique et note
+    python scripts/v2_corrections.py lot --modele gpt-6.1-terra --effort low --v2 1805-08-25 1805-12-31         --nom campagne1805 --oui --plafond 2.2      # API Batch (moitié prix) : envoie le lot, sous plafond estimé
+    python scripts/v2_corrections.py recuperer --modele gpt-6.1-terra --effort low --v2 … --nom campagne1805
+                                                    # quand le lot est fini (≤ 24 h) : récupère, applique (gratuit)
 """
 from __future__ import annotations
 
@@ -179,7 +182,7 @@ def lire_json(t):
 
 def main() -> None:
     ap = argparse.ArgumentParser()
-    ap.add_argument("etape", choices=["estimer", "essai", "appliquer"])
+    ap.add_argument("etape", choices=["estimer", "essai", "lot", "recuperer", "appliquer"])
     ap.add_argument("--modele", default="gpt-4.1-mini")
     ap.add_argument("--effort", choices=["none", "minimal", "low", "medium", "high"])
     ap.add_argument("--oui", action="store_true")
@@ -204,6 +207,56 @@ def main() -> None:
         for m, (pi, po) in PRIX.items():
             print(f"  {m:13s} ≈ {t_in / 1e6 * pi + len(entrees) * 300 / 1e6 * po:.2f} $ (sans réflexion)")
         return
+    def corps(e: dict) -> dict:
+        params = {"model": a.modele, "response_format": {"type": "json_object"},
+                  "messages": [{"role": "system", "content": consigne},
+                               {"role": "user", "content": json.dumps(e, ensure_ascii=False)}]}
+        if a.effort:
+            params["reasoning_effort"] = a.effort
+        elif not a.modele.startswith(("gpt-5", "gpt-6")):
+            params["temperature"] = 0
+        return params
+
+    if a.etape in ("lot", "recuperer"):
+        import lot_openai
+        from dotenv import load_dotenv
+        from openai import OpenAI
+        load_dotenv(ROOT / ".env")
+        client = OpenAI()
+        reponses = json.loads(brut.read_text(encoding="utf-8")) if brut.exists() else {}
+        registre = ESSAIS / "depenses.json"
+        dep = json.loads(registre.read_text(encoding="utf-8")) if registre.exists() else {}
+        pi, po = PRIX[a.modele]
+        if a.etape == "lot":
+            if not a.oui:
+                sys.exit("Lot payant : confirmer avec --oui.")
+            reste = {i: e for i, e in entrees.items() if i not in reponses}
+            # estimation : coût mesuré par token d'entrée sur les essais du même modèle et du même effort
+            # (réflexion et sortie comprises), au prix Batch
+            mes = [v for k, v in dep.items() if k.endswith(f"_{a.modele}{'_' + a.effort if a.effort else ''}")
+                   and v.get("entree")]
+            par_token = (sum(v["cout"] for v in mes) / sum(v["entree"] for v in mes)) if mes else (pi + po) / 1e6
+            t_in = sum((len(consigne) + len(json.dumps(e, ensure_ascii=False))) / 3.6 for e in reste.values())
+            est = t_in * par_token * lot_openai.REMISE
+            print(f"{len(reste)} requêtes, ≈ {t_in:,.0f} tokens d'entrée ; estimation {est:.2f} $ (plafond {a.plafond} $)")
+            if est > a.plafond:
+                sys.exit("Estimation au-dessus du plafond : rien n'est envoyé.")
+            lot_openai.envoyer(client, {i: corps(e) for i, e in reste.items()}, nom, ESSAIS, round(est, 3))
+            return
+        res = lot_openai.recuperer(client, nom, ESSAIS)
+        if res is None:
+            return
+        usage = dep.setdefault(nom, {"entree": 0, "sortie": 0, "reflexion": 0, "cout": 0.0})
+        for i, (contenu, u) in res.items():
+            reponses[i] = contenu
+            usage["entree"] += u.get("prompt_tokens", 0)
+            usage["sortie"] += u.get("completion_tokens", 0)
+            usage["reflexion"] += (u.get("completion_tokens_details") or {}).get("reasoning_tokens", 0) or 0
+            usage["cout"] = round(usage["cout"] + lot_openai.cout(u, pi, po), 4)
+        brut.write_text(json.dumps(reponses, ensure_ascii=False, indent=1), encoding="utf-8")
+        registre.write_text(json.dumps(dep, indent=1), encoding="utf-8")
+        print(f"{nom} : {len(reponses)}/{len(entrees)} réponses ; coût du lot {usage['cout']:.3f} $ (prix Batch) ; "
+              f"tokens {usage['entree']} entrée, {usage['sortie']} sortie ({usage['reflexion']} réflexion)")
     if a.etape == "essai":
         if not a.oui:
             sys.exit("Essai payant : confirmer avec --oui.")

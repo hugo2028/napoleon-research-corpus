@@ -1,0 +1,300 @@
+{
+ "sujet_campagne1805_gpt-6.1-terra_low": {
+  "requetes": 695,
+  "json_invalides": 0,
+  "corrections": 1979,
+  "natures": [
+   [
+    "petite correction de lettres",
+    912
+   ],
+   [
+    "chiffres lus (OCR)",
+    375
+   ],
+   [
+    "espaces ou césure",
+    345
+   ],
+   [
+    "ponctuation",
+    174
+   ],
+   [
+    "accents seulement",
+    110
+   ],
+   [
+    "mot remplacé (ressemblance < 0,6)",
+    40
+   ],
+   [
+    "nombre changé de valeur",
+    18
+   ],
+   [
+    "suppression",
+    5
+   ]
+  ],
+  "dates": [
+   [
+    "identiques",
+    481
+   ],
+   [
+    "même mois, jour différent",
+    16
+   ]
+  ],
+  "exemples": {
+   "espaces ou césure": [
+    "corr-11-09129 : « faitesle » → « faites-le »",
+    "corr-11-09130#1 : « circonstance, - il » → « circonstance, il »",
+    "corr-11-09132 : « oùil » → « où il »",
+    "corr-11-09132 : « Bam berg » → « Bamberg »",
+    "corr-11-09132 : « étatsmajors » → « états-majors »",
+    "corr-11-09133#1 : « s' y seraient » → « s'y seraient »"
+   ],
+   "chiffres lus (OCR)": [
+    "corr-11-09130#1 : « i8o5 » → « 1805 »",
+    "corr-11-09131 : « 3,ooo » → « 3,000 »",
+    "corr-11-09134#1 : « 5oo,ooo » → « 500,000 »",
+    "corr-11-09136 : « i8o5 » → « 1805 »",
+    "corr-11-09137#1 : « i8o5 » → « 1805 »",
+    "corr-11-09138 : « i8o5 » → « 1805 »"
+   ],
+   "petite correction de lettres": [
+    "corr-11-09130#1 : « le 3o » → « le 30 »",
+    "corr-11-09130#2 : « le général Rertrand » → « le général Bertrand »",
+    "corr-11-09131 : « an xm » → « an xiii »",
+    "corr-11-09132 : « an xiu (25 août i8o5) » → « an xiii (25 août 1805) »",
+    "corr-11-09132 : « 2k fructidor » → « 24 fructidor »",
+    "corr-11-09132 : « Jean-Bon Saint-Andréa » → « Jean-Bon Saint-André »"
+   ],
+   "accents seulement": [
+    "corr-11-09131 : « ses états a la paix » → « ses états à la paix »",
+    "corr-11-09132 : « Wûrzburg » → « Würzburg »",
+    "corr-11-09134#3 : « Murât » → « Murat »",
+    "corr-11-09137#2 : « qui est lè plus faible » → « qui est le plus faible »",
+    "corr-11-09137#2 : « se rendront a Boulogne » → « se rendront à Boulogne »",
+    "corr-11-09154#1 : « Gmûnd » → « Gmünd »"
+   ],
+   "nombre changé de valeur": [
+    "corr-11-09134#1 : « 180Ù » → « 1805 »",
+    "corr-11-09160#1 : « 70 36' » → « 7° 36' »",
+    "corr-11-09164#1 : « 3o août » → « 30 août »",
+    "corr-11-09170 : « 3i août 1800 » → « 31 août 1805 »",
+    "corr-11-09289 : « 180.\"). » → « 1805. »",
+    "corr-11-09325 : « 180S 1 » → « 1805) »"
+   ],
+   "ponctuation": [
+    "corr-11-09134#1 : « ce secret. » → « ce secret, »",
+    "corr-11-09134#2 : « chevaux de trait quelle pourra » → « chevaux de trait qu'elle pourra »",
+    "corr-11-09136 : « serait un signal de guerre imminente. » → « serait un signal de guerre imminente ? »",
+    "corr-11-09138 : « dé, sem parés » → « désemparés »",
+    "corr-11-09143#2 : « Quand vous serez à Mantoue. » → « Quand vous serez à Mantoue, »",
+    "corr-11-09146 : « On a. été » → « On a été »"
+   ],
+   "mot remplacé (ressemblance < 0,6)": [
+    "corr-11-09135 : « 1111 » → « XIII »",
+    "corr-11-09137#3 : « W i mereux soit trans p ort é e à Bou l o g ne, exce p t é une division de c h a l ou p es Wimereux » → « Wimereux »",
+    "corr-11-09143#1 : « oavs » → « pays »",
+    "corr-11-09146 : « XIlT » → « XIII »",
+    "corr-11-09150#1 : « li:sO;jj. » → « 1805). »",
+    "corr-11-09154#1 : « xin » → « XIII »"
+   ],
+   "suppression": [
+    "corr-11-09192 : « ] ]~ » → «  »",
+    "corr-11-09307 : « site » → «  »",
+    "corr-11-09309 : «  • » → «  »",
+    "corr-11-09419 : « r lecteur de venir à Munic h ; s'i l veut me voir, il faut qu'i l  » → «  »",
+    "corr-11-09613#2 : « *  » → «  »"
+   ]
+  }
+ },
+ "sujet_austerlitz_gpt-6.1-terra_low": {
+  "requetes": 31,
+  "json_invalides": 0,
+  "corrections": 204,
+  "natures": [
+   [
+    "petite correction de lettres",
+    96
+   ],
+   [
+    "espaces ou césure",
+    45
+   ],
+   [
+    "ponctuation",
+    29
+   ],
+   [
+    "chiffres lus (OCR)",
+    26
+   ],
+   [
+    "mot remplacé (ressemblance < 0,6)",
+    5
+   ],
+   [
+    "accents seulement",
+    3
+   ]
+  ],
+  "dates": [
+   [
+    "identiques",
+    30
+   ],
+   [
+    "même mois, jour différent",
+    1
+   ]
+  ],
+  "exemples": {
+   "chiffres lus (OCR)": [
+    "corr-11-09525 : « i8o5 » → « 1805 »",
+    "corr-11-09530 : « i8o5 » → « 1805 »",
+    "corr-11-09527 : « i8o5 » → « 1805 »",
+    "corr-11-09524 : « 1805 J. » → « 1805). »",
+    "corr-11-09533 : « 1\" décembre i8o5 » → « 1er décembre 1805 »",
+    "corr-11-09535 : « i\" décembre » → « 1er décembre »"
+   ],
+   "petite correction de lettres": [
+    "corr-11-09530 : « Briinn » → « Brünn »",
+    "corr-11-09530 : « Canarelli » → « Caffarelli »",
+    "corr-11-09529 : « Briinn » → « Brünn »",
+    "corr-11-09523 : « Briinn » → « Brünn »",
+    "corr-11-09523 : « h frimaire » → « 4 frimaire »",
+    "corr-11-09523 : « a5 novembre i8o5 » → « 25 novembre 1805 »"
+   ],
+   "espaces ou césure": [
+    "corr-11-09530 : « occu per » → « occuper »",
+    "corr-11-09529 : « vend us » → « vendus »",
+    "corr-11-09527 : « 1 er bataillon » → « 1er bataillon »",
+    "corr-11-09527 : « 2 e bataillon » → « 2e bataillon »",
+    "corr-11-09528 : « Maréchal , » → « Maréchal, »",
+    "corr-11-09535 : « m-atin » → « matin »"
+   ],
+   "accents seulement": [
+    "corr-11-09526 : « Brùnn » → « Brünn »",
+    "corr-11-09528 : « Brùnn » → « Brünn »",
+    "corr-11-09546 : « décidé a vaincre » → « décidé à vaincre »"
+   ],
+   "mot remplacé (ressemblance < 0,6)": [
+    "corr-11-09526 : « îboj » → « 1805 »",
+    "corr-11-09548 : « «II » → « « Il »",
+    "corr-11-09546 : « rtOn » → « « On »",
+    "corr-11-09546 : « KÏ1 » → « « Il »",
+    "corr-11-09546 : « ike » → « 14e »"
+   ],
+   "ponctuation": [
+    "corr-11-09526 : « indem, niser » → « indemniser »",
+    "corr-11-09527 : « Berthier. par ordre » → « Berthier, par ordre »",
+    "corr-11-09533 : « aux. premiers coups » → « aux premiers coups »",
+    "corr-11-09532 : « en Hollande, Il » → « en Hollande. Il »",
+    "corr-11-09538 : « Liechtenstein • » → « Liechtenstein »",
+    "corr-11-09548 : « gens.\" » → « gens. » »"
+   ]
+  }
+ },
+ "sujet_austerlitz_gpt-6-luna_low": {
+  "requetes": 31,
+  "json_invalides": 0,
+  "corrections": 165,
+  "natures": [
+   [
+    "petite correction de lettres",
+    79
+   ],
+   [
+    "espaces ou césure",
+    36
+   ],
+   [
+    "chiffres lus (OCR)",
+    25
+   ],
+   [
+    "ponctuation",
+    13
+   ],
+   [
+    "accents seulement",
+    6
+   ],
+   [
+    "mot remplacé (ressemblance < 0,6)",
+    4
+   ],
+   [
+    "suppression",
+    2
+   ]
+  ],
+  "dates": [
+   [
+    "identiques",
+    30
+   ],
+   [
+    "même mois, jour différent",
+    1
+   ]
+  ],
+  "exemples": {
+   "chiffres lus (OCR)": [
+    "corr-11-09525 : « i8o5 » → « 1805 »",
+    "corr-11-09530 : « i8o5 » → « 1805 »",
+    "corr-11-09524 : « 1805 J. » → « 1805). »",
+    "corr-11-09527 : « i8o5 » → « 1805 »",
+    "corr-11-09536 : « i8o5 » → « 1805 »",
+    "corr-11-09538 : « i5,ooo » → « 15,000 »"
+   ],
+   "petite correction de lettres": [
+    "corr-11-09529 : « Briinn » → « Brünn »",
+    "corr-11-09526 : « élrangères » → « étrangères »",
+    "corr-11-09530 : « Briinn » → « Brünn »",
+    "corr-11-09530 : « général Canarelli » → « général Caffarelli »",
+    "corr-11-09523 : « Briinn » → « Brünn »",
+    "corr-11-09523 : « h frimaire » → « 4 frimaire »"
+   ],
+   "espaces ou césure": [
+    "corr-11-09529 : « vend us » → « vendus »",
+    "corr-11-09526 : « ( En minute aux Arch. de l'Emp. ) » → « (En minute aux Arch. de l'Emp.) »",
+    "corr-11-09530 : « à occu per » → « à occuper »",
+    "corr-11-09524 : « ( En » → « (En »",
+    "corr-11-09527 : « 1 er bataillon » → « 1er bataillon »",
+    "corr-11-09527 : « 2 e bataillon » → « 2e bataillon »"
+   ],
+   "accents seulement": [
+    "corr-11-09526 : « Brùnn » → « Brünn »",
+    "corr-11-09528 : « Brùnn » → « Brünn »",
+    "corr-11-09528 : « A 100 toises » → « À 100 toises »",
+    "corr-11-09531 : « Brûnn » → « Brünn »",
+    "corr-11-09542 : « ou doit venir » → « où doit venir »",
+    "corr-11-09541 : « Voila » → « Voilà »"
+   ],
+   "mot remplacé (ressemblance < 0,6)": [
+    "corr-11-09526 : « îboj » → « 1805 »",
+    "corr-11-09546 : « KÏ1 » → « « »",
+    "corr-11-09546 : « ike » → « 11e »",
+    "corr-11-09546 : « (tl)ltes » → « Dites »"
+   ],
+   "ponctuation": [
+    "corr-11-09526 : « indem, niser » → « indemniser »",
+    "corr-11-09528 : « la' nuit » → « la nuit »",
+    "corr-11-09538 : « Liechtenstein • pour » → « Liechtenstein pour »",
+    "corr-11-09532 : « en Hollande, Il y aura » → « en Hollande. Il y aura »",
+    "corr-11-09533 : « aux. premiers » → « aux premiers »",
+    "corr-11-09541 : « jusqu à » → « jusqu'à »"
+   ],
+   "suppression": [
+    "corr-11-09541 : « 1 Pièce n° 9533. » → «  »",
+    "corr-11-09541 : « L'Empereur, avec son fidèle compagnon de guerre le maréchal Berthier. » → «  »"
+   ]
+  }
+ }
+}
